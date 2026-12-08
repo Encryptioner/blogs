@@ -152,28 +152,28 @@
     <span>branchdiff</span>
     <span class="sub">· feature decks</span>
   </div>
-  <span class="ver">v2.3.2</span>
+  <span class="ver">v3.0.0</span>
 </div>
 
 <section class="hero">
   <div class="eyebrow">A local cockpit for the PR workflow you already have</div>
   <h1>Review code <em>beside</em> your editor, not through a cloud round-trip.</h1>
-  <p class="lead">branchdiff is a 100% local browser app that renders your git &amp; file diffs with AI-supported review and resolve, GitHub &amp; Bitbucket sync, and persistent sessions. No cloud, no telemetry, no second login. These decks walk through every feature, step by step — each one framed as a real pain in the native PR workflow and how branchdiff removes it.</p>
+  <p class="lead">branchdiff is a local-first browser app that renders your git &amp; file diffs with AI-supported review and resolve, GitHub &amp; Bitbucket sync, and persistent sessions. Your code stays on your machine; AI features use a free account that only counts runs. These decks walk through every feature, step by step — each one framed as a real pain in the native PR workflow and how branchdiff removes it.</p>
   <div class="pills">
-    <span class="pill"><span class="dot"></span> 100% local-first</span>
+    <span class="pill"><span class="dot"></span> local-first</span>
     <span class="pill"><span class="dot b"></span> GitHub &amp; Bitbucket</span>
     <span class="pill"><span class="dot p"></span> AI review &amp; resolve</span>
     <span class="pill"><span class="dot y"></span> SQLite sessions</span>
   </div>
-  <p class="note"><span class="mono">→</span> Decks cover branchdiff through <span class="mono">v2.3.2</span> — multi-repo auto, detached server review, launchd-on-macOS / cron-on-Linux unattended runs, config file support, severity-gated approve, skip-PRs-by-size, a usage-stats dashboard with a Configs viewer, named reviewer-error reasons, click-to-open notifications, a zero-token change map for AI orientation, AI token/cost tracking in stats, <span class="mono">--stack</span> ancestor PR context, an in-browser update badge, <span class="mono">(y/N)</span>-gated destructive commands with timestamped run logs, new diff-page shortcuts and a sortable file list, linkable Stats sections, and two new front doors: the <span class="mono">view</span> terminal picker and a VS Code extension on Open VSX.</p>
+  <p class="note"><span class="mono">→</span> Decks cover branchdiff through <span class="mono">v3.0.0</span> — multi-repo auto, detached server review, launchd-on-macOS / cron-on-Linux unattended runs, config file support, severity-gated approve, skip-PRs-by-size, a usage-stats dashboard with a Configs viewer, named reviewer-error reasons, click-to-open notifications, a zero-token change map for AI orientation, AI token/cost tracking in stats, <span class="mono">--stack</span> ancestor PR context, an in-browser update badge, <span class="mono">(y/N)</span>-gated destructive commands with timestamped run logs, new diff-page shortcuts and a sortable file list, linkable Stats sections, and two new front doors: the <span class="mono">view</span> terminal picker and a VS Code extension on Open VSX — and 3.0.0 QA mode: an AI runs your manual test cases on web apps, APIs and CLIs, with narrated video and demo walkthroughs.</p>
 </section>
 
 <section class="sec">
   <div class="sec-head">
-    <h2>Ten decks · <em style="color:var(--accent);font-style:normal">one journey</em></h2>
+    <h2>Eleven decks · <em style="color:var(--accent);font-style:normal">one journey</em></h2>
     <span class="hint">// click any card to open the deck</span>
   </div>
-  <p class="note"><span class="mono">→</span> Read top-to-bottom, the decks are a path — each starts from a pinpoint pain in the native PR workflow and builds toward the next: <b>view a diff</b> → <b>trust it locally</b> → <b>comment &amp; review</b> → <b>AI review &amp; resolve</b> → <b>automatic &amp; unattended</b> → <b>full PR lifecycle</b> → <b>explore the repo</b> → <b>multi-repo at scale</b> → <b>orient the AI for free</b> → <b>pick your window</b>.</p>
+  <p class="note"><span class="mono">→</span> Read top-to-bottom, the decks are a path — each starts from a pinpoint pain in the native PR workflow and builds toward the next: <b>view a diff</b> → <b>trust it locally</b> → <b>comment &amp; review</b> → <b>AI review &amp; resolve</b> → <b>automatic &amp; unattended</b> → <b>full PR lifecycle</b> → <b>explore the repo</b> → <b>multi-repo at scale</b> → <b>orient the AI for free</b> → <b>pick your window</b> → <b>test what you changed</b>.</p>
   <div class="grid" id="deckGrid"></div>
 </section>
 
@@ -234,6 +234,7 @@
     { n:'08', file:'08-multi-repo-auto.html',          title:'Multi-Repo Auto Cycles',          hook:'One branchdiff auto run across every repo — one combined PR list, one cycle report, and servers tidied up after.', thumb:'' },
     { n:'09', file:'09-change-map.html',               title:'Change Map',                      hook:'A machine-computed, zero-token diagram of how a diff wires together — orientation the AI reviewer gets before it starts.', thumb:'' },
     { n:'10', file:'10-terminal-and-editor.html',      title:'Terminal &amp; Editor',           hook:'The branchdiff view full-screen picker and the VS Code extension — two new front doors to the same local server, so the tool lives wherever you already do.', thumb:'' },
+    { n:'11', file:'11-qa-mode.html',                  title:'QA Mode',                         hook:'Manual QA of a change is slow and unrecorded — let an AI run the cases and hand you the video.', thumb:'' },
   ];
 
   const grid = document.getElementById('deckGrid');

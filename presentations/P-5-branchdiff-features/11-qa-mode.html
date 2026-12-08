@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>branchdiff · 11 — QA Mode</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⎇</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Encryptioner/blogs@master/presentations/assets/css/deck-chrome.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Encryptioner/blogs@master/presentations/assets/css/deck-mobile.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Encryptioner/blogs@master/presentations/assets/css/branchdiff.css">
+<script src="https://cdn.jsdelivr.net/gh/Encryptioner/blogs@master/presentations/assets/js/deck.js"></script>
+</head>
+<body>
+
+<div class="dk-topbar"><div class="dk-progress" id="progress"></div></div>
+
+<div class="dk-chrome">
+  <span class="dk-pill"><span class="dk-num" id="curNum">01</span> / <span id="totalNum"></span></span>
+  <span class="dk-pill dk-title" id="curTitle">Title</span>
+</div>
+
+<nav class="dk-nav">
+  <button data-dk="prev" title="Previous (←)">‹</button>
+  <span class="dk-count" id="counter">01</span>
+  <button data-dk="next" title="Next (→)">›</button>
+  <button data-dk="overview" title="Overview (O)">▦</button>
+  <button data-dk="goto" title="Go to slide (G)">#</button>
+  <button data-dk="help" title="Help (?)">?</button>
+  <button data-dk="fullscreen" title="Fullscreen (F)">⛶</button>
+</nav>
+<div class="deck" id="deck">
+
+  <!-- 1 · HERO -->
+  <section class="slide hero-slide active" data-title="QA Mode">
+    <span class="badge"><span class="dot"></span> Deck 11 · branchdiff features</span>
+    <h1 class="title">Reviewed. But did anyone <em>test</em> it?</h1>
+    <h2 class="subtitle">An AI runs your manual test cases against the running app, files what broke with evidence, and hands you a video of the round.</h2>
+    <div class="hero-meta">
+      <span><span class="mono">branchdiff qa</span></span>
+      <span>web · API · CLI</span>
+      <span><span class="mono">qa video</span></span>
+      <span>since <span class="mono">v3.0.0</span></span>
+    </div>
+  </section>
+
+  <!-- 2 · THE MANUAL QA PROBLEM -->
+  <section class="slide" data-title="The manual QA problem">
+    <div class="slide-num">02 · the problem</div>
+    <h3 class="section">Manual QA is <em>slow</em>, unrecorded, and ends in a chat message.</h3>
+    <div class="two-col">
+      <ul class="bullets">
+        <li><b>Every round starts from zero.</b> <span class="muted">Someone clicks the same paths again after each fix.</span></li>
+        <li><b>Nothing is recorded.</b> <span class="muted">"Works for me" has no video, no steps, no output to look at.</span></li>
+        <li><b>Findings get lost.</b> <span class="muted">What the tester saw never reaches the code review or the fix.</span></li>
+      </ul>
+      <div class="callout danger">
+        <b>The pattern:</b> review says the diff looks right. It cannot say the app still works.
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · QA PLAN -->
+  <section class="slide" data-title="qa plan">
+    <div class="slide-num">03 · <span class="mono">qa plan</span></div>
+    <h3 class="section">Cases written <em>from the diff</em>.</h3>
+    <div class="two-col">
+      <div class="code-block">
+        <div class="code-head">
+          <span class="d r"></span><span class="d y"></span><span class="d g"></span>
+          <span class="file">your repo, on the feature branch</span>
+        </div>
+        <div class="code-body" style="white-space:pre-wrap"><span class="prompt">$</span> branchdiff <span class="f">qa plan</span>
+<span class="c"># compare against any branch, tag or commit</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa plan</span> --base main</div>
+      </div>
+      <ul class="bullets">
+        <li><b>Starts from the change.</b> <span class="muted">The case list is written from the diff against your default branch.</span></li>
+        <li><b>Says where to find it.</b> <span class="muted">The login role and menu path with exact labels, or the endpoint or command.</span></li>
+        <li><b>It is a plain file.</b> <span class="muted">Read it, edit it, add your own cases before anything runs.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4 · QA RUN -->
+  <section class="slide" data-title="qa run">
+    <div class="slide-num">04 · <span class="mono">qa run</span></div>
+    <h3 class="section">Explore once. <em>Replay</em> for free.</h3>
+    <div class="two-col">
+      <div class="code-block">
+        <div class="code-head">
+          <span class="d r"></span><span class="d y"></span><span class="d g"></span>
+          <span class="file">a round</span>
+        </div>
+        <div class="code-body" style="white-space:pre-wrap"><span class="c"># see the cost first, nothing starts</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa run</span> --estimate
+<span class="prompt">$</span> branchdiff <span class="f">qa run</span>
+<span class="c"># long round? run it in the background</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa run</span> --detach
+<span class="prompt">$</span> branchdiff <span class="f">qa logs</span> --follow</div>
+      </div>
+      <ul class="bullets">
+        <li><b>New cases are explored.</b> <span class="muted">An agent walks them and writes a replay script.</span></li>
+        <li><b>Unchanged cases replay.</b> <span class="muted">Zero tokens: no agent is started for them.</span></li>
+        <li><b>Findings come with evidence.</b> <span class="muted">Video for web cases, a transcript for API and CLI cases.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 · AI TESTER AND RECORDING -->
+  <section class="slide" data-title="AI tester and recording">
+    <div class="slide-num">05 · who runs it</div>
+    <h3 class="section">An AI tester, or <em>you</em>.</h3>
+    <div class="two-col">
+      <div class="code-block">
+        <div class="code-head">
+          <span class="d r"></span><span class="d y"></span><span class="d g"></span>
+          <span class="file">two other ways to test</span>
+        </div>
+        <div class="code-body" style="white-space:pre-wrap"><span class="c"># an AI walks the cases like a person would</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa test</span>
+
+<span class="c"># you test, branchdiff records</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa record</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa record</span> --platform cli</div>
+      </div>
+      <ul class="bullets">
+        <li><b><span class="mono">qa test</span></b> <span class="muted">Recorded browser, the agent's steps as subtitles, its notes pinned to the moment it saw a problem.</span></li>
+        <li><b><span class="mono">Runner: tester</span></b> <span class="muted">Mark a case and a tester walks it on every round, with no script. For judgment calls.</span></li>
+        <li><b><span class="mono">qa record</span></b> <span class="muted">Your own pass at zero tokens. Every mark becomes an open finding with a code hint; password-like fields are stored masked.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6 · FROM FINDING TO FIX -->
+  <section class="slide" data-title="From finding to fix">
+    <div class="slide-num">06 · findings to fix</div>
+    <h3 class="section">You decide what is broken. Then it gets <em>fixed</em>.</h3>
+    <div class="two-col">
+      <div class="code-block">
+        <div class="code-head">
+          <span class="d r"></span><span class="d y"></span><span class="d g"></span>
+          <span class="file">the fix loop</span>
+        </div>
+        <div class="code-body" style="white-space:pre-wrap"><span class="c"># the /qa review page</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa resolve</span> --recheck
+
+<span class="c"># or run, fix and re-check in one go</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa run</span> --resolve</div>
+      </div>
+      <ul class="bullets">
+        <li><b>The <span class="mono">/qa</span> page.</b> <span class="muted">Rounds, cases, video and findings. Confirm, dismiss or mark each one.</span></li>
+        <li><b>Into code review.</b> <span class="muted">"Export to review" turns a confirmed finding with a code location into a comment thread.</span></li>
+        <li><b>Re-check.</b> <span class="muted">Each fixed finding's case runs again: verified, not verified, or reopened.</span></li>
+        <li><b><span class="mono">must-fix</span></b> <span class="muted">findings always wait for a person.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7 · PLATFORMS AND SANDBOX -->
+  <section class="slide" data-title="Platforms and sandbox">
+    <div class="slide-num">07 · what it can test</div>
+    <h3 class="section">Web, API and CLI. On a <em>copy</em> of your data.</h3>
+    <div class="two-col">
+      <div class="code-block">
+        <div class="code-head">
+          <span class="d r"></span><span class="d y"></span><span class="d g"></span>
+          <span class="file">platforms and sandbox</span>
+        </div>
+        <div class="code-body" style="white-space:pre-wrap"><span class="c"># AI tester on command-line and API cases</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa test</span> --platform cli,api
+
+<span class="c"># draft a sandbox config, then start the copy</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa sandbox</span> detect
+<span class="prompt">$</span> branchdiff <span class="f">qa sandbox</span> up</div>
+      </div>
+      <ul class="bullets">
+        <li><b>Three kinds of target.</b> <span class="muted">Web apps in a real browser, HTTP APIs, and command-line tools.</span></li>
+        <li><b>Your database is only read.</b> <span class="muted">With a sandbox declared, QA tests a copy of your Postgres, SQLite or MongoDB database.</span></li>
+        <li><b>Your own server keeps running.</b> <span class="muted">QA starts its own copy of the app on a free port.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8 · QA VIDEO AND QA DEMOS -->
+  <section class="slide" data-title="qa video and qa demos">
+    <div class="slide-num">08 · the video</div>
+    <h3 class="section">A round you can <em>watch</em> and send.</h3>
+    <div class="two-col">
+      <div class="code-block">
+        <div class="code-head">
+          <span class="d r"></span><span class="d y"></span><span class="d g"></span>
+          <span class="file">videos</span>
+        </div>
+        <div class="code-body" style="white-space:pre-wrap"><span class="prompt">$</span> branchdiff <span class="f">qa video</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa video</span> --latest-per-case
+<span class="prompt">$</span> branchdiff <span class="f">qa demos</span>
+
+<span class="c"># narrated and subtitled, in your language</span>
+<span class="prompt">$</span> branchdiff <span class="f">qa video</span> --voice --subtitles --language bn</div>
+      </div>
+      <ul class="bullets">
+        <li><b><span class="mono">qa video</span></b> <span class="muted">One MP4 of a round: contents list, chapters, then each case's steps and recording.</span></li>
+        <li><b><span class="mono">qa demos</span></b> <span class="muted">Paced walkthroughs of passing cases, with a glowing cursor, click marks and step captions.</span></li>
+        <li><b>Your language.</b> <span class="muted">Bangla, Hindi, Arabic, Japanese, Chinese, Korean and any other script your voice program speaks.</span></li>
+        <li><b>Switch-off subtitles.</b> <span class="muted">A subtitle track a viewer can turn off or search.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 9 · WHAT IT COUNTS -->
+  <section class="slide" data-title="What it counts">
+    <div class="slide-num">09 · usage</div>
+    <h3 class="section">One command, <em>one run</em>.</h3>
+    <ul class="bullets">
+      <li><b>Free account.</b> <span class="muted">QA's AI runs use the same free branchdiff account as AI review.</span></li>
+      <li><b>One QA run per command.</b> <span class="muted"><span class="mono">qa plan</span>, <span class="mono">qa run</span> and <span class="mono">qa resolve</span> each count once, however many agents they start.</span></li>
+      <li><b>Replay-only rounds count nothing.</b></li>
+      <li><b>Your code stays on your machine.</b> <span class="muted">The account receives usage counts, not code, diffs or prompts. Your AI tool and its bill are yours.</span></li>
+    </ul>
+  </section>
+
+  <!-- 10 · HONEST SCOPE -->
+  <section class="slide" data-title="Honest scope">
+    <div class="slide-num">10 · honest scope</div>
+    <h3 class="section">What it does <em>not</em> do yet.</h3>
+    <ul class="bullets">
+      <li><b>No mobile, desktop or Electron apps.</b> <span class="muted">Web, API and CLI for now.</span></li>
+      <li><b>Video needs ffmpeg.</b> <span class="muted">Install it once; branchdiff does not bundle it.</span></li>
+      <li><b>Narration is off by default.</b> <span class="muted">Add <span class="mono">--voice</span>; it speaks with a voice program on your machine.</span></li>
+      <li><b>It does not replace your judgment.</b> <span class="muted">A tester case that finds nothing ends "AI checked" and waits for you to confirm.</span></li>
+    </ul>
+  </section>
+
+  <!-- 11 · RECAP -->
+  <section class="slide hero-slide" data-title="Recap">
+    <div class="slide-num">11 · recap</div>
+    <h3 class="section">Plan, run, decide, <em>fix</em>.</h3>
+    <p class="lead-p">The test pass becomes part of the change: written from the diff, recorded as it runs, and fed back into the fix.</p>
+    <ul class="checklist" style="max-width:60ch;margin-top:8px">
+      <li><span class="mono">qa plan</span> and <span class="mono">qa run</span>: cases from the diff, run by an AI, replayed for free.</li>
+      <li><span class="mono">qa record</span>: your own pass, recorded.</li>
+      <li><span class="mono">qa resolve</span>: fix what you confirmed, then re-check.</li>
+      <li><span class="mono">qa video</span> and <span class="mono">qa demos</span>: something to watch and share.</li>
+    </ul>
+    <div class="end-links">
+      <a class="primary" href="https://encryptioner.github.io/public-websites/any-page/#raw.githubusercontent.com/Encryptioner/blogs/refs/heads/master/presentations/P-5-branchdiff-features/index.html" target="_blank" rel="noopener">↑ Back to all decks</a>
+      <a class="ghost" href="https://encryptioner.github.io/public-websites/any-page/#raw.githubusercontent.com/Encryptioner/blogs/refs/heads/master/presentations/P-5-branchdiff-features/10-terminal-and-editor.html" target="_blank" rel="noopener">← 10 · Terminal &amp; Editor</a>
+    </div>
+  </section>
+
+</div>
+
+<!-- lightbox + overview -->
+<div class="dk-lightbox" id="lightbox">
+  <div class="dk-lb-close" title="Close (Esc)">✕</div>
+  <img id="lightboxImg" alt="">
+</div>
+
+<div class="dk-goto" id="gotoOverlay">
+  <input type="text" id="gotoInput" maxlength="2" inputmode="numeric" placeholder="1-11">
+</div>
+
+<div class="dk-help" id="helpOverlay">
+  <div class="dk-help-card">
+    <h3>Deck Controls</h3>
+    <table>
+      <tr><td><kbd>&rarr;</kbd> <kbd>Space</kbd></td><td>Next slide</td></tr>
+      <tr><td><kbd>&larr;</kbd></td><td>Previous slide</td></tr>
+      <tr><td><kbd>Home</kbd> / <kbd>End</kbd></td><td>First / last slide</td></tr>
+      <tr><td><kbd>1</kbd>&ndash;<kbd>9</kbd></td><td>Jump to slide N</td></tr>
+      <tr><td><kbd>O</kbd></td><td>Overview grid</td></tr>
+      <tr><td><kbd>G</kbd></td><td>Go to slide</td></tr>
+      <tr><td><kbd>F</kbd></td><td>Toggle fullscreen</td></tr>
+      <tr><td><kbd>B</kbd></td><td>Blackout screen</td></tr>
+      <tr><td><kbd>?</kbd></td><td>Toggle this help</td></tr>
+      <tr><td>Click left / right half</td><td>Prev / next slide</td></tr>
+      <tr><td>Swipe (touch)</td><td>Prev / next slide</td></tr>
+    </table>
+    <div class="close-hint">Press <kbd>?</kbd> or <kbd>Esc</kbd> to close</div>
+  </div>
+</div>
+<div class="dk-overview" id="overview">
+  <h3>All slides — click to jump</h3>
+  <div class="dk-overview-grid" id="overviewGrid"></div>
+</div>
+
+<script>
+Deck.mount({
+  slide: '.slide',
+  reveal: 'class',
+  progress: '#progress', curNum: '#curNum', totalNum: '#totalNum',
+  counter: '#counter', curTitle: '#curTitle',
+  hash: true, clickAdvance: true, swipe: true,
+  ignoreClick: 'a,button,input,.dk-nav,.dk-chrome,.dk-topbar,.dk-lightbox,.dk-overview,.fig,.callout,table,.code-block,.stat,.vs,.keys,.end-links',
+  lightbox: { toggle: 'class' },
+  overview: { titleSelector: 'h3.section, h1.title' },
+  goto: { overlay: '#gotoOverlay', input: '#gotoInput' },
+  help: { overlay: '#helpOverlay' },
+  blackout: true
+});
+
+</script>
+</body>
+</html>

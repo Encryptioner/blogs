@@ -23,7 +23,7 @@ native PR workflow and showing how branchdiff removes it.
 | Decision | Choice | Why |
 |---|---|---|
 | Structure | Multiple **standalone** HTML decks (one per theme) + an `index.html` navigation hub | User wants modular, linkable decks — not one mega-deck |
-| Scope | **10 themed decks** curating every feature group | Public-friendly; not exhausting; every feature group maps to one deck |
+| Scope | **11 themed decks** curating every feature group | Public-friendly; not exhausting; every feature group maps to one deck |
 | Screenshots | **Fresh captures** (11 UI shots) + existing conceptual diagrams (11) | Real, current UI; diagrams for flows that can't be screenshotted |
 | Visual identity | **GitHub-dark + neon mint** (matches a git tool's identity) | User pick |
 | CSS approach | **Self-contained custom CSS** (Style A architecture) recoloured to Style B palette | Robust through the raw-GitHub proxy — no Tailwind CDN dependency to fail; easy to template across decks |
@@ -54,6 +54,7 @@ blogs/presentations/P-5-branchdiff-features/
 ├── 08-multi-repo-auto.html       ← Deck 8
 ├── 09-change-map.html            ← Deck 9
 ├── 10-terminal-and-editor.html   ← Deck 10
+├── 11-qa-mode.html               ← Deck 11
 └── images/
     ├── 01-diff-unified.png       ← fresh capture
     ├── 02-diff-split.png
@@ -114,6 +115,7 @@ G1–G16 grouping. Nothing is dropped.
 | 7 | Repo Exploration | G13 history/blame/tree/search/branches/show/graph/commit-detail |
 | 8 | Multi-Repo Auto Cycles | multi-repo `auto` · `--repo-paths`/depth-1 discovery · `--repo-concurrency` · `--keep-servers` · discovery consent · cycle report · session-death resilience |
 | 9 | Change Map | zero-token change map · wiring/import graph · symbol-labeled edges · doc-comment fold-in · review-comment lead-in · toolbar view · PR-description insert |
+| 11 | QA Mode | `qa plan`/`run`/`test`/`record`/`resolve` · `/qa` page · web, API, CLI · `qa sandbox` · `qa video`/`qa demos` · narration and subtitles |
 | — | (hub) Get Started | G15 cross-platform install · self-update |
 
 ---
@@ -186,6 +188,7 @@ commands + output as text), not terminal screenshots — cleaner and matches the
 existing decks' `.code-block` pattern. Deck 8 (Multi-Repo Auto) uses code blocks
 exclusively — its content is terminal output (combined PR lists, cycle reports,
 server tallies), so it ships no screenshot or conceptual diagram of its own.
+Deck 11 (QA Mode) is also code blocks only: no screenshot or diagram.
 
 ---
 
@@ -414,18 +417,31 @@ on every feature slide — never describe an action without showing how to do it
 - **Assets:** none — code blocks only (terminal mockups for the `view` picker
   and the install commands).
 
+### Deck 11 — QA Mode
+- **Problem:** manual QA of a change is slow, nothing is recorded, and findings
+  never reach the fix loop.
+- **Solve:** an AI runs the manual test cases against the running app (or you
+  record your own pass), and confirmed findings go to a fixing agent.
+- **Features:** `qa plan` (cases from the diff), `qa run` (explore new, replay
+  unchanged at zero tokens, `--detach`, `qa logs --follow`), `qa test` and
+  `Runner: tester`, `qa record`, the `/qa` page, `qa resolve --recheck`,
+  `qa run --resolve`, web/API/CLI platforms, `qa sandbox`, `qa video`
+  (`--latest-per-case`, `--voice`, `--subtitles`, `--language`), `qa demos`,
+  run counting, honest scope (no mobile/desktop/Electron, ffmpeg needed).
+- **Assets:** none — code blocks only.
+
 ---
 
 ## 9. The hub (`index.html`)
 
 A standalone gallery page (same visual style) that:
-- Lists all 10 decks as cards (number, title, one-line problem, thumbnail) → each
-  links via `deckUrl(file)` (§4). A deck with no screenshot (decks 8, 9 and 10)
+- Lists all 11 decks as cards (number, title, one-line problem, thumbnail) → each
+  links via `deckUrl(file)` (§4). A deck with no screenshot (decks 8, 9, 10 and 11)
   renders a branded `no-thumb` placeholder instead of an empty box.
 - Has a **Get Started** section: install methods (npm/pnpm/yarn/pip/brew/scoop/apt/
   binary/npx) as copyable code chips + `branchdiff update` self-update note.
-- **Version coverage signal:** a `v2.3.2` badge in the topbar (the `.ver` class)
-  plus a hero line — "Decks cover branchdiff through v2.3.2 — multi-repo auto,
+- **Version coverage signal:** a `v3.0.0` badge in the topbar (the `.ver` class)
+  plus a hero line — "Decks cover branchdiff through v3.0.0 — multi-repo auto,
   detached server review, launchd-on-macOS / cron-on-Linux unattended runs,
   config file support, severity-gated approve, skip-PRs-by-size, a usage-stats
   dashboard with a Configs viewer, named reviewer-error reasons,
@@ -434,7 +450,9 @@ A standalone gallery page (same visual style) that:
   in-browser update badge, `(y/N)`-gated destructive commands with timestamped
   run logs, new diff-page shortcuts and a sortable file list, linkable Stats
   sections, and two new front doors: the `view` terminal picker and a VS Code
-  extension on Open VSX." Footer links to the user
+  extension on Open VSX — and 3.0.0 QA mode: an AI runs your manual test
+  cases on web apps, APIs and CLIs, with narrated video and demo
+  walkthroughs." Footer links to the user
   guide / changelog / GitHub. Bump both when a new version's features land.
 - **Data-driven:** decks come from a single `DECKS = [...]` array. Adding a deck =
   drop the file in the dir + add one `{n, file, title, hook, thumb}` entry. No
