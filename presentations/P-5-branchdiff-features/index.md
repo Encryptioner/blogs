@@ -451,7 +451,7 @@ A standalone gallery page (same visual style) that:
   run logs, new diff-page shortcuts and a sortable file list, linkable Stats
   sections, and two new front doors: the `view` terminal picker and a VS Code
   extension on Open VSX — and 3.0.0 QA mode: an AI runs your manual test
-  cases on web apps, APIs and CLIs, with narrated video and demo
+  cases on web apps, APIs and CLIs, with video (narration optional) and demo
   walkthroughs." Footer links to the user
   guide / changelog / GitHub. Bump both when a new version's features land.
 - **Data-driven:** decks come from a single `DECKS = [...]` array. Adding a deck =
