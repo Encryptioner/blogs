@@ -22,9 +22,13 @@ A ticket moves through stages: spec, plan, build, verify, review, QA, and pull r
 
 ![A ticket panel where the worker asks whether a gift card can be combined with a discount code](../../../assets/B-30/ticket.png)
 
+## Many repositories, many projects
+
+One board can hold many repositories and many projects. A project is an optional group of tickets with its own prefix, base branch and approvals, and it picks which of the board's repositories it uses. A single ticket can change several repositories at once. The worker is one AI run on one ticket's stage; the AI account, tool and model it runs on is its worker profile, which you can set per board, project or ticket.
+
 ## What stops for you
 
-A card's edge tells you its state: amber for an approval or a held ticket, rose for a question, red for blocked or failed, blue for running. `branchdiff yard status` lists what needs you with the command to run. The board never pushes on its own: only the pull request stage pushes, and branchdiff does it, not the AI worker.
+A card's edge tells you its state: amber for an approval or a held ticket, rose for a question, red for blocked or failed, blue for running. `branchdiff yard status` lists what needs you with the command to run. The AI worker never pushes. By default only the pull request stage pushes, and branchdiff does it; a project can also turn on **Allow push** so branchdiff pushes the ticket's branch after each finished stage.
 
 ## Check it from your phone
 
