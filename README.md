@@ -34,6 +34,11 @@ Blogs & Presentations on various topics. Check [Index](./INDEX.md) for complete 
 - [Configure Once, Review Everywhere - branchdiff's Config System and Multi-Repo auto](./topics/Productivity/branchdiff/Configure%20Once%2C%20Review%20Everywhere%20-%20branchdiff's%20Config%20System%20and%20Multi-Repo%20auto.md)
 - [Manage the Whole PR Lifecycle Without Leaving the Terminal - branchdiff's pr, sync, and session Commands](./topics/Productivity/branchdiff/Manage%20the%20Whole%20PR%20Lifecycle%20Without%20Leaving%20the%20Terminal%20-%20branchdiff's%20pr%2C%20sync%2C%20and%20session%20Commands.md)
 - [How branchdiff Grew Up - One Diff Tool's Journey From a Proof of Concept to a Self-Hosted Review Bot](./topics/Productivity/branchdiff/How%20branchdiff%20Grew%20Up%20-%20One%20Diff%20Tool's%20Journey%20From%20a%20Proof%20of%20Concept%20to%20a%20Self-Hosted%20Review%20Bot.md)
+- [Review AI-Written Code and Ship It - From a Task to a Merged Pull Request With branchdiff](./topics/Productivity/branchdiff/Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md)
+- [Hand a Ticket to an AI Board and Come Back to a Pull Request](./topics/Productivity/branchdiff/Hand%20a%20Ticket%20to%20an%20AI%20Board%20and%20Come%20Back%20to%20a%20Pull%20Request.md)
+- [Test a Pull Request in a Real Browser and Get the Run on Video](./topics/Productivity/branchdiff/Test%20a%20Pull%20Request%20in%20a%20Real%20Browser%20and%20Get%20the%20Run%20on%20Video.md)
+- [Review AI-Written Code Before You Push - A Self-Review Workflow With branchdiff](./topics/Productivity/branchdiff/Review%20AI-Written%20Code%20Before%20You%20Push%20-%20A%20Self-Review%20Workflow%20With%20branchdiff.md)
+- [Automatic Pull Request Review for a Team - Run branchdiff auto on a Schedule](./topics/Productivity/branchdiff/Automatic%20Pull%20Request%20Review%20for%20a%20Team%20-%20Run%20branchdiff%20auto%20on%20a%20Schedule.md)
 
 #### Software Business
 - [The Complete Guide to Software Business Models: How Tech Companies Actually Make Money](./topics/Software%20Business/The%20Complete%20Guide%20to%20Software%20Business%20Models:%20How%20Tech%20Companies%20Actually%20Make%20Money.md)
@@ -60,14 +65,10 @@ Blogs & Presentations on various topics. Check [Index](./INDEX.md) for complete 
 - [Domain-Driven Design](./presentations/P-6-domain-driven-design/index.html)
 - [Local Whisper — A Private AI Chatbot That Lives in Your Browser](./presentations/P-7-local-whisper/index.html)
 - [How branchdiff Grew Up — The Build Story](./presentations/P-8-branchdiff-journey/index.html)
-- [Review AI-Written Code and Ship It - From a Task to a Merged Pull Request With branchdiff](./topics/Productivity/branchdiff/Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md)
-- [Hand a Ticket to an AI Board and Come Back to a Pull Request](./topics/Productivity/branchdiff/Hand%20a%20Ticket%20to%20an%20AI%20Board%20and%20Come%20Back%20to%20a%20Pull%20Request.md)
-- [Test a Pull Request in a Real Browser and Get the Run on Video](./topics/Productivity/branchdiff/Test%20a%20Pull%20Request%20in%20a%20Real%20Browser%20and%20Get%20the%20Run%20on%20Video.md)
-- [Review AI-Written Code Before You Push - A Self-Review Workflow With branchdiff](./topics/Productivity/branchdiff/Review%20AI-Written%20Code%20Before%20You%20Push%20-%20A%20Self-Review%20Workflow%20With%20branchdiff.md)
-- [Automatic Pull Request Review for a Team - Run branchdiff auto on a Schedule](./topics/Productivity/branchdiff/Automatic%20Pull%20Request%20Review%20for%20a%20Team%20-%20Run%20branchdiff%20auto%20on%20a%20Schedule.md)
 - [Your Desk in Your Pocket — Remote Control for Mac & Ubuntu](./presentations/P-9-desk-in-your-pocket/index.html)
 - [Zed — The Editor That Treats Speed as a Feature](./presentations/P-10-zed-editor/index.html)
 - [Build Your Own IDE Extension — Idea to Publish](./presentations/P-11-build-your-own-ide-extension/index.html)
+- [From a Task to a Merged Pull Request — The Whole branchdiff Workflow](./presentations/P-12-task-to-merged-pull-request/index.html)
 
 
 ## Links
@@ -90,4 +91,3 @@ Blogs & Presentations on various topics. Check [Index](./INDEX.md) for complete 
 If you find my work useful, consider supporting it:
 
 [![SupportKori](https://img.shields.io/badge/SupportKori-☕-FFDD00?style=flat-square)](https://www.supportkori.com/mirmursalinankur)
-- [From a Task to a Merged Pull Request — The Whole branchdiff Workflow](./presentations/P-12-task-to-merged-pull-request/index.html)

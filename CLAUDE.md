@@ -50,7 +50,7 @@ The most common slip is registering content in one index and forgetting the othe
 | `INDEX.md` | Master numbered list — `## Blogs` (every new blog gets the next `B-NN`) and `## Presentations` (every new deck gets the next `P-N`) |
 | `README.md` | Topic-grouped blog links under `## Topics`, plus an entry under `## Presentations` |
 | `presentations/index.html` | The deck gallery hub — add one `.card` per new deck in the right topic group, and bump the `· N decks` count in the topbar to match the card count |
-| `presentations/docs/PUBLIC_LINKS.md` | Canonical public URL per deck (`## P-N — Title`) plus its companion blog line. HTML decks use the raw-content proxy URL; markdown decks/blogs use the GitHub blob URL. **This file is the one most often forgotten.** |
+| `presentations/docs/PUBLIC_LINKS.md` | Canonical public URL per deck (`## P-N — Title`) plus its companion blog line. Use the live site URL (`encryptioner.github.io/blogs/...`, available after publishing the site); GitHub blob URL only for markdown-only decks. **This file is the one most often forgotten.** |
 
 When in doubt, grep for the previous deck (e.g. `P-7`) — every file it appears in is a file the new deck must also touch.
 
