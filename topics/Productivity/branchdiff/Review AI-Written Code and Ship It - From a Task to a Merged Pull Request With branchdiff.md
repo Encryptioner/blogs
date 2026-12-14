@@ -16,7 +16,7 @@ Three things were missing. Nobody handed the task over in a way that could be re
 
 ![Task to pull request: board, review, QA, pull request, demo video](../../../assets/B-29/workflow.png)
 
-<!-- SCREENSHOT: the ticket board with three demo tickets (demo project "Cartly", never a real repository) -->
+![The ticket board of a made-up shop project: cards waiting for approval, asking a question, running and in chat](../../../assets/B-29/board.png)
 
 ## Step 1: hand over the task
 
@@ -44,7 +44,7 @@ branchdiff code resolve
 
 Comments carry a tag — must-fix, suggestion, nit, question — so you decide in seconds what blocks a merge. The review reads from git, so it works on a change you have not committed yet. More in [Review AI-written code before you push](./Review%20AI-Written%20Code%20Before%20You%20Push%20-%20A%20Self-Review%20Workflow%20With%20branchdiff.md).
 
-<!-- SCREENSHOT: a diff with a must-fix comment on one line (demo project) -->
+![A side-by-side diff with a verdict that lists one must-fix comment](../../../assets/B-29/diff.png)
 
 ## Step 3: test it in the real app
 

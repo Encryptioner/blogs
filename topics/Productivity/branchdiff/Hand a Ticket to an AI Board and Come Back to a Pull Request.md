@@ -20,7 +20,7 @@ Not sure yet? `branchdiff yard demo` adds three demo tickets and needs no AI too
 
 A ticket moves through stages: spec, plan, build, verify, review, QA, and pull request. You choose the starting set (a bug needs fewer than a feature). Each ticket runs in its own git checkout, so your working folder is never touched, and several tickets can run at once, up to what your plan allows.
 
-<!-- SCREENSHOT: ticket panel with a question waiting (demo project) -->
+![A ticket panel where the worker asks whether a gift card can be combined with a discount code](../../../assets/B-30/ticket.png)
 
 ## What stops for you
 

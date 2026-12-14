@@ -8,7 +8,7 @@ The first reviewer of AI-written code should be you, before anyone else sees it.
 
 Run `branchdiff` in the repository. The working tree opens in the browser as a diff you can switch between split, unified and full-file view. Comments pin to exact lines and carry a tag: must-fix, suggestion, nit or question.
 
-<!-- SCREENSHOT: a diff with a must-fix comment (demo project) -->
+![A side-by-side diff with a verdict that lists one must-fix comment](../../../assets/B-32/diff.png)
 
 ## Let your AI tool review it, then fix it
 

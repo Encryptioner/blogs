@@ -16,7 +16,7 @@ branchdiff qa
 
 Web cases run in a real Chromium browser. Command-line and API cases are recorded as a transcript. The app must be running; if it is down, cases are marked blocked and no AI tokens are spent. Use a dedicated test account, never a real one.
 
-<!-- SCREENSHOT: the QA page with one failing case and its recording (demo project) -->
+![The QA page with one failing case, its recording and the finding to confirm or dismiss](../../../assets/B-31/qa.png)
 
 ## You decide what is a bug
 
