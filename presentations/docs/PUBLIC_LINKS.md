@@ -60,6 +60,8 @@ Blog numbers (B-NN) match [`INDEX.md`](../../../INDEX.md).
   - Blog (B-20): https://github.com/Encryptioner/blogs/blob/master/topics/Productivity/branchdiff/Build%20Your%20Own%20CodeRabbit%20With%20branchdiff%20auto%20-%20Unattended%20AI%20PR%20Review%2C%20On%20Your%20Terms.md
 - Deck 10 — Terminal & Editor: https://encryptioner.github.io/public-websites/any-page/#raw.githubusercontent.com/Encryptioner/blogs/refs/heads/master/presentations/P-5-branchdiff-features/10-terminal-and-editor.html
   - Blog (B-28, extension half): https://github.com/Encryptioner/blogs/blob/master/topics/Development/Build%20Your%20Own%20IDE%20Extension%20-%20A%20Real-World%20Guide%20From%20Idea%20to%20Publish%20(VS%20Code%20and%20Others).md
+- Deck 11 — Board, QA, Showcase, Phone & Stats: https://encryptioner.github.io/public-websites/any-page/#raw.githubusercontent.com/Encryptioner/blogs/refs/heads/master/presentations/P-5-branchdiff-features/11-board-qa-showcase-phone-stats.html
+  - Blog (B-29): https://github.com/Encryptioner/blogs/blob/master/topics/Productivity/branchdiff/Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md
 
 ## P-6 — Domain-Driven Design
 
@@ -96,3 +98,9 @@ Blog numbers (B-NN) match [`INDEX.md`](../../../INDEX.md).
 
 - HTML deck: https://encryptioner.github.io/public-websites/any-page/#raw.githubusercontent.com/Encryptioner/blogs/refs/heads/master/presentations/P-11-build-your-own-ide-extension/index.html
 - Blog (B-28): https://github.com/Encryptioner/blogs/blob/master/topics/Development/Build%20Your%20Own%20IDE%20Extension%20-%20A%20Real-World%20Guide%20From%20Idea%20to%20Publish%20(VS%20Code%20and%20Others).md
+
+## P-12 — From a Task to a Merged Pull Request
+
+- HTML deck: https://encryptioner.github.io/public-websites/any-page/#raw.githubusercontent.com/Encryptioner/blogs/refs/heads/master/presentations/P-12-task-to-merged-pull-request/index.html
+- Blog (B-29): https://github.com/Encryptioner/blogs/blob/master/topics/Productivity/branchdiff/Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md
+- Follow-up posts: [B-30](https://github.com/Encryptioner/blogs/blob/master/topics/Productivity/branchdiff/Hand%20a%20Ticket%20to%20an%20AI%20Board%20and%20Come%20Back%20to%20a%20Pull%20Request.md), [B-31](https://github.com/Encryptioner/blogs/blob/master/topics/Productivity/branchdiff/Test%20a%20Pull%20Request%20in%20a%20Real%20Browser%20and%20Get%20the%20Run%20on%20Video.md), [B-32](https://github.com/Encryptioner/blogs/blob/master/topics/Productivity/branchdiff/Review%20AI-Written%20Code%20Before%20You%20Push%20-%20A%20Self-Review%20Workflow%20With%20branchdiff.md), [B-33](https://github.com/Encryptioner/blogs/blob/master/topics/Productivity/branchdiff/Automatic%20Pull%20Request%20Review%20for%20a%20Team%20-%20Run%20branchdiff%20auto%20on%20a%20Schedule.md)

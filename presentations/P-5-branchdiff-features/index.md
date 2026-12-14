@@ -419,7 +419,7 @@ on every feature slide — never describe an action without showing how to do it
 ## 9. The hub (`index.html`)
 
 A standalone gallery page (same visual style) that:
-- Lists all 10 decks as cards (number, title, one-line problem, thumbnail) → each
+- Lists all 11 decks as cards (number, title, one-line problem, thumbnail) → each
   links via `deckUrl(file)` (§4). A deck with no screenshot (decks 8, 9 and 10)
   renders a branded `no-thumb` placeholder instead of an empty box.
 - Has a **Get Started** section: install methods (npm/pnpm/yarn/pip/brew/scoop/apt/

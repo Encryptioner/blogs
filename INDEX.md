@@ -31,6 +31,11 @@
 26. Productivity: [Your Desk in Your Pocket - Free Remote Control for Mac & Ubuntu, Same Room or Anywhere on Earth](./topics/Productivity/Your%20Desk%20in%20Your%20Pocket%20-%20Free%20Remote%20Control%20for%20Mac%20%26%20Ubuntu%2C%20Same%20Room%20or%20Anywhere%20on%20Earth.md)
 27. Productivity: [When Your Desktop Needs You - Free Notifications From Mac & Ubuntu to Your Phone (and Why You'll Never Hear Its Speakers)](./topics/Productivity/When%20Your%20Desktop%20Needs%20You%20-%20Free%20Notifications%20From%20Mac%20%26%20Ubuntu%20to%20Your%20Phone%20(and%20Why%20You'll%20Never%20Hear%20Its%20Speakers).md)
 28. Development: [Build Your Own IDE Extension - A Real-World Guide From Idea to Publish (VS Code and Others)](./topics/Development/Build%20Your%20Own%20IDE%20Extension%20-%20A%20Real-World%20Guide%20From%20Idea%20to%20Publish%20(VS%20Code%20and%20Others).md)
+29. Productivity: [Review AI-Written Code and Ship It - From a Task to a Merged Pull Request With branchdiff](./topics/Productivity/branchdiff/Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md)
+30. Productivity: [Hand a Ticket to an AI Board and Come Back to a Pull Request](./topics/Productivity/branchdiff/Hand%20a%20Ticket%20to%20an%20AI%20Board%20and%20Come%20Back%20to%20a%20Pull%20Request.md)
+31. Productivity: [Test a Pull Request in a Real Browser and Get the Run on Video](./topics/Productivity/branchdiff/Test%20a%20Pull%20Request%20in%20a%20Real%20Browser%20and%20Get%20the%20Run%20on%20Video.md)
+32. Productivity: [Review AI-Written Code Before You Push - A Self-Review Workflow With branchdiff](./topics/Productivity/branchdiff/Review%20AI-Written%20Code%20Before%20You%20Push%20-%20A%20Self-Review%20Workflow%20With%20branchdiff.md)
+33. Productivity: [Automatic Pull Request Review for a Team - Run branchdiff auto on a Schedule](./topics/Productivity/branchdiff/Automatic%20Pull%20Request%20Review%20for%20a%20Team%20-%20Run%20branchdiff%20auto%20on%20a%20Schedule.md)
 
 ## Presentations
 0. All topics: [All Presentations — topic-grouped index](./presentations/index.html)
@@ -45,3 +50,4 @@
 9. Productivity: [Your Desk in Your Pocket — Remote Control for Mac & Ubuntu](./presentations/P-9-desk-in-your-pocket/index.html)
 10. Development: [Zed — The Editor That Treats Speed as a Feature](./presentations/P-10-zed-editor/index.html)
 11. Development: [Build Your Own IDE Extension — Idea to Publish](./presentations/P-11-build-your-own-ide-extension/index.html)
+12. Productivity: [From a Task to a Merged Pull Request — The Whole branchdiff Workflow](./presentations/P-12-task-to-merged-pull-request/index.html)
