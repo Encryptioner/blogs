@@ -13,7 +13,7 @@ import crypto from 'crypto';
 import { createRequire } from 'module';
 const MarkdownIt = createRequire(import.meta.url)(process.env.MDIT || 'markdown-it');
 
-const BASE = 'https://cdn.jsdelivr.net/gh/Encryptioner/blogs@master/';
+const BASE = 'https://raw.githubusercontent.com/Encryptioner/blogs/master/';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const md = new MarkdownIt({ html: true, linkify: true });
 

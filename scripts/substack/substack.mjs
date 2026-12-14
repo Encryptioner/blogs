@@ -13,8 +13,8 @@
 //                                 Substack only emails on a post's FIRST publish; a post that is already live is updated silently.
 //                                 Asks you to type "send" first; --yes skips the question (for scripts).
 //              --skip-check       push even if lint reports errors
-//              --images=substack|repo   substack (DEFAULT): upload every image to Substack and use those copies (no dependence on GitHub/jsDelivr
-//                                 or dev.to hotlinks, resized for phones). repo: keep the jsDelivr/original URLs
+//              --images=substack|repo   substack (DEFAULT): upload every image to Substack and use those copies (no dependence on GitHub
+//                                 or dev.to hotlinks, resized for phones). repo: keep the raw GitHub/original URLs
 //              --tables=list|image|auto   Substack has no tables. list (DEFAULT): list rows. image: every table as a rendered image (needs
 //                                 Chrome + ImageMagick). auto: lists for posts that also exist on dev.to, images for the rest
 //
@@ -35,7 +35,7 @@ const MarkdownIt = createRequire(import.meta.url)(process.env.MDIT || 'markdown-
 const IDS_FILE = path.join(ROOT, 'scripts/substack/post-ids.json');
 const ids = () => JSON.parse(fs.readFileSync(IDS_FILE, 'utf8'));
 const PUB = process.env.SUBSTACK_PUB || 'ankurmursalin';
-const CDN = 'https://cdn.jsdelivr.net/gh/Encryptioner/blogs@master/';
+const CDN = 'https://raw.githubusercontent.com/Encryptioner/blogs/master/'; // not jsDelivr: it 403s repos over 50 MB
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const [cmd, target = '', ...flags] = process.argv.slice(2);

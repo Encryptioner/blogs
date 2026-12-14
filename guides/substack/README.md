@@ -25,7 +25,7 @@ Follow `CLAUDE.md` (accessibility rules) plus these Substack-specific points. `c
 |---|---|
 | `# Title` once at the top, then `##` / `###` / `####` | The title becomes the Substack title; body headings are clamped to h2–h4. Never skip levels. |
 | **First paragraph = a real hook, 40–170 chars+** | It is the subtitle and the email/preview text (cut at 170 chars on a word boundary). Don't open with an image or a badge line. |
-| Every image has alt text and lives under `assets/B-NN/` (**never an external/dev.to link**), **pushed to `master`** | The converter reads images from the repo via `cdn.jsdelivr.net/gh/Encryptioner/blogs@master/…` (unpushed = 404), and `push` then re-hosts every image on Substack, so live posts do not depend on the repo or on third parties. `check` warns on external image links. |
+| Every image has alt text and lives under `assets/B-NN/` (**never an external/dev.to link**), **pushed to `master`** | The converter reads images from the repo via `raw.githubusercontent.com/Encryptioner/blogs/master/…` (unpushed = 404), and `push` then re-hosts every image on Substack, so live posts do not depend on the repo or on third parties. `check` warns on external image links. |
 | **First image = the cover** (right after the `# Title`), about **1200×630** (aspect 0.5–2.2) | It is the post's thumbnail and hero on the Substack homepage (Media feature layout), the social/OG image, and the blog site's card image (`blogs-and-presentations` ignores a first image outside that ratio, e.g. a 1000×420 dev.to banner or a 5:1 diagram). To use a wide banner, pad it to 1200×630 (original centered, blurred copy as background) — see `assets/B-28/cover.png`. Avoid covers with the title baked in on the left: the Media feature hero fades that side. |
 | Prefer PNG diagrams (see `guides/diagrams-guide.md`), light theme | Substack's site is light by default; a dark diagram on white looks like a hole. Wide diagrams (≥1200px) are fine, they scale down. |
 | Tag every code fence (`ts`, `bash`, `json`, `text` for ASCII diagrams) | Consistent monospace rendering. Keep lines ≤100 cols; Substack code blocks scroll sideways on phones. |
@@ -100,7 +100,7 @@ MCP the JSON is handed to the page through an injected `<input type=file>` + `up
    diagrams with transparent backgrounds are the usual victims; use opaque light backgrounds on diagrams.
 
 ### Covers (what is set, and why some posts have none)
-- Publishing auto-fills `cover_image` from the post's first image (as the jsDelivr URL). The CLI/`brand` flow then re-hosts it on Substack
+- Publishing auto-fills `cover_image` from the post's first image (as the raw GitHub URL). The CLI/`brand` flow then re-hosts it on Substack
   and sets it explicitly when the image's aspect ratio is 0.5–2.2 (**17 posts**: B-2, 6–12, 15–18, 23–26, 28).
 - Awkward auto covers (**B-1, 13, 14, 20, 21, 22**: tiny logo, very wide/narrow diagrams) and none at all (**B-3, 4, 5, 19, 27**: no
   image in the post). Fix = put a ~1200×630 image first in the blog (see the cover row in §1; `assets/B-28/cover.png` is the recipe).
