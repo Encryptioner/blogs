@@ -36,11 +36,11 @@
   <section class="slide hero-slide active" data-title="Local-First &amp; Private">
     <span class="badge"><span class="dot"></span> Deck 02 · branchdiff features</span>
     <h1 class="title">100% local-first &amp; <em>private</em>.</h1>
-    <h2 class="subtitle">The diff never leaves your machine. No telemetry, no signup, no API key — and your comments, viewed markers, and UI state survive a reboot, a force-push, and a fresh clone.</h2>
+    <h2 class="subtitle">The diff never leaves your machine. Your code is never sent to branchdiff — and your comments, viewed markers, and UI state survive a reboot, a force-push, and a fresh clone.</h2>
     <div class="hero-meta">
       <span><span class="mono">0</span> outbound calls</span>
       <span><span class="mono">~/.branchdiff/</span> SQLite sessions</span>
-      <span><span class="mono">no</span> auth, no key, no signup</span>
+      <span><span class="mono">your code</span> never sent to branchdiff</span>
       <span><span class="mono">localhost:5391</span></span>
     </div>
   </section>
@@ -75,7 +75,7 @@
       <div class="stat"><div class="num">1</div><div class="label">Repo fingerprint</div><div class="desc">state follows the repo, not the path</div></div>
     </div>
     <div class="callout accent" style="margin-top:22px">
-      <b>No telemetry, no API key, no signup.</b> The only network calls are the ones you explicitly trigger — approve a PR, post a comment, fetch a branch.
+      <b>Your code is never sent to branchdiff.</b> The account service receives only run counts, durations and token totals. The only network calls are the ones you explicitly trigger — approve a PR, post a comment, fetch a branch.
     </div>
   </section>
 
@@ -99,8 +99,8 @@
     <div class="cols-3-2">
       <ul class="bullets">
         <li><b>No daemon listening on the open internet.</b> <span class="muted">The server binds to localhost; only your browser on the same machine can reach it.</span></li>
-        <li><b>No telemetry, no analytics.</b> <span class="muted">Zero outbound traffic in steady state — confirmable with any network monitor.</span></li>
-        <li><b>No API key, no signup.</b> <span class="muted">No account on a branchdiff server exists — there is no branchdiff server.</span></li>
+        <li><b>Your code stays here.</b> <span class="muted">Viewing a diff makes no network calls; the account service gets run counts, durations and token totals for AI runs, never your code.</span></li>
+        <li><b>No branchdiff API key for viewing.</b> <span class="muted">Viewing and commenting need no account. AI runs use your own AI tool and its bill, and count against your branchdiff account.</span></li>
         <li><b>The only network calls</b> are user-triggered: <span class="mono">gh</span> for GitHub, Bitbucket REST for posting comments or PR actions.</li>
         <li><b>Open source.</b> <span class="muted">You can read every line of the network path before you trust it with proprietary code.</span></li>
       </ul>
@@ -292,7 +292,7 @@
   <section class="slide hero-slide" data-title="Recap">
     <div class="slide-num">13 · recap</div>
     <h3 class="section">Local-first, in one line.</h3>
-    <p class="lead-p">No outbound traffic, no telemetry, no signup. SQLite under <span class="mono">~/.branchdiff/</span> survives reboots and force-pushes. A repo fingerprint means state follows the repo. Stale tabs can't silently corrupt a fresh server.</p>
+    <p class="lead-p">Your code is never sent to branchdiff. SQLite under <span class="mono">~/.branchdiff/</span> survives reboots and force-pushes. A repo fingerprint means state follows the repo. Stale tabs can't silently corrupt a fresh server.</p>
     <ul class="checklist" style="max-width:62ch;margin-top:8px">
       <li>Plain Node HTTP bound to localhost — compliance-friendly, auditable.</li>
       <li>SQLite sessions: threads, replies, viewed markers, collapse state, tours.</li>

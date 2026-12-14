@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>branchdiff · 12 — From a Task to a Merged Pull Request</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2288%22>⎇</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Encryptioner/blogs@master/presentations/assets/css/deck-chrome.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Encryptioner/blogs@master/presentations/assets/css/deck-mobile.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Encryptioner/blogs@master/presentations/assets/css/branchdiff.css">
+<script src="https://cdn.jsdelivr.net/gh/Encryptioner/blogs@master/presentations/assets/js/deck.js"></script>
+</head>
+<body>
+
+<div class="dk-topbar"><div class="dk-progress" id="progress"></div></div>
+
+<div class="dk-chrome">
+  <span class="dk-pill"><span class="dk-num" id="curNum">01</span> / <span id="totalNum"></span></span>
+  <span class="dk-pill dk-title" id="curTitle">Title</span>
+</div>
+
+<nav class="dk-nav">
+  <button data-dk="prev" title="Previous (←)">‹</button>
+  <span class="dk-count" id="counter">01</span>
+  <button data-dk="next" title="Next (→)">›</button>
+  <button data-dk="overview" title="Overview (O)">▦</button>
+  <button data-dk="goto" title="Go to slide (G)">#</button>
+  <button data-dk="help" title="Help (?)">?</button>
+  <button data-dk="fullscreen" title="Fullscreen (F)">⛶</button>
+</nav>
+
+<div class="deck" id="deck">
+  <!-- 1 · HERO -->
+  <section class="slide hero-slide active" data-title="From a task to a merged pull request">
+    <span class="badge"><span class="dot"></span> Deck 12 · the whole workflow</span>
+    <h1 class="title">AI writes code fast. <em>Knowing it works</em> is the hard part.</h1>
+    <h2 class="subtitle">One change, followed from a task to a merged pull request: hand it over, trust what you merge, show that it works. Everything runs on your own computer.</h2>
+    <div class="hero-meta"><span>branchdiff {{VERSION}}</span><span>board · review · QA · video</span></div>
+  </section>
+
+  <!-- 2 · PROBLEM -->
+  <section class="slide" data-title="The problem">
+    <div class="slide-num">02 · the problem</div>
+    <h3 class="section">The diff is bigger than <em>your attention</em>.</h3>
+    <p class="lead-p">The AI tool comes back with twelve files. Its own tests pass, because it wrote them. You skim the diff on a hosted pull request and merge. Two days later someone finds the empty-cart case.</p>
+    <ul class="bullets">
+      <li><b>Nothing repeatable</b> <span class="muted">handed the task over.</span></li>
+      <li><b>Nothing checked</b> <span class="muted">the change line by line.</span></li>
+      <li><b>Nothing ran</b> <span class="muted">the real app and watched it.</span></li>
+    </ul>
+  </section>
+
+  <!-- 3 · FLOW -->
+  <section class="slide" data-title="The path">
+    <div class="slide-num">03 · the path</div>
+    <h3 class="section">Three steps, <em>one page each</em>.</h3>
+    <div class="fig">
+      <img src="../../assets/B-29/workflow.png" alt="Task to pull request: board, review, QA, pull request, demo video" loading="lazy" />
+      <div class="fig-caption">Show the page, ask your AI tool in plain words, keep the terminal command as the second way.</div>
+    </div>
+  </section>
+
+  <!-- 4 · HAND OVER -->
+  <section class="slide" data-title="Hand over a task">
+    <div class="slide-num">04 · hand over a task</div>
+    <h3 class="section">A ticket board your AI tool <em>works through</em>.</h3>
+    <p class="lead-p">Add a ticket. Your AI tool works it stage by stage — spec, plan, build, review, QA — in its own git checkout. Your own checkout is never touched, and it stops for you where you asked.</p>
+    <div class="code-block">
+      <div class="code-head"><span class="d r"></span><span class="d y"></span><span class="d g"></span><span class="file">terminal</span></div>
+      <div class="code-body"><span class="prompt">$</span> branchdiff <span class="f">yard</span>
+<span class="prompt">$</span> branchdiff yard add --title "Export cart to CSV"
+<span class="prompt">$</span> branchdiff yard status      <span class="c"># what needs you</span></div>
+    </div>
+    <div class="callout">Or ask: <i>"Start the branchdiff board and add a ticket: export the cart to CSV."</i></div>
+  </section>
+
+  <!-- 5 · TRUST: REVIEW -->
+  <section class="slide" data-title="Review on the exact lines">
+    <div class="slide-num">05 · trust what you merge</div>
+    <h3 class="section">Review on the <em>exact lines</em>, before you push.</h3>
+    <p class="lead-p">The diff opens in your browser with tagged comments: must-fix, suggestion, nit, question. Your AI tool reviews it, then fixes what it found.</p>
+    <div class="code-block">
+      <div class="code-head"><span class="d r"></span><span class="d y"></span><span class="d g"></span><span class="file">terminal</span></div>
+      <div class="code-body"><span class="prompt">$</span> branchdiff code review
+<span class="prompt">$</span> branchdiff code resolve</div>
+    </div>
+  </section>
+
+  <!-- 6 · TRUST: QA -->
+  <section class="slide" data-title="Test the running app">
+    <div class="slide-num">06 · trust what you merge</div>
+    <h3 class="section">Test the <em>running app</em>, not just the code.</h3>
+    <p class="lead-p">QA runs the ticket's test cases in a real browser and records each one. A failure becomes a finding you confirm or dismiss. Confirmed ones go to your AI tool to fix. Unchanged cases replay at 0 AI tokens.</p>
+    <div class="code-block">
+      <div class="code-head"><span class="d r"></span><span class="d y"></span><span class="d g"></span><span class="file">terminal</span></div>
+      <div class="code-body"><span class="prompt">$</span> branchdiff qa run ABC-123
+<span class="prompt">$</span> branchdiff qa              <span class="c"># decide on the page</span></div>
+    </div>
+  </section>
+
+  <!-- 7 · SHOW -->
+  <section class="slide" data-title="Show that it works">
+    <div class="slide-num">07 · show that it works</div>
+    <h3 class="section">A video beats a <em>paragraph</em>.</h3>
+    <p class="lead-p">Screenshots, clips and the QA round become one captioned video, with optional narration, and a note to paste on the pull request. A plain render needs no AI and no account.</p>
+    <div class="code-block">
+      <div class="code-head"><span class="d r"></span><span class="d y"></span><span class="d g"></span><span class="file">terminal</span></div>
+      <div class="code-body"><span class="prompt">$</span> branchdiff showcase --qa ABC-123</div>
+    </div>
+  </section>
+
+  <!-- 8 · TEAM + PHONE -->
+  <section class="slide" data-title="Team and phone">
+    <div class="slide-num">08 · beyond one change</div>
+    <h3 class="section">For a team, and <em>for your phone</em>.</h3>
+    <ul class="bullets">
+      <li><b>Automatic review.</b> <span class="muted"><span class="mono">branchdiff auto</span> reviews each open pull request with new commits, once or on a schedule.</span></li>
+      <li><b>Phone access.</b> <span class="muted"><span class="mono">branchdiff remote on</span> shares every page with your own devices over Tailscale.</span></li>
+      <li><b>Stats.</b> <span class="muted">Runs, tokens and cost per tool and repository, on a page.</span></li>
+    </ul>
+  </section>
+
+  <!-- 9 · PRIVACY -->
+  <section class="slide" data-title="Your code stays yours">
+    <div class="slide-num">09 · your code stays yours</div>
+    <h3 class="section">Your code is <em>never sent to branchdiff</em>.</h3>
+    <p class="lead-p">The AI tool and its token bill are yours. The account service receives run counts, durations and token totals so limits work. It is free to start; see the pricing page for the current plans.</p>
+  </section>
+
+  <!-- 10 · RECAP -->
+  <section class="slide hero-slide" data-title="Recap">
+    <div class="slide-num">10 · recap</div>
+    <h3 class="section">Hand over. Trust. <em>Show.</em></h3>
+    <p class="lead-p"><b>Do one thing next:</b> install it with <span class="mono">npm install -g @encryptioner/branchdiff</span>, run <span class="mono">branchdiff</span> in a git repository, then watch the videos.</p>
+    <p class="lead-p">Overview video: {{YOUTUBE_OVERVIEW_DESKTOP}}</p>
+    <div class="end-links">
+      <a class="primary" href="https://encryptioner.github.io/branchdiff-releases/videos.html" target="_blank" rel="noopener">↗ Videos page</a>
+      <a class="ghost" href="https://encryptioner.github.io/branchdiff-releases/" target="_blank" rel="noopener">↗ branchdiff website</a>
+      <a class="ghost" href="https://github.com/Encryptioner/blogs/blob/master/topics/Productivity/branchdiff/Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md" target="_blank" rel="noopener">↗ Read the post</a>
+      <a class="ghost" href="https://encryptioner.github.io/public-websites/any-page/#raw.githubusercontent.com/Encryptioner/blogs/refs/heads/master/presentations/index.html" target="_blank" rel="noopener">↑ Back to all decks</a>
+    </div>
+  </section>
+
+</div>
+<!-- lightbox + overlays -->
+<div class="dk-lightbox" id="lightbox">
+  <div class="dk-lb-close" title="Close (Esc)">✕</div>
+  <img id="lightboxImg" alt="">
+</div>
+
+<div class="dk-goto" id="gotoOverlay">
+  <input type="text" id="gotoInput" maxlength="2" inputmode="numeric" placeholder="1-10">
+</div>
+
+<div class="dk-help" id="helpOverlay">
+  <div class="dk-help-card">
+    <h3>Deck Controls</h3>
+    <table>
+      <tr><td><kbd>&rarr;</kbd> <kbd>Space</kbd></td><td>Next slide</td></tr>
+      <tr><td><kbd>&larr;</kbd></td><td>Previous slide</td></tr>
+      <tr><td><kbd>Home</kbd> / <kbd>End</kbd></td><td>First / last slide</td></tr>
+      <tr><td><kbd>1</kbd>&ndash;<kbd>9</kbd></td><td>Jump to slide N</td></tr>
+      <tr><td><kbd>O</kbd></td><td>Overview grid</td></tr>
+      <tr><td><kbd>G</kbd></td><td>Go to slide</td></tr>
+      <tr><td><kbd>F</kbd></td><td>Toggle fullscreen</td></tr>
+      <tr><td><kbd>B</kbd></td><td>Blackout screen</td></tr>
+      <tr><td><kbd>?</kbd></td><td>Toggle this help</td></tr>
+      <tr><td>Click left / right half</td><td>Prev / next slide</td></tr>
+      <tr><td>Swipe (touch)</td><td>Prev / next slide</td></tr>
+    </table>
+    <div class="close-hint">Press <kbd>?</kbd> or <kbd>Esc</kbd> to close</div>
+  </div>
+</div>
+
+<div class="dk-overview" id="overview">
+  <h3>All slides — click to jump</h3>
+  <div class="dk-overview-grid" id="overviewGrid"></div>
+</div>
+
+<script>
+Deck.mount({
+  slide: '.slide',
+  reveal: 'class',
+  progress: '#progress', curNum: '#curNum', totalNum: '#totalNum',
+  counter: '#counter', curTitle: '#curTitle',
+  hash: true, clickAdvance: true, swipe: true,
+  ignoreClick: 'a,button,input,.dk-nav,.dk-chrome,.dk-topbar,.dk-lightbox,.dk-overview,.fig,.callout,table,.code-block,.stat,.vs,.keys,.end-links',
+  lightbox: { toggle: 'class' },
+  overview: { titleSelector: 'h3.section, h1.title' },
+  goto: { overlay: '#gotoOverlay', input: '#gotoInput' },
+  help: { overlay: '#helpOverlay' },
+  blackout: true
+});
+</script>
+
+<script data-deck-link-shim>
+/* Injected by blogs-and-presentations sync — keeps deck links on this site. */
+(function () {
+  var RAW = /(?:^|#)(?:https?:\/\/)?raw\.githubusercontent\.com\/[^/]+\/[^/]+\/(?:refs\/heads\/)?[^/]+\/(.+)$/;
+  var ROOT = "presentations/P-12-task-to-merged-pull-request/";
+  var INDEX = "presentations/index.html";
+  var FEED = "/blogs/?type=presentation";
+
+  document.addEventListener('click', function (event) {
+    var link = event.target && event.target.closest && event.target.closest('a[href]');
+    if (!link) return;
+    var match = RAW.exec(link.getAttribute('href') || '');
+    if (!match) return;
+
+    var target;
+    try { target = decodeURIComponent(match[1]); } catch (e) { return; }
+
+    if (target === INDEX) {
+      event.preventDefault();
+      // A site page, not deck content — leave the iframe.
+      (window.top || window).location.href = FEED;
+      return;
+    }
+    if (target.indexOf(ROOT) !== 0) return;
+    event.preventDefault();
+    window.location.href = target.slice(ROOT.length);
+  }, true);
+})();
+</script>
+</body>
+</html>
