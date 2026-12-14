@@ -1,0 +1,57 @@
+# Hand a Ticket to an AI Board and Come Back to a Pull Request
+
+![Flow of a ticket on the board: worker runs stages, asks you when needed, then opens a pull request](../../../assets/B-30/cover.png)
+
+You describe a task to your AI tool, then sit and watch it work. That is the pain: the tool is fast, but you are tied to the chat. The branchdiff ticket board fixes it. Add a ticket, let your AI tool work it through its stages in its own git checkout, and come back when it needs you or when the pull request is open.
+
+## Add a ticket and start the board
+
+Ask your AI tool: *"Start the branchdiff board and add a ticket called Export cart to CSV."* Or in a terminal:
+
+```bash
+branchdiff yard
+branchdiff yard add --title "Export cart to CSV" --desc "From the cart page"
+branchdiff yard status
+```
+
+Not sure yet? `branchdiff yard demo` adds three demo tickets and needs no AI tool.
+
+## What the worker does
+
+A ticket moves through stages: spec, plan, build, verify, review, QA, and pull request. You choose the starting set (a bug needs fewer than a feature). Each ticket runs in its own git checkout, so your working folder is never touched, and several tickets can run at once, up to what your plan allows.
+
+<!-- SCREENSHOT: ticket panel with a question waiting (demo project) -->
+
+## What stops for you
+
+A card's edge tells you its state: amber for an approval or a held ticket, rose for a question, red for blocked or failed, blue for running. `branchdiff yard status` lists what needs you with the command to run. The board never pushes on its own: only the pull request stage pushes, and branchdiff does it, not the AI worker.
+
+## Check it from your phone
+
+`branchdiff remote on` shares the board with your own devices over Tailscale, so you can answer a question from the sofa.
+
+## Try it
+
+**Do one thing next:** install it with `npm install -g @encryptioner/branchdiff`, run `branchdiff` in a git repository, then watch the short videos at [the videos page](https://encryptioner.github.io/branchdiff-releases/videos.html).
+
+Watch it: {{YOUTUBE__DESKTOP}} · on a phone: {{YOUTUBE__MOBILE}}
+
+This is one part of a longer story: [from a task to a merged pull request](./Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md). The [videos page](https://encryptioner.github.io/branchdiff-releases/videos.html) has every part.
+
+---
+
+## Let's Connect
+
+I am always excited to hear what you are building. If this helped, or if you have questions about your own review and testing workflow:
+
+- **Website**: [encryptioner.github.io](https://encryptioner.github.io)
+- **LinkedIn**: [Mir Mursalin Ankur](https://www.linkedin.com/in/mir-mursalin-ankur)
+- **GitHub**: [@Encryptioner](https://github.com/Encryptioner)
+- **X (Twitter)**: [@AnkurMursalin](https://twitter.com/AnkurMursalin)
+- **Technical Writing**: [Nerddevs](https://nerddevs.com/author/ankur/)
+
+*branchdiff install guide, videos, pricing and changelog: [encryptioner.github.io/branchdiff-releases](https://encryptioner.github.io/branchdiff-releases/)*
+
+> **Stay in touch.** Get new posts in your inbox: [subscribe to my newsletter on Substack](https://ankurmursalin.substack.com/).
+>
+> **Support my work.** If this helped, you can [support me on SupportKori](https://www.supportkori.com/mirmursalinankur). Thank you.

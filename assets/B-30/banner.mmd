@@ -1,0 +1,4 @@
+flowchart LR
+    A["Add ticket"] --> B["Worker runs stages<br/>in its own checkout"] --> C{"Needs you?"}
+    C -- "yes" --> D["Answer or approve<br/>on the board"] --> B
+    C -- "no" --> E["Pull request"]

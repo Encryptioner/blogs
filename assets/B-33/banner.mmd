@@ -1,0 +1,4 @@
+flowchart LR
+    A["Open pull requests"] --> B{"New commits<br/>since last review?"}
+    B -- "yes" --> C["AI review,<br/>verdict gate"] --> D["Comments and verdict<br/>posted to the PR"]
+    B -- "no" --> E["Skipped"]
