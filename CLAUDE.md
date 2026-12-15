@@ -100,6 +100,19 @@ Content from this repository is published to:
 - Nerddevs (https://nerddevs.com/author/ankur/)
 - Substack (https://ankurmursalin.substack.com/) — all blogs B-1..B-28; workflow, scripts and brand kit in `guides/substack/README.md`. Markdown is the single source: no Substack-only edits in the converter. Check with `node scripts/substack/substack.mjs check <B-N|all>`, push with `push <B-N>`; a live post only changes after re-publishing (the CLI does it); never email subscribers unless asked (`--send-email`). Tables become list rows (Substack has none).
 
+### Guides (`topics/Guides/`), generated from the branchdiff repo
+
+`topics/Guides/<series>/*.md` is the **Guides** section of the site (`/guides`, each page at `/guide/<slug>`), separate from blogs and presentations. Today it holds one series, `topics/Guides/branchdiff/`: a start page, "branchdiff workflow guides: start here", plus one guide per workflow (eleven in all, ids `G-1` to `G-11`, images in `assets/G-N/`). These files are **generated** from the private branchdiff repo's `docs/workflows/user/*.md`: do not hand-edit them, change the user page there and resync. The developer half of those guides is private and never appears here.
+
+- **Not blogs:** guides have no `B-N`. They are listed under `## Guides` in `INDEX.md` and `README.md` (not under `## Blogs`), so `substack.mjs` (which reads `## Blogs`) never sees them. Never push a guide to Substack, DEV.to or Medium; they are reference pages, not newsletter stories.
+- **Order:** each guide starts with a front-matter block `order: N` (the start page is 0); the site generator uses it to order a series. A new series is a new folder under `topics/Guides/`; its folder name is the series name.
+- **Who runs the sync:** whoever works in the branchdiff repo (`../branchdiff`), with this repo cloned next to it. Process doc there: `docs/dev-guide/WORKFLOW-GUIDES.md`; commands `node docs/workflows/site/build.mjs --sync-blog` (dry run) and `--sync-blog --write`.
+- **What `--write` does here:** copies the posts and each guide's own `assets/G-N/` (WebP stills only: no video, no other media) and adds one line per new guide to the `## Guides` lists of `INDEX.md` and `README.md`. It never commits, pushes, publishes or rebuilds the site, and it refuses to run if this tree has uncommitted changes.
+- **After a write, here:** make the branch (`G-<first>/task/v1/branchdiff-guides`), read every guide against this file's rules (cover, alt text, heading levels, no repeated picture, closing block), commit, open the PR, then rebuild the site (below). Show the guides to the owner before publishing.
+- **Titles are frozen once published.** A guide's address (`/guide/<slug>/`) comes from its title and is quoted in branchdiff's bundled Guideline and in `branchdiff-releases` (`llms.txt`). Never rename a guide here; the sync refuses it. If a rename is unavoidable, the branchdiff repo's `node docs/workflows/check.mjs --links` lists every place to change.
+- **Videos** are not stored here. Each guide links its YouTube video directly (set in branchdiff's `docs/workflows/workflows.json` `youtube`).
+- **Needs the generator change:** the Guides section exists only in the site generator version that knows the `guide` type (`various-projects/blogs-and-presentations`, branch `guides/master/v1/add-guides-section`). Publish the site from a generator that has it, or guides would build as plain blog posts.
+
 ### Publishing the site
 The public site (https://encryptioner.github.io/blogs/, served from `docs/`) is generated; never edit `docs/` by hand. After blog content (`topics/`, `presentations/`, `assets/`) is merged to `master`:
 ```bash

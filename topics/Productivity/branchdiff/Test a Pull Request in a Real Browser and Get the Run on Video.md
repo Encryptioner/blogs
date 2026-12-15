@@ -44,6 +44,8 @@ This is one part of a longer story: [from a task to a merged pull request](./Rev
 
 ---
 
+**Want the reference version?** The [QA guide](../../Guides/branchdiff/branchdiff%20workflow%20guide%20-%20QA.md) covers how a QA round, its findings and its video fit together, with screenshots from a demo project.
+
 ## Let's Connect
 
 I am always excited to hear what you are building. If this helped, or if you have questions about your own review and testing workflow:
