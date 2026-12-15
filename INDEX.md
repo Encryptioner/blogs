@@ -34,8 +34,20 @@
 29. Productivity: [Review AI-Written Code and Ship It - From a Task to a Merged Pull Request With branchdiff](./topics/Productivity/branchdiff/Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md)
 30. Productivity: [Hand a Ticket to an AI Board and Come Back to a Pull Request](./topics/Productivity/branchdiff/Hand%20a%20Ticket%20to%20an%20AI%20Board%20and%20Come%20Back%20to%20a%20Pull%20Request.md)
 31. Productivity: [Test a Pull Request in a Real Browser and Get the Run on Video](./topics/Productivity/branchdiff/Test%20a%20Pull%20Request%20in%20a%20Real%20Browser%20and%20Get%20the%20Run%20on%20Video.md)
-32. Productivity: [Review AI-Written Code Before You Push - A Self-Review Workflow With branchdiff](./topics/Productivity/branchdiff/Review%20AI-Written%20Code%20Before%20You%20Push%20-%20A%20Self-Review%20Workflow%20With%20branchdiff.md)
-33. Productivity: [Automatic Pull Request Review for a Team - Run branchdiff auto on a Schedule](./topics/Productivity/branchdiff/Automatic%20Pull%20Request%20Review%20for%20a%20Team%20-%20Run%20branchdiff%20auto%20on%20a%20Schedule.md)
+
+## Guides
+
+1. Guides: [branchdiff workflow guides: start here](./topics/Guides/branchdiff/branchdiff%20workflow%20guides%20-%20start%20here.md)
+2. Guides: [branchdiff workflow guide: Yard task board](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Yard%20task%20board.md)
+3. Guides: [branchdiff workflow guide: See and review a change](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20See%20and%20review%20a%20change.md)
+4. Guides: [branchdiff workflow guide: AI review and fix](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20AI%20review%20and%20fix.md)
+5. Guides: [branchdiff workflow guide: QA](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20QA.md)
+6. Guides: [branchdiff workflow guide: Showcase video](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Showcase%20video.md)
+7. Guides: [branchdiff workflow guide: Auto PR review](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Auto%20PR%20review.md)
+8. Guides: [branchdiff workflow guide: Account and plans](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Account%20and%20plans.md)
+9. Guides: [branchdiff workflow guide: Stats](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Stats.md)
+10. Guides: [branchdiff workflow guide: Phone and remote](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Phone%20and%20remote.md)
+11. Guides: [branchdiff workflow guide: Browse and search](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Browse%20and%20search.md)
 
 ## Presentations
 0. All topics: [All Presentations — topic-grouped index](./presentations/index.html)

@@ -42,7 +42,7 @@ branchdiff code review
 branchdiff code resolve
 ```
 
-Comments carry a tag — must-fix, suggestion, nit, question — so you decide in seconds what blocks a merge. The review reads from git, so it works on a change you have not committed yet. More in [Review AI-written code before you push](./Review%20AI-Written%20Code%20Before%20You%20Push%20-%20A%20Self-Review%20Workflow%20With%20branchdiff.md).
+Comments carry a tag — must-fix, suggestion, nit, question — so you decide in seconds what blocks a merge. The review reads from git, so it works on a change you have not committed yet. More in [Review AI-written code before you push](../../Guides/branchdiff/branchdiff%20workflow%20guide%20-%20AI%20review%20and%20fix.md).
 
 ![A side-by-side diff with a verdict that lists one must-fix comment](../../../assets/B-29/diff.png)
 
@@ -72,7 +72,7 @@ Paste the video and the generated note into the pull request. branchdiff never p
 
 ## Step 5: open the pull request, and review the next ones automatically
 
-The board's last stage pushes the branch and opens the pull request. branchdiff does the push, not the AI worker. For the pull requests your team opens, `branchdiff auto` reviews each open one that has new commits, once or on a schedule. See [Automatic pull request review for a team](./Automatic%20Pull%20Request%20Review%20for%20a%20Team%20-%20Run%20branchdiff%20auto%20on%20a%20Schedule.md).
+The board's last stage pushes the branch and opens the pull request. branchdiff does the push, not the AI worker. For the pull requests your team opens, `branchdiff auto` reviews each open one that has new commits, once or on a schedule. See [Automatic pull request review for a team](../../Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Auto%20PR%20review.md).
 
 ## Check progress from your phone
 
@@ -89,6 +89,8 @@ It is free to start; the [pricing page](https://encryptioner.github.io/branchdif
 Watch the overview: [desktop](https://www.youtube.com/watch?v=8GENSWWrx1Y) · on a phone: [mobile](https://www.youtube.com/watch?v=bcwr95pnbiI)
 
 ---
+
+**Want the reference version?** The [All ten workflow guides](../../Guides/branchdiff/branchdiff%20workflow%20guides%20-%20start%20here.md) covers the whole path in plain words, one short guide per step, with screenshots from a demo project.
 
 ## Let's Connect
 

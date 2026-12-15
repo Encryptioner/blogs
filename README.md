@@ -37,8 +37,6 @@ Blogs & Presentations on various topics. Check [Index](./INDEX.md) for complete 
 - [Review AI-Written Code and Ship It - From a Task to a Merged Pull Request With branchdiff](./topics/Productivity/branchdiff/Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md)
 - [Hand a Ticket to an AI Board and Come Back to a Pull Request](./topics/Productivity/branchdiff/Hand%20a%20Ticket%20to%20an%20AI%20Board%20and%20Come%20Back%20to%20a%20Pull%20Request.md)
 - [Test a Pull Request in a Real Browser and Get the Run on Video](./topics/Productivity/branchdiff/Test%20a%20Pull%20Request%20in%20a%20Real%20Browser%20and%20Get%20the%20Run%20on%20Video.md)
-- [Review AI-Written Code Before You Push - A Self-Review Workflow With branchdiff](./topics/Productivity/branchdiff/Review%20AI-Written%20Code%20Before%20You%20Push%20-%20A%20Self-Review%20Workflow%20With%20branchdiff.md)
-- [Automatic Pull Request Review for a Team - Run branchdiff auto on a Schedule](./topics/Productivity/branchdiff/Automatic%20Pull%20Request%20Review%20for%20a%20Team%20-%20Run%20branchdiff%20auto%20on%20a%20Schedule.md)
 
 #### Software Business
 - [The Complete Guide to Software Business Models: How Tech Companies Actually Make Money](./topics/Software%20Business/The%20Complete%20Guide%20to%20Software%20Business%20Models:%20How%20Tech%20Companies%20Actually%20Make%20Money.md)
@@ -54,6 +52,20 @@ Blogs & Presentations on various topics. Check [Index](./INDEX.md) for complete 
 ### Career
 - Navigating Bangladesh's Software Industry - Guide for Developers: [Navigating Bangladesh's Software Industry - A Practical Guide for Developers in 2026](./topics/Career/Navigating%20Bangladesh's%20Software%20Industry%20-%20A%20Practical%20Guide%20for%20Developers%20in%202026.md)
 
+
+## Guides
+
+- [branchdiff workflow guides: start here](./topics/Guides/branchdiff/branchdiff%20workflow%20guides%20-%20start%20here.md)
+- [branchdiff workflow guide: Yard task board](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Yard%20task%20board.md)
+- [branchdiff workflow guide: See and review a change](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20See%20and%20review%20a%20change.md)
+- [branchdiff workflow guide: AI review and fix](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20AI%20review%20and%20fix.md)
+- [branchdiff workflow guide: QA](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20QA.md)
+- [branchdiff workflow guide: Showcase video](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Showcase%20video.md)
+- [branchdiff workflow guide: Auto PR review](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Auto%20PR%20review.md)
+- [branchdiff workflow guide: Account and plans](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Account%20and%20plans.md)
+- [branchdiff workflow guide: Stats](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Stats.md)
+- [branchdiff workflow guide: Phone and remote](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Phone%20and%20remote.md)
+- [branchdiff workflow guide: Browse and search](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Browse%20and%20search.md)
 
 ## Presentations
 - [All Presentations — topic-grouped index](./presentations/index.html)

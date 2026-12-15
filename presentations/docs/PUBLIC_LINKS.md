@@ -102,4 +102,4 @@ Blog numbers (B-NN) match [`INDEX.md`](../../../INDEX.md).
 
 - HTML deck: https://encryptioner.github.io/blogs/content/presentations/P-12-task-to-merged-pull-request/index.html
 - Blog (B-29): https://encryptioner.github.io/blogs/blog/review-ai-written-code-and-ship-it-from-a-task-to-a-merged-pull-request-with-branchdiff/
-- Follow-up posts: [B-30](https://encryptioner.github.io/blogs/blog/hand-a-ticket-to-an-ai-board-and-come-back-to-a-pull-request/), [B-31](https://encryptioner.github.io/blogs/blog/test-a-pull-request-in-a-real-browser-and-get-the-run-on-video/), [B-32](https://encryptioner.github.io/blogs/blog/review-ai-written-code-before-you-push-a-self-review-workflow-with-branchdiff/), [B-33](https://encryptioner.github.io/blogs/blog/automatic-pull-request-review-for-a-team-run-branchdiff-auto-on-a-schedule/)
+- Follow-up posts: [B-30](https://encryptioner.github.io/blogs/blog/hand-a-ticket-to-an-ai-board-and-come-back-to-a-pull-request/), [B-31](https://encryptioner.github.io/blogs/blog/test-a-pull-request-in-a-real-browser-and-get-the-run-on-video/)

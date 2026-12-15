@@ -1,0 +1,90 @@
+---
+order: 4
+---
+
+# branchdiff workflow guide: QA
+
+![QA: Test cases run against the real app, recorded](../../../assets/G-5/qa-page.webp)
+
+Write down what a user should be able to do, let an AI try it in the real app while the screen is recorded, and get a short list of what is broken for you to confirm.
+
+## The idea
+
+> Recording: Plan the cases, run a round, decide on the findings. Watch it on the [branchdiff videos page](https://encryptioner.github.io/branchdiff-releases/videos.html).
+Reading code does not prove an app works. QA mode does what a tester does: opens the app, clicks through each test case, and records what happened. The clever part is cost: the AI figures out each test **once**. After that the test is replayed automatically, with no AI and no cost, every time you check again.
+
+```text
+  test cases ──► run ──► passed ──► done (next time: replayed free)
+                  │
+                  └──► something broke ──► you confirm ──► AI fixes ──► run again
+```text
+
+## What a test case is
+
+A few plain sentences: where to go, what to do, what should happen. If you have no cases, branchdiff can write them from your ticket and the change. For a change that deletes, resets or suspends something, it also writes a case for what each other kind of user sees while it runs and after it ends.
+
+## The loop
+
+![Step 1: write the cases](../../../assets/G-5/qa-plan.webp) ![Step 2: run a round](../../../assets/G-5/qa-run.webp)
+```text
+  1 Write cases     from the ticket and the change
+  2 Run them        the app opens, each case is tried and recorded
+  3 You decide      a page lists each problem: confirm it or dismiss it
+  4 Fix             an AI fixes the problems you confirmed
+  5 Run again       unchanged cases replay free; the fixes are checked
+```text
+
+Step 3 is always a person's call
+
+ ![Filter to what needs you](../../../assets/G-5/qa-filter.webp) for serious problems. An AI may confirm minor ones only if you allowed it up front.
+
+## Who does the testing
+
+![Confirm or dismiss a finding](../../../assets/G-5/qa-confirm.webp) ![An agent fixes what you confirmed](../../../assets/G-5/qa-fix.webp)
+| Choice | Best when | Cost |
+|---|---|---|
+| Saved script (default) | Checks you repeat | AI the first round, then nothing |
+| AI tester, no script | Screens that keep changing | AI every round |
+| Your own AI chat | You want to steer it | Your chat's usage |
+| You, recorded | You want to test it yourself | Nothing |
+
+## What you get
+
+![Unchanged cases replay at zero AI cost](../../../assets/G-5/qa-replay.webp)
+- A **video** of each web case, or a **transcript** for command-line and API cases.
+- A **findings list** with what was expected, what happened, how serious, and the AI's best guess at the cause.
+- A **round history**, so you can compare this check with the last one.
+- Optionally a single **video of the whole round** (with a contents page and narration).
+
+## Safety
+
+![One video of the whole round](../../../assets/G-5/qa-video.webp) ![If the app is down, cases are blocked and nothing is spent](../../../assets/G-5/qa-down.webp)
+- Use a **test account**, never a real one. Passwords are hidden wherever they could show.
+- Tests can run against a **copy of your database** so real data is never touched.
+- If the app is not running, the cases are marked "blocked" and nothing is spent.
+- Nothing ever stops to ask a yes/no question, so it also works in automatic pipelines.
+
+## What it can test
+
+Web apps in a real browser, plus command-line tools and web APIs.
+
+## More in this series
+
+Previous: [AI review and fix](./branchdiff%20workflow%20guide%20-%20AI%20review%20and%20fix.md) · [All ten guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Showcase video](./branchdiff%20workflow%20guide%20-%20Showcase%20video.md)
+
+The full reference for every command is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
+
+## Let's Connect
+
+Check more on
+
+- [Website](https://encryptioner.github.io)
+- [Blogs](https://encryptioner.github.io/blogs/)
+- [Linkedin](https://www.linkedin.com/in/mir-mursalin-ankur)
+- [Github](https://github.com/Encryptioner)
+- [X (Twitter)](https://twitter.com/AnkurMursalin)
+- [Nerddevs](https://nerddevs.com/author/ankur/)
+
+> **Stay in touch.** Get new posts in your inbox: [subscribe to my newsletter on Substack](https://ankurmursalin.substack.com/).
+>
+> **Support my work.** If this helped, you can [support me on SupportKori](https://www.supportkori.com/mirmursalinankur). Thank you.

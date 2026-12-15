@@ -44,6 +44,8 @@ This is one part of a longer story: [from a task to a merged pull request](./Rev
 
 ---
 
+**Want the reference version?** The [Yard task board guide](../../Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Yard%20task%20board.md) covers every stage and approval of the board, with screenshots from a demo project.
+
 ## Let's Connect
 
 I am always excited to hear what you are building. If this helped, or if you have questions about your own review and testing workflow:
