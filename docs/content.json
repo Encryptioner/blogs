@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-12-15T04:50:27.554Z",
+  "generatedAt": "2026-12-15T10:02:33.328Z",
   "base": "/blogs",
   "site": "https://encryptioner.github.io",
   "repoUrl": "https://github.com/Encryptioner/blogs",
   "counts": {
-    "blog": 41,
+    "blog": 39,
+    "guide": 11,
     "presentation": 10,
-    "assets": 84
+    "assets": 121
   },
   "topics": [
     "Career",
@@ -38,19 +39,190 @@
       "supplementary": []
     },
     {
-      "slug": "automatic-pull-request-review-for-a-team-run-branchdiff-auto-on-a-schedule",
-      "type": "blog",
-      "title": "Automatic Pull Request Review for a Team",
-      "topic": "Productivity",
+      "slug": "branchdiff-workflow-guide-account-and-plans",
+      "type": "guide",
+      "title": "branchdiff workflow guide: Account and plans",
+      "topic": "Guides",
       "subtopic": "branchdiff",
-      "description": "A team opens pull requests faster than anyone can read them. Reviews wait, then pile up. branchdiff auto looks at every open pull request on GitHub or…",
-      "words": 350,
+      "description": "Looking at code needs no account; the AI features count \"runs\", the first 10 are free with no sign-in, and after that a free sign-in keeps going, with paid…",
+      "words": 575,
+      "readingTime": 3,
+      "date": "2026-12-15",
+      "firstDate": "2026-12-15",
+      "sourcePath": "topics/Guides/branchdiff/branchdiff workflow guide - Account and plans.md",
+      "url": "/blogs/guide/branchdiff-workflow-guide-account-and-plans",
+      "cover": "/blogs/content/assets/G-8/account-panel.webp",
+      "order": 7,
+      "supplementary": []
+    },
+    {
+      "slug": "branchdiff-workflow-guide-ai-review-and-fix",
+      "type": "guide",
+      "title": "branchdiff workflow guide: AI review and fix",
+      "topic": "Guides",
+      "subtopic": "branchdiff",
+      "description": "An AI reads the change and leaves comments on the lines it worries about; you read them; then the AI can fix them in your project, and you check the fixes…",
+      "words": 530,
+      "readingTime": 3,
+      "date": "2026-12-15",
+      "firstDate": "2026-12-15",
+      "sourcePath": "topics/Guides/branchdiff/branchdiff workflow guide - AI review and fix.md",
+      "url": "/blogs/guide/branchdiff-workflow-guide-ai-review-and-fix",
+      "cover": "/blogs/content/assets/G-4/ai-comments.webp",
+      "order": 3,
+      "supplementary": []
+    },
+    {
+      "slug": "branchdiff-workflow-guide-auto-pr-review",
+      "type": "guide",
+      "title": "branchdiff workflow guide: Auto PR review",
+      "topic": "Guides",
+      "subtopic": "branchdiff",
+      "description": "Branchdiff checks your open pull requests, finds the ones with new work, and has an AI review them, on a schedule if you like, keeping the comments private…",
+      "words": 379,
       "readingTime": 2,
       "date": "2026-12-15",
-      "firstDate": "2026-12-14",
-      "sourcePath": "topics/Productivity/branchdiff/Automatic Pull Request Review for a Team - Run branchdiff auto on a Schedule.md",
-      "url": "/blogs/blog/automatic-pull-request-review-for-a-team-run-branchdiff-auto-on-a-schedule",
-      "cover": "/blogs/content/assets/B-33/cover.png",
+      "firstDate": "2026-12-15",
+      "sourcePath": "topics/Guides/branchdiff/branchdiff workflow guide - Auto PR review.md",
+      "url": "/blogs/guide/branchdiff-workflow-guide-auto-pr-review",
+      "cover": "/blogs/content/assets/G-7/review-pr-sync.webp",
+      "order": 6,
+      "supplementary": []
+    },
+    {
+      "slug": "branchdiff-workflow-guide-browse-and-search",
+      "type": "guide",
+      "title": "branchdiff workflow guide: Browse and search",
+      "topic": "Guides",
+      "subtopic": "branchdiff",
+      "description": "Explore history, branches, tags, files at any commit and search results in the same viewer, from a terminal picker, a browser or VS Code.",
+      "words": 383,
+      "readingTime": 2,
+      "date": "2026-12-15",
+      "firstDate": "2026-12-15",
+      "sourcePath": "topics/Guides/branchdiff/branchdiff workflow guide - Browse and search.md",
+      "url": "/blogs/guide/branchdiff-workflow-guide-browse-and-search",
+      "cover": "/blogs/content/assets/G-11/browse-view.webp",
+      "order": 10,
+      "supplementary": []
+    },
+    {
+      "slug": "branchdiff-workflow-guide-phone-and-remote",
+      "type": "guide",
+      "title": "branchdiff workflow guide: Phone and remote",
+      "topic": "Guides",
+      "subtopic": "branchdiff",
+      "description": "Turn sharing on once, scan a one-time link with your phone, and the board, every diff, QA and Stats are in your pocket, even starting a review.",
+      "words": 437,
+      "readingTime": 2,
+      "date": "2026-12-15",
+      "firstDate": "2026-12-15",
+      "sourcePath": "topics/Guides/branchdiff/branchdiff workflow guide - Phone and remote.md",
+      "url": "/blogs/guide/branchdiff-workflow-guide-phone-and-remote",
+      "cover": "/blogs/content/assets/G-10/phone-board.webp",
+      "order": 9,
+      "supplementary": []
+    },
+    {
+      "slug": "branchdiff-workflow-guide-qa",
+      "type": "guide",
+      "title": "branchdiff workflow guide: QA",
+      "topic": "Guides",
+      "subtopic": "branchdiff",
+      "description": "Write down what a user should be able to do, let an AI try it in the real app while the screen is recorded, and get a short list of what is broken for you to…",
+      "words": 583,
+      "readingTime": 3,
+      "date": "2026-12-15",
+      "firstDate": "2026-12-15",
+      "sourcePath": "topics/Guides/branchdiff/branchdiff workflow guide - QA.md",
+      "url": "/blogs/guide/branchdiff-workflow-guide-qa",
+      "cover": "/blogs/content/assets/G-5/qa-page.webp",
+      "order": 4,
+      "supplementary": []
+    },
+    {
+      "slug": "branchdiff-workflow-guide-see-and-review-a-change",
+      "type": "guide",
+      "title": "branchdiff workflow guide: See and review a change",
+      "topic": "Guides",
+      "subtopic": "branchdiff",
+      "description": "Open any change in your browser, read it side by side, and write comments on the exact lines, comments that stay put even when the code keeps changing.",
+      "words": 527,
+      "readingTime": 3,
+      "date": "2026-12-15",
+      "firstDate": "2026-12-15",
+      "sourcePath": "topics/Guides/branchdiff/branchdiff workflow guide - See and review a change.md",
+      "url": "/blogs/guide/branchdiff-workflow-guide-see-and-review-a-change",
+      "cover": "/blogs/content/assets/G-3/review-split.webp",
+      "order": 2,
+      "supplementary": []
+    },
+    {
+      "slug": "branchdiff-workflow-guide-showcase-video",
+      "type": "guide",
+      "title": "branchdiff workflow guide: Showcase video",
+      "topic": "Guides",
+      "subtopic": "branchdiff",
+      "description": "Drop in screenshots and short clips, and get one captioned, optionally narrated video for a demo, a client update or a pull request.",
+      "words": 494,
+      "readingTime": 2,
+      "date": "2026-12-15",
+      "firstDate": "2026-12-15",
+      "sourcePath": "topics/Guides/branchdiff/branchdiff workflow guide - Showcase video.md",
+      "url": "/blogs/guide/branchdiff-workflow-guide-showcase-video",
+      "cover": "/blogs/content/assets/G-6/qa-video.webp",
+      "order": 5,
+      "supplementary": []
+    },
+    {
+      "slug": "branchdiff-workflow-guide-stats",
+      "type": "guide",
+      "title": "branchdiff workflow guide: Stats",
+      "topic": "Guides",
+      "subtopic": "branchdiff",
+      "description": "One dashboard that adds up the reviews, comments, QA rounds, videos and tickets across every project on your computer, in your browser or as a short text…",
+      "words": 411,
+      "readingTime": 2,
+      "date": "2026-12-15",
+      "firstDate": "2026-12-15",
+      "sourcePath": "topics/Guides/branchdiff/branchdiff workflow guide - Stats.md",
+      "url": "/blogs/guide/branchdiff-workflow-guide-stats",
+      "cover": "/blogs/content/assets/G-9/stats-page.webp",
+      "order": 8,
+      "supplementary": []
+    },
+    {
+      "slug": "branchdiff-workflow-guide-yard-task-board",
+      "type": "guide",
+      "title": "branchdiff workflow guide: Yard task board",
+      "topic": "Guides",
+      "subtopic": "branchdiff",
+      "description": "You write down what you want, an AI works through it step by step in its own safe copy of the project, and you only step in when it asks or when you chose to…",
+      "words": 869,
+      "readingTime": 4,
+      "date": "2026-12-15",
+      "firstDate": "2026-12-15",
+      "sourcePath": "topics/Guides/branchdiff/branchdiff workflow guide - Yard task board.md",
+      "url": "/blogs/guide/branchdiff-workflow-guide-yard-task-board",
+      "cover": "/blogs/content/assets/G-2/yard-board.webp",
+      "order": 1,
+      "supplementary": []
+    },
+    {
+      "slug": "branchdiff-workflow-guides-start-here",
+      "type": "guide",
+      "title": "branchdiff workflow guides: start here",
+      "topic": "Guides",
+      "subtopic": "branchdiff",
+      "description": "Take a task from idea to merged pull request. Your AI tool does the work; you see every change, test it for real, and decide what ships.",
+      "words": 397,
+      "readingTime": 2,
+      "date": "2026-12-15",
+      "firstDate": "2026-12-15",
+      "sourcePath": "topics/Guides/branchdiff/branchdiff workflow guides - start here.md",
+      "url": "/blogs/guide/branchdiff-workflow-guides-start-here",
+      "cover": "/blogs/content/assets/G-1/yard-board.webp",
+      "order": 0,
       "supplementary": []
     },
     {
@@ -60,13 +232,14 @@
       "topic": "Productivity",
       "subtopic": "branchdiff",
       "description": "You describe a task to your AI tool, then sit and watch it work. That is the pain: the tool is fast, but you are tied to the chat. The branchdiff ticket board…",
-      "words": 523,
+      "words": 546,
       "readingTime": 3,
       "date": "2026-12-15",
       "firstDate": "2026-12-14",
       "sourcePath": "topics/Productivity/branchdiff/Hand a Ticket to an AI Board and Come Back to a Pull Request.md",
       "url": "/blogs/blog/hand-a-ticket-to-an-ai-board-and-come-back-to-a-pull-request",
       "cover": "/blogs/content/assets/B-30/cover.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -76,29 +249,14 @@
       "topic": "Productivity",
       "subtopic": "branchdiff",
       "description": "AI writes code fast. Knowing what changed, and whether it works, is the slow part. branchdiff is a tool on your own computer that covers that part, from a task…",
-      "words": 890,
-      "readingTime": 4,
+      "words": 917,
+      "readingTime": 5,
       "date": "2026-12-15",
       "firstDate": "2026-12-14",
       "sourcePath": "topics/Productivity/branchdiff/Review AI-Written Code and Ship It - From a Task to a Merged Pull Request With branchdiff.md",
       "url": "/blogs/blog/review-ai-written-code-and-ship-it-from-a-task-to-a-merged-pull-request-with-branchdiff",
       "cover": "/blogs/content/assets/B-29/cover.png",
-      "supplementary": []
-    },
-    {
-      "slug": "review-ai-written-code-before-you-push-a-self-review-workflow-with-branchdiff",
-      "type": "blog",
-      "title": "Review AI-Written Code Before You Push",
-      "topic": "Productivity",
-      "subtopic": "branchdiff",
-      "description": "The first reviewer of AI-written code should be you, before anyone else sees it. The AI tool wrote twelve files, you skimmed, and the empty-cart bug is still…",
-      "words": 347,
-      "readingTime": 2,
-      "date": "2026-12-15",
-      "firstDate": "2026-12-14",
-      "sourcePath": "topics/Productivity/branchdiff/Review AI-Written Code Before You Push - A Self-Review Workflow With branchdiff.md",
-      "url": "/blogs/blog/review-ai-written-code-before-you-push-a-self-review-workflow-with-branchdiff",
-      "cover": "/blogs/content/assets/B-32/cover.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -126,13 +284,14 @@
       "topic": "Productivity",
       "subtopic": "branchdiff",
       "description": "Green unit tests do not mean the checkout page works. To test a pull request you need someone to click through the running app, write down what broke and prove…",
-      "words": 448,
+      "words": 473,
       "readingTime": 2,
       "date": "2026-12-15",
       "firstDate": "2026-12-14",
       "sourcePath": "topics/Productivity/branchdiff/Test a Pull Request in a Real Browser and Get the Run on Video.md",
       "url": "/blogs/blog/test-a-pull-request-in-a-real-browser-and-get-the-run-on-video",
       "cover": "/blogs/content/assets/B-31/cover.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -149,6 +308,7 @@
       "sourcePath": "topics/Productivity/📬 My Go-To Engineering Newsletters (30+ Summarized).md",
       "url": "/blogs/blog/my-go-to-engineering-newsletters-30-summarized",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -165,6 +325,7 @@
       "sourcePath": "topics/Productivity/Apps Script - List all the newsletters filling up your Gmail. Selective unsubscribing got easy.md",
       "url": "/blogs/blog/apps-script-list-all-the-newsletters-filling-up-your-gmail-selective-unsubscribing-got",
       "cover": "/blogs/content/assets/B-2/cover.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -181,6 +342,7 @@
       "sourcePath": "topics/Productivity/branchdiff/branchdiff + GitHub & Bitbucket - A Local Lens for the Pull Request Workflow You Already Have.md",
       "url": "/blogs/blog/branchdiff-github-bitbucket-a-local-lens-for-the-pull-request-workflow-you-already-have",
       "cover": "/blogs/content/assets/B-13/pr-description-insert.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -197,6 +359,7 @@
       "sourcePath": "topics/Productivity/branchdiff/Build Your Own CodeRabbit With branchdiff auto - Unattended AI PR Review, On Your Terms.md",
       "url": "/blogs/blog/build-your-own-coderabbit-with-branchdiff-auto-unattended-ai-pr-review-on-your-terms",
       "cover": "/blogs/content/assets/B-20/change-map-internals.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -213,6 +376,7 @@
       "sourcePath": "topics/Development/Build Your Own IDE Extension - A Real-World Guide From Idea to Publish (VS Code and Others).md",
       "url": "/blogs/blog/build-your-own-ide-extension-a-real-world-guide-from-idea-to-publish-vs-code-and-others",
       "cover": "/blogs/content/assets/B-28/cover.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -229,6 +393,7 @@
       "sourcePath": "topics/Productivity/Claude Code/Claude Code Configuration Blueprint - The Complete Guide for Production Teams.md",
       "url": "/blogs/blog/claude-code-configuration-blueprint-the-complete-guide-for-production-teams",
       "cover": "/blogs/content/assets/B-11/cover.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -245,6 +410,7 @@
       "sourcePath": "topics/Productivity/branchdiff/Configure Once, Review Everywhere - branchdiff's Config System and Multi-Repo auto.md",
       "url": "/blogs/blog/configure-once-review-everywhere-branchdiff-s-config-system-and-multi-repo-auto",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -261,6 +427,7 @@
       "sourcePath": "topics/Software Architecture/Domain-Driven Design/Domain-Driven Design Deep Dive - Aggregates, Events, and Context Maps in Practice.md",
       "url": "/blogs/blog/domain-driven-design-deep-dive-aggregates-events-and-context-maps-in-practice",
       "cover": "/blogs/content/assets/B-18/when-to-use-ddd.jpg",
+      "order": null,
       "supplementary": []
     },
     {
@@ -277,6 +444,7 @@
       "sourcePath": "topics/Software Architecture/Domain-Driven Design/Domain-Driven Design for Beginners - What It Is and Why It Matters.md",
       "url": "/blogs/blog/domain-driven-design-for-beginners-what-it-is-and-why-it-matters",
       "cover": "/blogs/content/assets/B-17/ddd-cheatsheet.webp",
+      "order": null,
       "supplementary": []
     },
     {
@@ -293,6 +461,7 @@
       "sourcePath": "topics/Software Architecture/Domain-Driven Design/Domain-Driven Design in Production - A Real Build, Real Drift, and What It Means for Agentic Teams.md",
       "url": "/blogs/blog/domain-driven-design-in-production-a-real-build-real-drift-and-what-it-means-for-agentic",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -309,6 +478,7 @@
       "sourcePath": "topics/Productivity/Give Google Sheet Access Only to Form Submitters — With Apps Script.md",
       "url": "/blogs/blog/give-google-sheet-access-only-to-form-submitters-with-apps-script",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -325,6 +495,7 @@
       "sourcePath": "topics/Productivity/Claude Code/Graphify + code-review-graph - Build a Self-Updating Knowledge Graph for Claude Code and other AI Coding Agent.md",
       "url": "/blogs/blog/graphify-code-review-graph-build-a-self-updating-knowledge-graph-for-claude-code-and",
       "cover": "/blogs/content/assets/B-12/pipeline-architecture.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -341,6 +512,7 @@
       "sourcePath": "topics/Productivity/branchdiff/How branchdiff Grew Up - One Diff Tool's Journey From a Proof of Concept to a Self-Hosted Review Bot.md",
       "url": "/blogs/blog/how-branchdiff-grew-up-one-diff-tool-s-journey-from-a-proof-of-concept-to-a-self-hosted",
       "cover": "/blogs/content/assets/B-23/commit-history-vs-content.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -357,6 +529,7 @@
       "sourcePath": "topics/Coding Challenges/I Built My Own Shell for Fun. You Can Too.md",
       "url": "/blogs/blog/i-built-my-own-shell-for-fun-you-can-too",
       "cover": "/blogs/content/assets/B-6/Build-Your-Own-Shell.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -373,6 +546,7 @@
       "sourcePath": "topics/Software Business/Inside Bangladesh's Software Industry: Companies, Models, and Opportunities.md",
       "url": "/blogs/blog/inside-bangladesh-s-software-industry-companies-models-and-opportunities",
       "cover": "/blogs/content/assets/B-9/Inside%20Bangladesh%27s%20Software%20Industry-%20Companies,%20Models,%20and%20Opportunities.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -389,6 +563,7 @@
       "sourcePath": "topics/Productivity/Integrating Bitbucket MCP with Cursor: A Practical Guide for Developers.md",
       "url": "/blogs/blog/integrating-bitbucket-mcp-with-cursor-a-practical-guide-for-developers",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -405,6 +580,7 @@
       "sourcePath": "topics/Productivity/branchdiff/Manage the Whole PR Lifecycle Without Leaving the Terminal - branchdiff's pr, sync, and session Commands.md",
       "url": "/blogs/blog/manage-the-whole-pr-lifecycle-without-leaving-the-terminal-branchdiff-s-pr-sync-and",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -421,6 +597,7 @@
       "sourcePath": "topics/Career/Navigating Bangladesh's Software Industry - A Practical Guide for Developers in 2026.md",
       "url": "/blogs/blog/navigating-bangladesh-s-software-industry-a-practical-guide-for-developers-in-2026",
       "cover": "/blogs/content/assets/B-10/Navigating-Bangladesh-Software-Industry-Practical-Guide-for-Developers.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -437,6 +614,7 @@
       "sourcePath": "topics/Node.js/pnpm - A better package manager for Node.js.md",
       "url": "/blogs/blog/pnpm-a-better-package-manager-for-node-js",
       "cover": "/blogs/content/assets/B-1/pnpm-logo.gif",
+      "order": null,
       "supplementary": []
     },
     {
@@ -453,6 +631,7 @@
       "sourcePath": "topics/Node.js/Publishing Your First NPM Package: A Real-World Guide That Actually Helps.md",
       "url": "/blogs/blog/publishing-your-first-npm-package-a-real-world-guide-that-actually-helps",
       "cover": "/blogs/content/assets/B-7/Publishing-Your-First-NPM-Package-2.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -469,6 +648,7 @@
       "sourcePath": "topics/Productivity/branchdiff/Reviewing Teammates PRs Faster - branchdiff Sessions, AI Passes, and Sync Back.md",
       "url": "/blogs/blog/reviewing-teammates-prs-faster-branchdiff-sessions-ai-passes-and-sync-back",
       "cover": "/blogs/content/assets/B-15/viewed-stale-state.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -485,6 +665,7 @@
       "sourcePath": "topics/Productivity/Run Your Desk From Anywhere - Free Remote Control + Voice Dictation Over the Internet.md",
       "url": "/blogs/blog/run-your-desk-from-anywhere-free-remote-control-voice-dictation-over-the-internet",
       "cover": "/blogs/content/assets/B-25/internet-path.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -501,6 +682,7 @@
       "sourcePath": "topics/Productivity/Run Your Desk From the Couch - Free Remote Control + Voice Dictation From Your Phone.md",
       "url": "/blogs/blog/run-your-desk-from-the-couch-free-remote-control-voice-dictation-from-your-phone",
       "cover": "/blogs/content/assets/B-24/control-path-macos.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -517,6 +699,7 @@
       "sourcePath": "topics/Productivity/branchdiff/Self-Review With AI Before You Open the PR - A Practical Workflow with branchdiff.md",
       "url": "/blogs/blog/self-review-with-ai-before-you-open-the-pr-a-practical-workflow-with-branchdiff",
       "cover": "/blogs/content/assets/B-14/self-review-4-steps.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -533,6 +716,7 @@
       "sourcePath": "topics/Software Business/The Complete Guide to Software Business Models: How Tech Companies Actually Make Money.md",
       "url": "/blogs/blog/the-complete-guide-to-software-business-models-how-tech-companies-actually-make-money",
       "cover": "/blogs/content/assets/B-8/How%20Tech%20Companies%20Actually%20Make%20Money.jpeg",
+      "order": null,
       "supplementary": []
     },
     {
@@ -549,6 +733,7 @@
       "sourcePath": "topics/Productivity/Claude Code/Token Economics - Better Results, Fewer Tokens.md",
       "url": "/blogs/blog/token-economics-better-results-fewer-tokens",
       "cover": "/blogs/content/assets/B-16/bill-reveal.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -565,6 +750,7 @@
       "sourcePath": "topics/Productivity/When Your Desktop Needs You - Free Notifications From Mac & Ubuntu to Your Phone (and Why You'll Never Hear Its Speakers).md",
       "url": "/blogs/blog/when-your-desktop-needs-you-free-notifications-from-mac-ubuntu-to-your-phone-and-why-you",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -581,6 +767,7 @@
       "sourcePath": "topics/Productivity/Your Desk in Your Pocket - Free Remote Control for Mac & Ubuntu, Same Room or Anywhere on Earth.md",
       "url": "/blogs/blog/your-desk-in-your-pocket-free-remote-control-for-mac-ubuntu-same-room-or-anywhere-on-earth",
       "cover": "/blogs/content/assets/B-26/control-path-macos.png",
+      "order": null,
       "supplementary": []
     },
     {
@@ -747,6 +934,7 @@
       "sourcePath": "topics/Productivity/Claude Code/Project Research/Agent Swarm Plans for Side Projects.md",
       "url": "/blogs/blog/agent-swarm-plans-for-side-projects",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -763,6 +951,7 @@
       "sourcePath": "topics/Productivity/Claude Code/Project Research/Agent Teams + TDD - Multi-Agent Test-Driven Development.md",
       "url": "/blogs/blog/agent-teams-tdd-multi-agent-test-driven-development",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -779,6 +968,7 @@
       "sourcePath": "topics/Productivity/Claude Code/Project Research/Agent Teams for browser-ide - Deep Analysis and Steps.md",
       "url": "/blogs/blog/agent-teams-for-browser-ide-deep-analysis-and-steps",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -795,6 +985,7 @@
       "sourcePath": "topics/Productivity/Claude Code/Global Research/Claude Code Agent Swarms - Multi-Agent Development Guide.md",
       "url": "/blogs/blog/claude-code-agent-swarms-multi-agent-development-guide",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -811,6 +1002,7 @@
       "sourcePath": "topics/Productivity/Claude Code/Global Research/Claude Code for Existing Projects - Onboarding Guide.md",
       "url": "/blogs/blog/claude-code-for-existing-projects-onboarding-guide",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -827,6 +1019,7 @@
       "sourcePath": "topics/Productivity/Claude Code/Global Research/Claude Code for New Projects with TDD - Complete Framework.md",
       "url": "/blogs/blog/claude-code-for-new-projects-with-tdd-complete-framework",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -843,6 +1036,7 @@
       "sourcePath": "topics/Productivity/Claude Code/Global Research/Claude Code Permissions Management - The Ninja Guide.md",
       "url": "/blogs/blog/claude-code-permissions-management-the-ninja-guide",
       "cover": null,
+      "order": null,
       "supplementary": []
     },
     {
@@ -859,6 +1053,7 @@
       "sourcePath": "topics/Productivity/Claude Code/Global Research/Claude Code Plugins Tools and Productivity Features - Complete Guide.md",
       "url": "/blogs/blog/claude-code-plugins-tools-and-productivity-features-complete-guide",
       "cover": null,
+      "order": null,
       "supplementary": []
     }
   ]
