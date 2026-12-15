@@ -2,7 +2,7 @@
 
 ![A task goes through three steps: hand it over, trust what you merge, show that it works](../../../assets/B-29/cover.png)
 
-<!-- Canonical URL on dev.to and Medium: the blog site post for this file. Release version: {{VERSION}} -->
+<!-- Canonical URL on dev.to and Medium: the blog site post for this file. Release version: 3.1.0 -->
 
 AI writes code fast. Knowing what changed, and whether it works, is the slow part. branchdiff is a tool on your own computer that covers that part, from a task to a merged pull request: a ticket board your AI tool works through, review on the exact lines, recorded tests of the running app, and a short demo video for the reviewer. Your code is never sent to branchdiff. The AI tool and its token bill are yours.
 
@@ -86,7 +86,7 @@ It is free to start; the [pricing page](https://encryptioner.github.io/branchdif
 
 **Do one thing next:** install it with `npm install -g @encryptioner/branchdiff`, run `branchdiff` in a git repository, then watch the short videos at [the videos page](https://encryptioner.github.io/branchdiff-releases/videos.html).
 
-Watch the overview: {{YOUTUBE_OVERVIEW_DESKTOP}} · on a phone: {{YOUTUBE_OVERVIEW_MOBILE}}
+Watch the overview: [desktop](https://www.youtube.com/watch?v=8GENSWWrx1Y) · on a phone: [mobile](https://www.youtube.com/watch?v=bcwr95pnbiI)
 
 ---
 

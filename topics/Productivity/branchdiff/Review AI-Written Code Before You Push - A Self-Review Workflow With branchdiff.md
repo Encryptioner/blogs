@@ -29,7 +29,7 @@ You read the comments, dismiss the ones you disagree with and write down why. Th
 
 **Do one thing next:** install it with `npm install -g @encryptioner/branchdiff`, run `branchdiff` in a git repository, then watch the short videos at [the videos page](https://encryptioner.github.io/branchdiff-releases/videos.html).
 
-Watch it: {{YOUTUBE__DESKTOP}} · on a phone: {{YOUTUBE__MOBILE}}
+Watch it: [review and fix](https://www.youtube.com/watch?v=WBAtOwA5Kec)
 
 This is one part of a longer story: [from a task to a merged pull request](./Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md). The [videos page](https://encryptioner.github.io/branchdiff-releases/videos.html) has every part.
 
