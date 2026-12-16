@@ -28,7 +28,7 @@ One review pass, one fix pass, or one QA command. A QA round that only replays s
 1. **First 10 runs: no account.** After each one a quiet line says how many are left.
 2. **Then a free sign-in, once.** Sign in with GitHub or Google. This login belongs to branchdiff only and has nothing to do with the accounts your repositories use.
 3. **Limits.** Each kind of run, and the total, has a daily and a monthly limit. Days reset at 00:00 UTC, months on the 1st. The message tells you which limit and when it comes back.
-4. **Paid plans** raise limits and unlock extras such as bigger videos and more board workers.
+4. **Paid plans** raise limits and unlock extras such as bigger videos, more board workers, and the more careful built-in steps for each board stage (the Free plan follows shorter, one-pass steps).
 
 ![When the free runs are used up in a terminal, sign-in starts right there](../../../assets/G-8/account-signin.webp)
 ![A limit message says which limit was reached and when it resets](../../../assets/G-8/account-limit.webp)
@@ -54,6 +54,7 @@ Prices live on one public page, so they are the same whatever version you run. Y
 ## When something is off
 
 - **No connection:** your last known limits keep working for 24 hours.
+- **Just upgraded but the board still follows the shorter steps:** run `branchdiff account` once so this computer saves the new plan.
 - **Plan ended or a newer major version:** the free plan applies and branchdiff says so once a day, with the one thing to do.
 - **Paused account:** the message says why and how to reply.
 - **One quiet notice:** at most one short line, never inside a limit message and never in a pull request comment.

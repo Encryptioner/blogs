@@ -24,8 +24,14 @@ The work runs on your computer; your phone is a window onto it over a private ne
 ## Set up in a minute
 
 1. On the computer: turn sharing on. It checks Tailscale and tells you in one line if something is missing.
-2. Ask for a one-time sign-in link (it also shows a QR code) and open it on the phone once.
+2. Ask for a one-time sign-in link (it also shows a QR code) and open it on the phone once, within 15 minutes. The board's Remote dialog counts the minutes down.
 3. That is all. The phone stays signed in for 30 days.
+
+| What | How long |
+|---|---|
+| Sign-in link | 15 minutes, works once. Ran out? Ask for a new one; signed-in phones stay signed in |
+| A signed-in phone | 30 days, or until you sign every device out or turn sharing off |
+| Too many wrong sign-ins (30 in 10 minutes) | Sign-in pauses for 10 minutes |
 
 ![Turning sharing on](../../../assets/G-10/phone-on.webp)
 

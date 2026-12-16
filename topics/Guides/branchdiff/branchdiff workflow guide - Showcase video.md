@@ -38,6 +38,10 @@ The file name is the instruction: its number sets the order, the words become th
 - Test results from a QA round: what passed, what is open, what was not tested
 - Problems, if you choose the full length rather than the short demo length
 
+## QA videos
+
+A video made from a QA round pauses on each step with a caption, says what each case should show before its clip, and cuts the stretches where nothing moved.
+
 ## Voice
 
 Add a voice and the captions are read aloud by a program on your own computer. Options range from a built-in system voice (nothing to install) to a natural free voice you set up once. No audio leaves your machine. Check a voice's licence before using a video publicly.

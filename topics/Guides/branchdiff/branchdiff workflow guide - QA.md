@@ -54,7 +54,8 @@ Step 3 is always a person's call
 - A **video** of each web case, or a **transcript** for command-line and API cases.
 - A **findings list** with what was expected, what happened, how serious, and the AI's best guess at the cause.
 - A **round history**, so you can compare this check with the last one.
-- Optionally a single **video of the whole round** (with a contents page and narration).
+- Optionally a single **video of the whole round** (with a contents page and narration). When the video is made for you to watch, each step is captioned and held for a moment, the narration says what each case should show before its clip, and the stretches where nothing moved are cut. Captions can be burned into the picture or kept as a separate subtitle track.
+- A plain count of how the round went. A case that was never tried yet (new or changed, waiting to be worked out) shows as "not yet run", not as "blocked"; "blocked" means it was tried and something stood in the way.
 
 ## Safety
 
@@ -62,7 +63,12 @@ Step 3 is always a person's call
 - Use a **test account**, never a real one. Passwords are hidden wherever they could show.
 - Tests can run against a **copy of your database** so real data is never touched.
 - If the app is not running, the cases are marked "blocked" and nothing is spent.
+- An AI tester needs about 1 GB of free memory for the browser and the AI; with less it says so instead of starting.
 - Nothing ever stops to ask a yes/no question, so it also works in automatic pipelines.
+
+## Choosing how strong the AI is
+
+Planning, running, fixing and AI testing each let you pick a level for the AI (high, medium or low), how hard it thinks, and a fast mode where your AI tool has one. Pick nothing and your own defaults apply.
 
 ## What it can test
 

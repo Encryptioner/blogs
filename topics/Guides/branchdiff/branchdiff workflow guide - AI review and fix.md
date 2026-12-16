@@ -46,6 +46,10 @@ A second pair of eyes that never gets tired, working inside the same comment vie
 - Posting to a pull request only happens when you ask.
 - Your AI tool's own safety settings still apply, and branchdiff can write the permission file for you.
 
+## Choosing how hard the AI thinks
+
+Instead of naming a model you can pick a level: **high** for the hardest work, **medium** for most things, **low** for quick checks. Each level means a model (and, on tools that support it, how hard it thinks and a faster mode) for the AI tool you use. branchdiff fills them in, and one command shows the table and lets you change a level. Anything you set yourself wins over the default.
+
 ## Choosing how to run it
 
 | You want | Use |

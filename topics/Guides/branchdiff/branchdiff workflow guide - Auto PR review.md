@@ -28,6 +28,8 @@ Pull requests pile up. Auto is a reviewer that looks at the queue for you, so wh
 6. Optionally it posts the comments, and approves or asks for changes, on the pull request.
 7. You get a desktop notice with a link.
 
+Each repository can use its own AI level (high, medium or low) and the run says which model each pull request used.
+
 ## Staying in control
 
 ![You read the AI comments before anything is shared](../../../assets/G-7/ai-comments.webp)
