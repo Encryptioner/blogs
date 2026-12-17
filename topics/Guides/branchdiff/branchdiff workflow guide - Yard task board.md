@@ -42,9 +42,9 @@ Each column is one or more **stages**. A card in a column is being worked on by 
 | Deploy | Prepare a release checklist (looks only) |
 | PR | Open the pull request so the team can merge it (or push the branch and give you the link, on hosts it cannot open requests on) |
 
-The stages come with instructions built in, so they work with no setup. On the free plan the built-in steps are basic: one careful pass per stage. Paid plans get the thoughtful steps, where a critic reviews the spec and the plan before any work starts and each stage checks its own work more closely. The stage editor says which set your board runs. Each run reads a few thousand words of instructions first; a short instruction of your own on a stage makes it lighter.
+The stages come with instructions built in, so they work with no setup. On the free plan the built-in steps are basic: one careful pass per stage. Paid plans get the thoughtful steps, where a critic reviews the spec and the plan before any work starts and each stage checks its own work more closely. The same goes for product, design, research and writing boards: paid plans get expert-level steps there, such as a product requirements template with exact rules and testable acceptance criteria. The stage editor says which set your board runs. Each run reads a few thousand words of instructions first; a short instruction of your own on a stage makes it lighter.
 
-**How strong the AI is for each stage.** Each stage runs on a tier: high for the hardest thinking (spec, plan and the check of the plan), medium for everything else, low for quick steps. You can change the tier for the whole board or one project in **Setup**, or for one stage of one card in its settings, and fine-tune effort and speed where your AI tool offers them. Helpers a stage calls on run on medium at most, and never above the stage itself. What each tier means for your tool is set once for the whole computer, and anything you leave alone follows branchdiff's newer defaults.
+**How strong the AI is for each stage.** Each stage runs on a tier: high for the hardest thinking (spec, plan and the check of the plan), medium for everything else, low for quick steps. You can change the tier for the whole board in **Setup** (one project from the command line), or for one stage of one card in its settings, and fine-tune effort and speed where your AI tool offers them. Helpers a stage calls on run on medium at most, and never above the stage itself. What each tier means for your tool is set once for the whole computer, and anything you leave alone follows branchdiff's newer defaults.
 
 **Using your own skills.** If you already have AI skills for some of these steps, attach them to a stage: in **Stages and skills**, open a stage and choose **Choose from installed skills**. The list shows the skills on your computer for every AI tool the board knows, each with a one-line description, and warns you when the AI tool your board uses would not pick one up. Your skills replace the built-in instructions, but the board still asks each stage for the same files (for example the written spec), so the card keeps moving. Your skills keep their own way of saving work: if your planning skill writes one overview plus a file per piece of work, the board's plan file just becomes a short list pointing at them, and each piece is built from its own file. The same goes for a spec kept as several versioned files.
 
@@ -71,19 +71,19 @@ A case QA could not test says nothing about your change, so the board looks at w
 - **Notes and chat.** You can leave a note on a card or chat with the worker at any time. The chat also shows what the worker says as it works. To steer a worker in the middle of a stage, turn on `branchdiff yard config --live-chat` (Claude Code); otherwise your message waits for its next run. **Compact now** in the chat restarts a running worker with a fresh memory instead of waiting for it to fill: Claude Code writes down where it is first, other tools carry on from the files they saved. Review, testing and video steps run a fixed program, not a worker, so they have no Compact now.
 - **Looping.** If an audit or a test finds problems, the card goes back to the fix stage and then is checked again, a limited number of times, then moves on and tells you what is still open.
 - **Nothing is pushed on its own.** Workers cannot push to the shared repository. Only the final PR stage can, and branchdiff does that, not the AI. The one exception is yours to switch on: a project set to push saves its branch to the shared repository after every stage.
-- **Money and limits.** The board respects your AI tool's usage limits, can switch to a backup account when one runs out, and has optional cost caps per card and per stage.
+- **Money and limits.** The board respects your AI tool's usage limits, can switch to a backup account when one runs out, and has optional cost caps per card and per stage. Setup is in tabs, with its own button in the header. To use another login of an AI tool (Claude Code, Codex, Gemini, opencode, Cursor, Copilot, pi), sign it in once in its own folder, then add it in Setup → AI accounts (tool, name, folder); the page lists the login folders it finds on your computer and shows the exact sign-in command. Antigravity and Grok are set from the terminal. An AI chat can do it for you. Setup → AI accounts says which AI tools are installed on this computer, gives the install command for the others, and says what each one cannot do on the board.
 
 ## Boards for other kinds of work
 
 The board is not only for code. When you start one you pick a **role**, the kind of work it is for. It sets the stages, the columns and the words the board uses.
 
-| Role | For | A card is a |
+| Role | You hand over | You get back |
 |---|---|---|
-| Developer (the default) | Code changes | ticket |
-| Writer | Articles, posts and docs: brief, research, outline, draft, edit, share | piece |
-| Product manager | Discovery to launch and measurement | initiative |
-| Researcher | Studies whose reports cite every claim | study |
-| Designer | Design tasks, with mockups you can open safely in the card's files | design task |
+| Developer (the default) | a ticket | a reviewed, tested branch and a pull request |
+| Product manager | an initiative | the work taken from discovery to launch and measurement |
+| Researcher | a study | a report that cites every claim |
+| Designer | a design task | mockups you can open safely in the card's files |
+| Writer | a piece (article, post or doc) | brief, research, outline, draft and edit, then the posts that share it |
 
 Boards other than Developer talk about folders and saved versions instead of repositories and commits, and show no code, changes or pull request parts. Each role stops for you at the points that matter for that work, for example a writer's outline or a researcher's report.
 
