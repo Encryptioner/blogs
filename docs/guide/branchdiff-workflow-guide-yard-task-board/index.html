@@ -1,0 +1,238 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>branchdiff workflow guide: Yard task board — Ankur’s Writing</title><meta name="description" content="You write down what you want, an AI works through it step by step in its own safe copy of the project, and you only step in when it asks or when you chose to…"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://encryptioner.github.io/blogs/guide/branchdiff-workflow-guide-yard-task-board/"><link rel="alternate" type="application/rss+xml" title="Ankur’s Writing" href="https://encryptioner.github.io/blogs/rss.xml"><meta property="og:type" content="article"><meta property="og:site_name" content="Ankur’s Writing"><meta property="og:locale" content="en_US"><meta property="og:title" content="branchdiff workflow guide: Yard task board — Ankur’s Writing"><meta property="og:description" content="You write down what you want, an AI works through it step by step in its own safe copy of the project, and you only step in when it asks or when you chose to…"><meta property="og:url" content="https://encryptioner.github.io/blogs/guide/branchdiff-workflow-guide-yard-task-board/"><meta property="og:image" content="https://encryptioner.github.io/blogs/content/assets/G-2/yard-board.webp"><meta property="og:image:alt" content="branchdiff workflow guide: Yard task board — Ankur’s Writing"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="branchdiff workflow guide: Yard task board — Ankur’s Writing"><meta name="twitter:description" content="You write down what you want, an AI works through it step by step in its own safe copy of the project, and you only step in when it asks or when you chose to…"><meta name="twitter:image" content="https://encryptioner.github.io/blogs/content/assets/G-2/yard-board.webp"><meta name="twitter:creator" content="@AnkurMursalin"><meta name="twitter:site" content="@AnkurMursalin"><meta name="author" content="Mir Mursalin Ankur"><meta property="article:author" content="https://encryptioner.github.io"><meta property="article:published_time" content="2026-12-15"><meta property="article:modified_time" content="2026-12-17"><meta property="article:section" content="Guides"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://encryptioner.github.io/blogs#author","name":"Mir Mursalin Ankur","alternateName":"Ankur","jobTitle":"Lead Software Engineer","url":"https://encryptioner.github.io","sameAs":["https://github.com/Encryptioner","https://www.linkedin.com/in/mir-mursalin-ankur","https://dev.to/mir_mursalin_ankur","https://mir-mursalin-ankur.medium.com/","https://twitter.com/AnkurMursalin","https://nerddevs.com/author/ankur/"]},{"@type":"WebSite","@id":"https://encryptioner.github.io/blogs#website","url":"https://encryptioner.github.io/blogs","name":"Ankur’s Writing","description":"I lead full-stack teams at NerdDevs. These are the notes I keep while building — on system design, developer tooling, and getting real work out of AI agents.","inLanguage":"en","publisher":{"@id":"https://encryptioner.github.io/blogs#author"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://encryptioner.github.io/blogs/search?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"BlogPosting","@id":"https://encryptioner.github.io/blogs/guide/branchdiff-workflow-guide-yard-task-board/#article","headline":"branchdiff workflow guide: Yard task board — Ankur’s Writing","description":"You write down what you want, an AI works through it step by step in its own safe copy of the project, and you only step in when it asks or when you chose to…","url":"https://encryptioner.github.io/blogs/guide/branchdiff-workflow-guide-yard-task-board/","image":"https://encryptioner.github.io/blogs/content/assets/G-2/yard-board.webp","datePublished":"2026-12-15","dateModified":"2026-12-17","author":{"@id":"https://encryptioner.github.io/blogs#author"},"publisher":{"@id":"https://encryptioner.github.io/blogs#author"},"isPartOf":{"@id":"https://encryptioner.github.io/blogs#website"},"mainEntityOfPage":"https://encryptioner.github.io/blogs/guide/branchdiff-workflow-guide-yard-task-board/","inLanguage":"en","articleSection":"Guides","wordCount":3059}]}</script><script data-theme-init>
+      try {
+        var stored = localStorage.getItem('theme');
+        if (stored === 'light' || stored === 'dark') {
+          document.documentElement.dataset.theme = stored;
+        }
+      } catch (error) {
+        /* storage blocked — fall through to the OS preference */
+      }
+    </script><link rel="icon" href="/blogs/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="/blogs/_astro/_slug_.CZ8MoiZY.css">
+<link rel="stylesheet" href="/blogs/_astro/_slug_.C1-a0j5c.css"></head> <body data-slug="branchdiff-workflow-guide-yard-task-board"> <a class="skip-link" href="#main">Skip to content</a> <header class="topbar"> <div class="shell topbar-inner"> <a class="brand" href="/blogs/"> <svg class="logo" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" focusable="false"> <rect width="32" height="32" rx="9" fill="var(--accent)"></rect> <path d="M9.4 23.6 16 8.4l6.6 15.2" fill="none" stroke="var(--on-accent)" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"></path> <path d="M12.5 18.7h7" fill="none" stroke="var(--on-accent)" stroke-width="2.9" stroke-linecap="round"></path> </svg> <span>Ankur’s Writing</span> </a> <div class="topbar-end"> <nav class="nav" aria-label="Primary"> <a href="/blogs/" data-nav-key="all"> All </a><a href="/blogs/?type=blog" data-nav-key="blog"> Blogs </a><a href="/blogs/?type=presentation" data-nav-key="presentation"> Presentations </a><a href="/blogs/guides" data-nav-key="guide" aria-current="page"> Guides </a><a href="/blogs/search" data-nav-key="search"> Search </a> </nav> <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false"> <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path> </svg> <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="12" cy="12" r="4"></circle> <path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path> </svg> <span class="visually-hidden">Toggle theme</span> </button> </div> </div> </header> <main id="main">  <div class="progress" data-progress hidden aria-hidden="true"></div> <article class="shell article"> <nav class="crumbs mono" aria-label="Breadcrumb"> <a href="/blogs/">Home</a> <span aria-hidden="true">/</span> <a href="/blogs/guides">Guides</a>  <span aria-hidden="true">/</span> <span>branchdiff</span>  </nav> <header class="article-head"> <div class="tags"> <span class="tag tag--type">Guide</span> <span class="tag">branchdiff</span> </div> <h1>branchdiff workflow guide: Yard task board</h1> <p class="article-meta mono"> <time datetime="2026-12-17">17 Dec 2026</time> <span>·</span> <span>15 min read</span> <span>·</span> <span>3,059 words</span> </p> </header> <div class="prose"><p><img loading="lazy" decoding="async" src="/blogs/content/assets/G-2/yard-board.webp" alt="Yard task board: Queue tickets and let AI workers do them stage by stage" /></p>
+<p>You write down what you want, an AI works through it step by step in its own safe copy of the project, and you only step in when it asks or when you chose to approve.</p>
+<h2 id="the-idea">The idea</h2>
+<blockquote>
+<p>Video guide: the ticket board. <a href="https://www.youtube.com/watch?v=pnrKOWU1v3k" target="_blank" rel="noopener noreferrer">Watch it on YouTube</a>.
+Think of a workshop with a task board on the wall. You pin a card (“add a refund button”). A worker picks it up, writes down what to build, makes a plan, builds it, checks it, and moves the card along the board. Several cards can be worked on at once, each on its own bench, so nothing gets mixed up.</p>
+</blockquote>
+<pre class="astro-code one-dark-pro" style="background-color:#282c34;color:#abb2bf;overflow-x:auto;white-space:pre-wrap;word-wrap:break-word" tabindex="0" data-language="text"><code><span class="line"><span>   Backlog     Spec      Plan      Build      Test      Review     Done</span></span>
+<span class="line"><span>  ┌───────┐  ┌──────┐  ┌──────┐  ┌───────┐  ┌──────┐  ┌───────┐  ┌──────┐</span></span>
+<span class="line"><span>  │ card  │─►│ card │─►│      │─►│       │─►│      │─►│       │─►│ card │</span></span>
+<span class="line"><span>  │ card  │  └──────┘  └──────┘  └───────┘  └──────┘  └───────┘  └──────┘</span></span>
+<span class="line"><span>  └───────┘      AI works on one card per bench, left to right</span></span></code></pre>
+<p>Each column is one or more <strong>stages</strong>. A card in a column is being worked on by an AI tool you already use (for example Claude Code).</p>
+<h2 id="what-each-stage-does">What each stage does</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Stage</th><th>In plain words</th></tr></thead><tbody><tr><td>Spec</td><td>Write down exactly what should be built, answer the open questions, then check it hard</td></tr><tr><td>Plan</td><td>Break it into steps and small pieces of work, then check the plan</td></tr><tr><td>Grill</td><td>One last hard look at the plan before any work starts</td></tr><tr><td>Test plan</td><td>Decide how to check it works, before it is built</td></tr><tr><td>Build</td><td>Make the change in small steps, checking each one</td></tr><tr><td>Verify</td><td>Run the automatic checks the project already has</td></tr><tr><td>Test cases</td><td>Write the checks a person would do by hand</td></tr><tr><td>Audit</td><td>Compare what was built to what was asked (looks only, changes nothing)</td></tr><tr><td>Fix</td><td>Repair what the audit found</td></tr><tr><td>Review</td><td>An AI reviews the change, then fixes its own comments</td></tr><tr><td>QA</td><td>Try the real running app and record what happens, with a video you can follow: each step is captioned and paused on, and stretches where nothing moved are cut</td></tr><tr><td>Showcase</td><td>Turn the card’s pictures and the QA round into a short captioned video, with optional AI-written narration, subtitles or a voice</td></tr><tr><td>Deploy</td><td>Prepare a release checklist (looks only)</td></tr><tr><td>PR</td><td>Open the pull request so the team can merge it (or push the branch and give you the link, on hosts it cannot open requests on)</td></tr></tbody></table>
+<p>The stages come with instructions built in, so they work with no setup. On the free plan the built-in steps are basic: one careful pass per stage. Paid plans get the thoughtful steps, where a critic reviews the spec and the plan before any work starts and each stage checks its own work more closely. The same goes for product, design, research and writing boards: paid plans get expert-level steps there, such as a product requirements template with exact rules and testable acceptance criteria. The stage editor says which set your board runs. Each run reads a few thousand words of instructions first; a short instruction of your own on a stage makes it lighter.</p>
+<p><strong>How strong the AI is for each stage.</strong> Each stage runs on a tier: high for the hardest thinking (spec, plan and the check of the plan), medium for everything else, low for quick steps. You can change the tier for the whole board in <strong>Setup</strong> (one project from the command line), or for one stage of one card in its settings, and fine-tune effort and speed where your AI tool offers them. Helpers a stage calls on run on medium at most, and never above the stage itself. What each tier means for your tool is set once for the whole computer, and anything you leave alone follows branchdiff’s newer defaults.</p>
+<p><strong>Using your own skills.</strong> If you already have AI skills for some of these steps, attach them to a stage: in <strong>Stages and skills</strong>, open a stage and choose <strong>Choose from installed skills</strong>. The list shows the skills on your computer for every AI tool the board knows, each with a one-line description, and warns you when the AI tool your board uses would not pick one up. Your skills replace the built-in instructions, but the board still asks each stage for the same files (for example the written spec), so the card keeps moving. Your skills keep their own way of saving work: if your planning skill writes one overview plus a file per piece of work, the board’s plan file just becomes a short list pointing at them, and each piece is built from its own file. The same goes for a spec kept as several versioned files.</p>
+<p>You do not need all of them. Pick a <strong>size</strong> for the card and it gets the right set:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Size</th><th>Stages it goes through</th></tr></thead><tbody><tr><td>Full</td><td>Everything except deploy</td></tr><tr><td>Feature</td><td>Spec, plan, build, verify, review</td></tr><tr><td>Minor</td><td>Plan, build, verify, review</td></tr><tr><td>Bug</td><td>Spec, build, verify, review</td></tr><tr><td>Hotfix or task</td><td>Build, verify</td></tr></tbody></table>
+<h2 id="when-qa-cannot-test-something">When QA cannot test something</h2>
+<p>A case QA could not test says nothing about your change, so the board looks at why and does the sensible thing. If an AI account ran out part way, the card moves to your next account and carries on. If a test script broke, QA tries that case again by itself. If the app simply has no test data (no students, no exam), the card stops and tells you the one step: add a <code>setup:</code> line for the test data, or test on a copy of the database, then press <strong>Retry</strong>. Running QA by hand, outside the board, works exactly as before.</p>
+<h2 id="where-you-stay-in-control">Where you stay in control</h2>
+<ul>
+<li><strong>Approvals.</strong> By default cards run without stopping. You can make the board stop after the spec and plan (“gated”), or after every stage (“step”), for the whole board or one card.</li>
+<li><strong>Questions.</strong> When the worker is unsure it asks on the card instead of guessing. Cards that need you are highlighted (“Needs you”).</li>
+</ul>
+<p><img loading="lazy" decoding="async" src="/blogs/content/assets/G-2/yard-needs-you.webp" alt="The Needs you filter collects every card that waits on a person" /></p>
+<ul>
+<li><strong>Notes and chat.</strong> You can leave a note on a card or chat with the worker at any time. The chat also shows what the worker says as it works. To steer a worker in the middle of a stage, turn on <code>branchdiff yard config --live-chat</code> (Claude Code); otherwise your message waits for its next run. <strong>Compact now</strong> in the chat restarts a running worker with a fresh memory instead of waiting for it to fill: Claude Code writes down where it is first, other tools carry on from the files they saved. Review, testing and video steps run a fixed program, not a worker, so they have no Compact now.</li>
+<li><strong>Looping.</strong> If an audit or a test finds problems, the card goes back to the fix stage and then is checked again, a limited number of times, then moves on and tells you what is still open.</li>
+<li><strong>Nothing is pushed on its own.</strong> Workers cannot push to the shared repository. Only the final PR stage can, and branchdiff does that, not the AI. The one exception is yours to switch on: a project set to push saves its branch to the shared repository after every stage.</li>
+<li><strong>Money and limits.</strong> The board respects your AI tool’s usage limits, can switch to a backup account when one runs out, and has optional cost caps per card and per stage. Setup is in tabs, with its own button in the header. To use another login of an AI tool (Claude Code, Codex, Gemini, opencode, Cursor, Copilot, pi), sign it in once in its own folder, then add it in Setup → AI accounts (tool, name, folder); the page lists the login folders it finds on your computer and shows the exact sign-in command. Antigravity and Grok are set from the terminal. An AI chat can do it for you. Setup → AI accounts says which AI tools are installed on this computer, gives the install command for the others, and says what each one cannot do on the board.</li>
+</ul>
+<h2 id="boards-for-other-kinds-of-work">Boards for other kinds of work</h2>
+<p>The board is not only for code. When you start one you pick a <strong>role</strong>, the kind of work it is for. It sets the stages, the columns and the words the board uses.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Role</th><th>You hand over</th><th>You get back</th></tr></thead><tbody><tr><td>Developer (the default)</td><td>a ticket</td><td>a reviewed, tested branch and a pull request</td></tr><tr><td>Product manager</td><td>an initiative</td><td>the work taken from discovery to launch and measurement</td></tr><tr><td>Researcher</td><td>a study</td><td>a report that cites every claim</td></tr><tr><td>Designer</td><td>a design task</td><td>mockups you can open safely in the card’s files</td></tr><tr><td>Writer</td><td>a piece (article, post or doc)</td><td>brief, research, outline, draft and edit, then the posts that share it</td></tr></tbody></table>
+<p>Boards other than Developer talk about folders and saved versions instead of repositories and commits, and show no code, changes or pull request parts. Each role stops for you at the points that matter for that work, for example a writer’s outline or a researcher’s report.</p>
+<p><strong>Your own kind of board.</strong> Shape a board the way your team works (add a stage, change the columns, attach skills), then save it as a role of your own in <strong>Setup</strong> and start new boards from it. You can send the saved file to a colleague; it holds stages, columns, sizes, words and skill names only, never a path on your computer, a command or an account, and it is checked before it is used.</p>
+<h2 id="when-the-folder-has-no-git">When the folder has no git</h2>
+<p>The board keeps each card’s work as saved versions, using git, a free program that stores every saved change so an earlier one can come back. The board never sets git up on its own: in a folder without it, it explains and stops. If you want versions of that folder, <strong>Setup</strong> offers <strong>Keep versions of this folder</strong>. It first shows what would be saved (how many files, the biggest ones, what is left out), then sets it up on your yes. Files that look secret, and files over 50 MB, are never saved.</p>
+<p>Every card then has <strong>Saved versions</strong>: what its workers saved, newest first, each with <strong>Restore</strong>. Restoring brings that version’s files back as a new version on top, so nothing later is lost and you can go forward again. It is refused while the card is running or has changes not yet saved.</p>
+<h2 id="cards-that-depend-on-each-other">Cards that depend on each other</h2>
+<p><img loading="lazy" decoding="async" src="/blogs/content/assets/G-2/yard-plan.webp" alt="The Plan tab shows the order tickets will run in" />
+A card can say “needs card A first”. The board will wait, and when it starts it brings A’s work in, so the two fit together. If A fails, the dependent card is held and you are told why in one line.</p>
+<h2 id="one-card-several-projects">One card, several projects</h2>
+<p>Some work touches more than one project at once: a website and the service behind it, say. One card can name all of them. Each project gets its own safe copy of the work, kept inside that project’s folder (hidden from your normal changes), and the AI sees all of them together. Its tests run in each project that has some, and each finished pull request lists the others under “Related pull requests”.</p>
+<ul>
+<li>A project of yours can say which of its folders a new card usually needs, and each folder can keep its own way of naming changes.</li>
+<li>You can add a folder to a card later, or take one off while nothing has been done in it yet. Work is never thrown away.</li>
+<li><strong>Card templates:</strong> save the shape of a card you make often (which folders, how big, an outline for the description) and start a new card from it in one click. Anything you type still wins.</li>
+<li><strong>Moving to another computer:</strong> save the board’s setup (projects, folders, steps, templates, without the cards) to a file and start a board from it elsewhere. Folders are recognised by what they are, not where they sit; one it cannot find waits until you point to it.</li>
+<li><strong>One setup for the whole team:</strong> one file, kept in a project the team shares, holds the board’s setup: projects, folders, steps, templates, approvals, spending limits and the team’s conventions for the AI. Each teammate’s board follows it, and their own folders, AI tool and accounts stay theirs. Their copies of each project are found wherever they keep them. A setting a person changes stays theirs, and the board shows it next to the team’s value with a button to take the team’s. The team’s spending limit is the most anyone can set. The board picks up changes to the file when it starts.</li>
+<li><strong>Looking around a project:</strong> the board’s ⋯ menu has the history, branches, code search, files and QA pages. With several projects it first asks which one, then opens that project’s own page in a new tab.</li>
+</ul>
+<h2 id="where-the-work-happens">Where the work happens</h2>
+<ul>
+<li><strong>A copy of its own.</strong> By default each card works in its own copy of the project, so you and the workers never get in each other’s way.</li>
+<li><strong>In your own folder.</strong> A card can instead work right in your project’s folder. The worker switches that folder to the card’s branch while a stage runs, so do not edit there then. It starts only when your folder has no unsaved changes, and it never throws any of yours away. Only one card per project can do this at a time; the project’s setup page shows which one holds the folder and lets you release it once it is not running.</li>
+<li><strong>Files the copy needs.</strong> A fresh copy has only what git tracks, so no <code>.env</code> file and no installed packages. In <strong>Setup</strong>, each project lists what it found that git ignores and lets you pick files to copy and folders to link into every new copy, so the worker can run the app without installing everything again.</li>
+<li><strong>Where things are.</strong> A card shows where its documents and its copies live, each one tap to copy.</li>
+</ul>
+<h2 id="pull-requests">Pull requests</h2>
+<p>The last stage opens the pull request on GitHub and on Bitbucket; on GitLab or any other host it pushes the branch and gives you the link to open the request yourself. A missing tool or sign-in never stops the card: the branch is pushed and the stage says what to install. In <strong>Setup</strong>, for the whole board or one project, you can set the title pattern, a different branch to open the request into, “only push, my team opens requests”, and, on GitHub, draft mode, reviewers and labels.</p>
+<h2 id="ways-to-use-it">Ways to use it</h2>
+<p><img loading="lazy" decoding="async" src="/blogs/content/assets/G-2/yard-ticket.webp" alt="Opening a card shows its documents, chat, live view and history" /> <img loading="lazy" decoding="async" src="/blogs/content/assets/G-2/yard-board-phone.webp" alt="The same board on a phone" /></p>
+<ul>
+<li><strong>The board page:</strong> a browser page with columns, cards, a plan view and a usage view. Works on a phone.</li>
+<li><strong>Opening a card:</strong> what needs you comes first, then four tabs: <strong>Watch</strong> (the worker and chat), <strong>Set up</strong> (what was asked and how it runs), <strong>Results</strong> (files, reviews, history, cost) and <strong>All</strong>. <strong>Files</strong> lists the code the card changed, per project, with a filter and a preview of each change. A <strong>Commits</strong> chip beside <strong>Code</strong> (and a switch inside it) shows the card’s <strong>Commits</strong> instead: each save the work made, newest first, across all its projects; open one to see the files it changed. You need no review for either. Every card and its window show how far it is: “stage 2 of 5”, how much work is left (only when earlier runs give a basis) and when the worker last wrote. The tab you pick stays picked for every card. A dot or number on a tab shows where to look, and the part that matters now is marked in blue. The button the card waits for, such as <strong>Approve</strong>, comes first; the rest sit in the <strong>⋮</strong> menu.</li>
+<li><strong>Talking to your AI tool:</strong> after a one-time setup, say “put these three tasks on the board” or “what needs me on the board?”.</li>
+<li><strong>Putting cards in order:</strong> the card that stands first in a column starts first. Move a card up or down with its arrow buttons (always shown on a phone or tablet), drag it with a mouse, or use First and Last in its window. Your AI tool can do the same.</li>
+<li><strong>A spending limit for the day:</strong> set a daily cap in Setup and the board stops starting new work once the day’s workers have cost that much; it tells you, and carries on after midnight.</li>
+<li><strong>Stopping the board:</strong> <code>branchdiff yard down</code> stops the board page, not a worker already busy; it names the ones still working, so wait for them before you update branchdiff.</li>
+<li><strong>Dropping a file:</strong> a markdown file put in the board’s inbox folder becomes a card.</li>
+<li><strong>Checking your setup:</strong> the board’s <strong>Setup</strong> lists the free programs it relies on (git, the pull request tool, your AI tool, a video program) and, for any that is missing, the install line for your system.</li>
+<li><strong>Just looking:</strong> a demo shows three dummy cards moving across the board with no AI at all.</li>
+</ul>
+<h2 id="what-you-get-at-the-end">What you get at the end</h2>
+<p>A branch (and a pull request if the PR stage ran) for each card, plus the notes, test cases and findings the stages wrote along the way. Specs, plans, test cases and bug reports are worth keeping in your project; screen recordings and run output are not (the Guideline lists what to tell git to ignore). From there you can look at the change, test it and make a video of it: see the other workflows.</p>
+<h2 id="more-in-this-series">More in this series</h2>
+<p><a href="/blogs/guide/branchdiff-workflow-guides-start-here">All ten guides</a> · Next: <a href="/blogs/guide/branchdiff-workflow-guide-see-and-review-a-change">See and review a change</a></p>
+<p>The full reference for every command is the <a href="https://encryptioner.github.io/branchdiff-releases/guideline.html" target="_blank" rel="noopener noreferrer">branchdiff guide</a>.</p>
+<h2 id="lets-connect">Let’s Connect</h2>
+<p>Check more on</p>
+<ul>
+<li><a href="https://encryptioner.github.io" target="_blank" rel="noopener noreferrer">Website</a></li>
+<li><a href="https://encryptioner.github.io/blogs/" target="_blank" rel="noopener noreferrer">Blogs</a></li>
+<li><a href="https://www.linkedin.com/in/mir-mursalin-ankur" target="_blank" rel="noopener noreferrer">Linkedin</a></li>
+<li><a href="https://github.com/Encryptioner" target="_blank" rel="noopener noreferrer">Github</a></li>
+<li><a href="https://twitter.com/AnkurMursalin" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li>
+<li><a href="https://nerddevs.com/author/ankur/" target="_blank" rel="noopener noreferrer">Nerddevs</a></li>
+</ul>
+<blockquote>
+<p><strong>Stay in touch.</strong> Get new posts in your inbox: <a href="https://ankurmursalin.substack.com/" target="_blank" rel="noopener noreferrer">subscribe to my newsletter on Substack</a>.</p>
+<p><strong>Support my work.</strong> If this helped, you can <a href="https://www.supportkori.com/mirmursalinankur" target="_blank" rel="noopener noreferrer">support me on SupportKori</a>. Thank you.</p>
+</blockquote></div>  <footer class="article-foot"> <a class="pill" href="/blogs/guides">← All guides</a> <a class="pill" href="/blogs/guide/branchdiff-workflow-guides-start-here">Previous: start here</a> <a class="pill" href="/blogs/guide/branchdiff-workflow-guide-see-and-review-a-change">Next: See and review a change</a> </footer> </article> <section class="shell sec"> <h2>More in branchdiff</h2> <div class="grid"> <article class="card" data-type="guide" data-topic="Guides" data-slug="branchdiff-workflow-guides-start-here" data-search="branchdiff workflow guides: start here guides branchdiff take a task from idea to merged pull request. your ai tool does the work; you see every change, test it for real, and decide what ships."> <div class="tags"> <span class="tag tag--type"> Guide </span>  <span class="tag">branchdiff</span> </div> <h3><a href="/blogs/guide/branchdiff-workflow-guides-start-here">branchdiff workflow guides: start here</a></h3> <p class="excerpt">Take a task from idea to merged pull request. Your AI tool does the work; you see every change, test it for real, and decide what ships.</p> <div class="meta"> <time datetime="2026-12-15">15 Dec 2026</time> <span>2 min read</span> </div> </article><article class="card" data-type="guide" data-topic="Guides" data-slug="branchdiff-workflow-guide-see-and-review-a-change" data-search="branchdiff workflow guide: see and review a change guides branchdiff open any change in your browser, read it side by side, and write comments on the exact lines, comments that stay put even when the code keeps changing."> <div class="tags"> <span class="tag tag--type"> Guide </span>  <span class="tag">branchdiff</span> </div> <h3><a href="/blogs/guide/branchdiff-workflow-guide-see-and-review-a-change">branchdiff workflow guide: See and review a change</a></h3> <p class="excerpt">Open any change in your browser, read it side by side, and write comments on the exact lines, comments that stay put even when the code keeps changing.</p> <div class="meta"> <time datetime="2026-12-17">17 Dec 2026</time> <span>3 min read</span> </div> </article><article class="card" data-type="guide" data-topic="Guides" data-slug="branchdiff-workflow-guide-ai-review-and-fix" data-search="branchdiff workflow guide: ai review and fix guides branchdiff an ai reads the change and leaves comments on the lines it worries about; you read them; then the ai can fix them in your project, and you check the fixes…"> <div class="tags"> <span class="tag tag--type"> Guide </span>  <span class="tag">branchdiff</span> </div> <h3><a href="/blogs/guide/branchdiff-workflow-guide-ai-review-and-fix">branchdiff workflow guide: AI review and fix</a></h3> <p class="excerpt">An AI reads the change and leaves comments on the lines it worries about; you read them; then the AI can fix them in your project, and you check the fixes…</p> <div class="meta"> <time datetime="2026-12-17">17 Dec 2026</time> <span>3 min read</span> </div> </article><article class="card" data-type="guide" data-topic="Guides" data-slug="branchdiff-workflow-guide-qa" data-search="branchdiff workflow guide: qa guides branchdiff write down what a user should be able to do, let an ai try it in the real app while the screen is recorded, and get a short list of what is broken for you to…"> <div class="tags"> <span class="tag tag--type"> Guide </span>  <span class="tag">branchdiff</span> </div> <h3><a href="/blogs/guide/branchdiff-workflow-guide-qa">branchdiff workflow guide: QA</a></h3> <p class="excerpt">Write down what a user should be able to do, let an AI try it in the real app while the screen is recorded, and get a short list of what is broken for you to…</p> <div class="meta"> <time datetime="2026-12-17">17 Dec 2026</time> <span>4 min read</span> </div> </article><article class="card" data-type="guide" data-topic="Guides" data-slug="branchdiff-workflow-guide-showcase-video" data-search="branchdiff workflow guide: showcase video guides branchdiff drop in screenshots and short clips, and get one captioned, optionally narrated video for a demo, a client update or a pull request."> <div class="tags"> <span class="tag tag--type"> Guide </span>  <span class="tag">branchdiff</span> </div> <h3><a href="/blogs/guide/branchdiff-workflow-guide-showcase-video">branchdiff workflow guide: Showcase video</a></h3> <p class="excerpt">Drop in screenshots and short clips, and get one captioned, optionally narrated video for a demo, a client update or a pull request.</p> <div class="meta"> <time datetime="2026-12-17">17 Dec 2026</time> <span>3 min read</span> </div> </article><article class="card" data-type="guide" data-topic="Guides" data-slug="branchdiff-workflow-guide-auto-pr-review" data-search="branchdiff workflow guide: auto pr review guides branchdiff branchdiff checks your open pull requests, finds the ones with new work, and has an ai review them, on a schedule if you like, keeping the comments private…"> <div class="tags"> <span class="tag tag--type"> Guide </span>  <span class="tag">branchdiff</span> </div> <h3><a href="/blogs/guide/branchdiff-workflow-guide-auto-pr-review">branchdiff workflow guide: Auto PR review</a></h3> <p class="excerpt">Branchdiff checks your open pull requests, finds the ones with new work, and has an AI review them, on a schedule if you like, keeping the comments private…</p> <div class="meta"> <time datetime="2026-12-17">17 Dec 2026</time> <span>2 min read</span> </div> </article><article class="card" data-type="guide" data-topic="Guides" data-slug="branchdiff-workflow-guide-account-and-plans" data-search="branchdiff workflow guide: account and plans guides branchdiff looking at code needs no account; the ai features count &#34;runs&#34;, the first 10 are free with no sign-in, and after that a free sign-in keeps going, with paid…"> <div class="tags"> <span class="tag tag--type"> Guide </span>  <span class="tag">branchdiff</span> </div> <h3><a href="/blogs/guide/branchdiff-workflow-guide-account-and-plans">branchdiff workflow guide: Account and plans</a></h3> <p class="excerpt">Looking at code needs no account; the AI features count &quot;runs&quot;, the first 10 are free with no sign-in, and after that a free sign-in keeps going, with paid…</p> <div class="meta"> <time datetime="2026-12-17">17 Dec 2026</time> <span>3 min read</span> </div> </article><article class="card" data-type="guide" data-topic="Guides" data-slug="branchdiff-workflow-guide-stats" data-search="branchdiff workflow guide: stats guides branchdiff one dashboard that adds up the reviews, comments, qa rounds and videos across every project on your computer, in your browser or as a short text summary."> <div class="tags"> <span class="tag tag--type"> Guide </span>  <span class="tag">branchdiff</span> </div> <h3><a href="/blogs/guide/branchdiff-workflow-guide-stats">branchdiff workflow guide: Stats</a></h3> <p class="excerpt">One dashboard that adds up the reviews, comments, QA rounds and videos across every project on your computer, in your browser or as a short text summary.</p> <div class="meta"> <time datetime="2026-12-17">17 Dec 2026</time> <span>2 min read</span> </div> </article><article class="card" data-type="guide" data-topic="Guides" data-slug="branchdiff-workflow-guide-phone-and-remote" data-search="branchdiff workflow guide: phone and remote guides branchdiff turn sharing on once, scan a one-time link with your phone, and the board, every diff, qa and stats are in your pocket, even starting a review."> <div class="tags"> <span class="tag tag--type"> Guide </span>  <span class="tag">branchdiff</span> </div> <h3><a href="/blogs/guide/branchdiff-workflow-guide-phone-and-remote">branchdiff workflow guide: Phone and remote</a></h3> <p class="excerpt">Turn sharing on once, scan a one-time link with your phone, and the board, every diff, QA and Stats are in your pocket, even starting a review.</p> <div class="meta"> <time datetime="2026-12-17">17 Dec 2026</time> <span>4 min read</span> </div> </article><article class="card" data-type="guide" data-topic="Guides" data-slug="branchdiff-workflow-guide-browse-and-search" data-search="branchdiff workflow guide: browse and search guides branchdiff explore history, branches, tags, files at any commit and search results in the same viewer, from a terminal picker, a browser or vs code."> <div class="tags"> <span class="tag tag--type"> Guide </span>  <span class="tag">branchdiff</span> </div> <h3><a href="/blogs/guide/branchdiff-workflow-guide-browse-and-search">branchdiff workflow guide: Browse and search</a></h3> <p class="excerpt">Explore history, branches, tags, files at any commit and search results in the same viewer, from a terminal picker, a browser or VS Code.</p> <div class="meta"> <time datetime="2026-12-17">17 Dec 2026</time> <span>2 min read</span> </div> </article> </div> </section><button type="button" class="to-top" data-to-top hidden aria-label="Back to top">↑</button>  </main> <footer class="site"> <div class="shell foot-grid"> <section class="foot-about"> <a class="brand" href="/blogs/"> <svg class="logo" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true" focusable="false"> <rect width="32" height="32" rx="9" fill="var(--accent)"></rect> <path d="M9.4 23.6 16 8.4l6.6 15.2" fill="none" stroke="var(--on-accent)" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"></path> <path d="M12.5 18.7h7" fill="none" stroke="var(--on-accent)" stroke-width="2.9" stroke-linecap="round"></path> </svg> <span>Ankur’s Writing</span> </a> <p>I lead full-stack teams at NerdDevs. These are the notes I keep while building — on system design, developer tooling, and getting real work out of AI agents.</p> <a class="foot-cta" href="https://encryptioner.github.io" rel="me noopener">
+Visit my portfolio
+<span aria-hidden="true">↗</span> </a> <nav class="foot-social" aria-label="Elsewhere"> <span class="label">Elsewhere</span> <a href="https://github.com/Encryptioner" rel="me noopener" target="_blank"> GitHub </a> <span class="sep" aria-hidden="true">·</span><a href="https://www.linkedin.com/in/mir-mursalin-ankur" rel="me noopener" target="_blank"> LinkedIn </a> <span class="sep" aria-hidden="true">·</span><a href="https://dev.to/mir_mursalin_ankur" rel="me noopener" target="_blank"> DEV </a> <span class="sep" aria-hidden="true">·</span><a href="https://mir-mursalin-ankur.medium.com/" rel="me noopener" target="_blank"> Medium </a> <span class="sep" aria-hidden="true">·</span><a href="https://twitter.com/AnkurMursalin" rel="me noopener" target="_blank"> X / Twitter </a> <span class="sep" aria-hidden="true">·</span><a href="https://nerddevs.com/author/ankur/" rel="me noopener" target="_blank"> NerdDevs </a>  </nav> </section> <nav class="foot-col" aria-label="Browse"> <h2>Browse</h2> <ul> <li><a href="/blogs/">All</a></li><li><a href="/blogs/?type=blog">Blogs</a></li><li><a href="/blogs/?type=presentation">Presentations</a></li><li><a href="/blogs/guides">Guides</a></li><li><a href="/blogs/search">Search</a></li> </ul> </nav> <nav class="foot-col" aria-label="Topics"> <h2>Topics</h2> <ul> <li> <a href="/blogs/?topic=Career">Career</a> </li><li> <a href="/blogs/?topic=Coding%20Challenges">Coding Challenges</a> </li><li> <a href="/blogs/?topic=Development">Development</a> </li><li> <a href="/blogs/?topic=Node.js">Node.js</a> </li><li> <a href="/blogs/?topic=Presentations">Presentations</a> </li><li> <a href="/blogs/?topic=Productivity">Productivity</a> </li><li> <a href="/blogs/?topic=Software%20Architecture">Software Architecture</a> </li><li> <a href="/blogs/?topic=Software%20Business">Software Business</a> </li> </ul> </nav> </div> <div class="shell foot-bottom"> <span>© 2026 Mir Mursalin Ankur — Lead Software Engineer</span> <span> 39 posts · 11 guides · 10 presentations ·
+<a href="https://github.com/Encryptioner/blogs" rel="noopener" target="_blank">source on GitHub</a> </span> </div> </footer> <script type="module" src="/blogs/_astro/Base.astro_astro_type_script_index_0_lang.0IdGIxrt.js"></script> </body> </html> <script type="module" src="/blogs/_astro/_slug_.astro_astro_type_script_index_0_lang.D2HBHYh5.js"></script>
