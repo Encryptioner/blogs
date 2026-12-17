@@ -17,7 +17,7 @@ The work runs on your computer; your phone is a window onto it over a private ne
         │  private tailnet, your devices only
         ▼
    your phone ── one-time link ── signed in for 30 days
-```text
+```
 
 > Video guide: stats, phone and your data. [Watch it on YouTube](https://www.youtube.com/watch?v=IIbNg4v8df4).
 
@@ -33,6 +33,12 @@ The work runs on your computer; your phone is a window onto it over a private ne
 | A signed-in phone | 30 days, or until you sign every device out or turn sharing off |
 | Too many wrong sign-ins (30 in 10 minutes) | Sign-in pauses for 10 minutes |
 
+**Finding a page's phone address.** You never have to type one. While sharing is on:
+
+- Wherever branchdiff shows a page's address on the computer, a second line under it gives the same page for your other devices, marked "from your other devices".
+- On the computer, each page's ⋯ menu has **Copy remote link**, for the page you are looking at.
+- An AI tool that tells you a page's address also gives the remote one under it.
+
 ![Turning sharing on](../../../assets/G-10/phone-on.webp)
 
 ## What works on a phone
@@ -45,6 +51,15 @@ The work runs on your computer; your phone is a window onto it over a private ne
 | QA, Stats, guide | The same pages, rearranged for small screens |
 
  ![A ticket on a phone](../../../assets/G-10/phone-ticket.webp) ![The diff menu can start a review](../../../assets/G-10/phone-review.webp)
+
+## Alerts on the phone
+
+The first time you open the board on the phone, a small message offers alerts: tap **Turn on**. (Later: **Remote access**, then **Turn alerts on**.) A test notification shows at once, so you know it works. The phone then shows a notification when a ticket needs you or is done, and tapping it opens the ticket. The tab title and the Home Screen icon show how many tickets need you.
+
+- **iPhone or iPad:** tap Share, then Add to Home Screen, and open the board from that icon first. Only then does the phone offer alerts.
+- **Install as an app:** **Remote access** has an **Install as an app** row on a phone. On Android it is an **Install app** button; on iPhone it shows the Share steps. A browser that cannot install the board shows no row.
+- Alerts come while the board is open, even in the background. Once it is closed, nothing comes. To hear about the board with it closed, ask whoever set up the computer for a notify command that sends to a phone app.
+- Nothing needs setting up on the computer, and each device turns its own alerts on or off.
 
 ## Starting work from the phone
 

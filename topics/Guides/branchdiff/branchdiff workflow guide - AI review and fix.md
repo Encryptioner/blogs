@@ -26,7 +26,7 @@ A second pair of eyes that never gets tired, working inside the same comment vie
    │ You     │◄──────────────────────────── ┌─────────┐
    │ check   │   each comment marked fixed  │ AI fix  │
    └─────────┘                              └─────────┘
-```text
+```
 
 ## Step by step
 

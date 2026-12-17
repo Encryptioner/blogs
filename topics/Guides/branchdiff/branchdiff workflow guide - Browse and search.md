@@ -32,6 +32,7 @@ You do not have to remember commands. One screen lists everything that is runnin
 - **Browser:** the same pages, with light and dark themes, search and keyboard shortcuts.
 - **VS Code (and Cursor, Windsurf, VSCodium):** an extension opens the same pages in an editor tab, with a side panel and a status-bar count, and starts the server for you.
 - **Phone:** see [Phone and remote access](./branchdiff%20workflow%20guide%20-%20Phone%20and%20remote.md).
+- **From a board of several projects:** the board's ⋯ menu asks which project, then opens that project's own page.
 
 ![Dark theme](../../../assets/G-11/browse-dark.webp)
 

@@ -17,7 +17,7 @@ branchdiff runs on your machine. Only the AI features talk to the branchdiff acc
   view diffs, comments, history,        AI review, AI fix, QA runs,
   search, stats, the board page,        auto review, showcase with AI
   videos without AI                     (one "run" each)
-```text
+```
 
 ## What counts as a run
 

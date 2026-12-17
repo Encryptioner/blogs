@@ -19,7 +19,7 @@ Think of a workshop with a task board on the wall. You pin a card ("add a refund
   │ card  │─►│ card │─►│      │─►│       │─►│      │─►│       │─►│ card │
   │ card  │  └──────┘  └──────┘  └───────┘  └──────┘  └───────┘  └──────┘
   └───────┘      AI works on one card per bench, left to right
-```text
+```
 
 Each column is one or more **stages**. A card in a column is being worked on by an AI tool you already use (for example Claude Code).
 
@@ -58,15 +58,19 @@ You do not need all of them. Pick a **size** for the card and it gets the right 
 | Bug | Spec, build, verify, review |
 | Hotfix or task | Build, verify |
 
+## When QA cannot test something
+
+A case QA could not test says nothing about your change, so the board looks at why and does the sensible thing. If an AI account ran out part way, the card moves to your next account and carries on. If a test script broke, QA tries that case again by itself. If the app simply has no test data (no students, no exam), the card stops and tells you the one step: add a `setup:` line for the test data, or test on a copy of the database, then press **Retry**. Running QA by hand, outside the board, works exactly as before.
+
 ## Where you stay in control
 
 - **Approvals.** By default cards run without stopping. You can make the board stop after the spec and plan ("gated"), or after every stage ("step"), for the whole board or one card.
 - **Questions.** When the worker is unsure it asks on the card instead of guessing. Cards that need you are highlighted ("Needs you").
 
 ![The Needs you filter collects every card that waits on a person](../../../assets/G-2/yard-needs-you.webp)
-- **Notes and chat.** You can leave a note on a card or chat with the worker at any time.
+- **Notes and chat.** You can leave a note on a card or chat with the worker at any time. The chat also shows what the worker says as it works. To steer a worker in the middle of a stage, turn on `branchdiff yard config --live-chat` (Claude Code); otherwise your message waits for its next run. **Compact now** in the chat restarts a running worker with a fresh memory instead of waiting for it to fill: Claude Code writes down where it is first, other tools carry on from the files they saved. Review, testing and video steps run a fixed program, not a worker, so they have no Compact now.
 - **Looping.** If an audit or a test finds problems, the card goes back to the fix stage and then is checked again, a limited number of times, then moves on and tells you what is still open.
-- **Nothing is pushed on its own.** Workers cannot push to the shared repository. Only the final PR stage can, and branchdiff does that, not the AI.
+- **Nothing is pushed on its own.** Workers cannot push to the shared repository. Only the final PR stage can, and branchdiff does that, not the AI. The one exception is yours to switch on: a project set to push saves its branch to the shared repository after every stage.
 - **Money and limits.** The board respects your AI tool's usage limits, can switch to a backup account when one runs out, and has optional cost caps per card and per stage.
 
 ## Boards for other kinds of work
@@ -104,6 +108,8 @@ Some work touches more than one project at once: a website and the service behin
 - You can add a folder to a card later, or take one off while nothing has been done in it yet. Work is never thrown away.
 - **Card templates:** save the shape of a card you make often (which folders, how big, an outline for the description) and start a new card from it in one click. Anything you type still wins.
 - **Moving to another computer:** save the board's setup (projects, folders, steps, templates, without the cards) to a file and start a board from it elsewhere. Folders are recognised by what they are, not where they sit; one it cannot find waits until you point to it.
+- **One setup for the whole team:** one file, kept in a project the team shares, holds the board's setup: projects, folders, steps, templates, approvals, spending limits and the team's conventions for the AI. Each teammate's board follows it, and their own folders, AI tool and accounts stay theirs. Their copies of each project are found wherever they keep them. A setting a person changes stays theirs, and the board shows it next to the team's value with a button to take the team's. The team's spending limit is the most anyone can set. The board picks up changes to the file when it starts.
+- **Looking around a project:** the board's ⋯ menu has the history, branches, code search, files and QA pages. With several projects it first asks which one, then opens that project's own page in a new tab.
 
 ## Where the work happens
 
@@ -114,14 +120,17 @@ Some work touches more than one project at once: a website and the service behin
 
 ## Pull requests
 
-The last stage opens the pull request on GitHub and on Bitbucket; on GitLab or any other host it pushes the branch and gives you the link to open the request yourself. A missing tool or sign-in never stops the card: the branch is pushed and the stage says what to install. In **Setup**, for the whole board or one project, you can set the title pattern, a different branch to open the request into, draft mode, reviewers, labels, or "only push, my team opens requests".
+The last stage opens the pull request on GitHub and on Bitbucket; on GitLab or any other host it pushes the branch and gives you the link to open the request yourself. A missing tool or sign-in never stops the card: the branch is pushed and the stage says what to install. In **Setup**, for the whole board or one project, you can set the title pattern, a different branch to open the request into, "only push, my team opens requests", and, on GitHub, draft mode, reviewers and labels.
 
 ## Ways to use it
 
 ![Opening a card shows its documents, chat, live view and history](../../../assets/G-2/yard-ticket.webp) ![The same board on a phone](../../../assets/G-2/yard-board-phone.webp)
 - **The board page:** a browser page with columns, cards, a plan view and a usage view. Works on a phone.
-- **Opening a card:** what needs you comes first, then four tabs: **Watch** (the worker and chat), **Set up** (what was asked and how it runs), **Results** (files, reviews, history, cost) and **All**. **Files** lists the code the card changed, per project, with a filter and a preview of each change. Every card and its window show how far it is: "stage 2 of 5", how much work is left (only when earlier runs give a basis) and when the worker last wrote. The tab you pick stays picked for every card. A dot or number on a tab shows where to look, and the part that matters now is marked in blue. The button the card waits for, such as **Approve**, comes first; the rest sit in the **⋮** menu.
+- **Opening a card:** what needs you comes first, then four tabs: **Watch** (the worker and chat), **Set up** (what was asked and how it runs), **Results** (files, reviews, history, cost) and **All**. **Files** lists the code the card changed, per project, with a filter and a preview of each change. A **Commits** chip beside **Code** (and a switch inside it) shows the card's **Commits** instead: each save the work made, newest first, across all its projects; open one to see the files it changed. You need no review for either. Every card and its window show how far it is: "stage 2 of 5", how much work is left (only when earlier runs give a basis) and when the worker last wrote. The tab you pick stays picked for every card. A dot or number on a tab shows where to look, and the part that matters now is marked in blue. The button the card waits for, such as **Approve**, comes first; the rest sit in the **⋮** menu.
 - **Talking to your AI tool:** after a one-time setup, say "put these three tasks on the board" or "what needs me on the board?".
+- **Putting cards in order:** the card that stands first in a column starts first. Move a card up or down with its arrow buttons (always shown on a phone or tablet), drag it with a mouse, or use First and Last in its window. Your AI tool can do the same.
+- **A spending limit for the day:** set a daily cap in Setup and the board stops starting new work once the day's workers have cost that much; it tells you, and carries on after midnight.
+- **Stopping the board:** `branchdiff yard down` stops the board page, not a worker already busy; it names the ones still working, so wait for them before you update branchdiff.
 - **Dropping a file:** a markdown file put in the board's inbox folder becomes a card.
 - **Checking your setup:** the board's **Setup** lists the free programs it relies on (git, the pull request tool, your AI tool, a video program) and, for any that is missing, the install line for your system.
 - **Just looking:** a demo shows three dummy cards moving across the board with no AI at all.

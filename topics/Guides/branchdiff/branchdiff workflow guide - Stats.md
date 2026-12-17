@@ -6,7 +6,7 @@ order: 8
 
 ![Stats: What branchdiff did for you, across every project](../../../assets/G-9/stats-page.webp)
 
-One dashboard that adds up the reviews, comments, QA rounds, videos and tickets across every project on your computer, in your browser or as a short text summary.
+One dashboard that adds up the reviews, comments, QA rounds and videos across every project on your computer, in your browser or as a short text summary.
 
 ## The idea
 
@@ -24,7 +24,7 @@ After a few weeks you want to know: how many reviews ran, how many comments were
 | Sessions | One row per review, with branches, size, tool, tokens |
 | QA | Rounds, cases by platform, findings by status, who decided |
 | Videos | Every showcase render, with playback |
-| Ticket board | Tickets, time per stage, cost (when a board exists) |
+| Ticket board | Tickets, time per stage and cost from another tool's board file, when there is one. Your branchdiff board keeps its own numbers in its **Usage** view |
 | Account | Your plan, usage against limits, devices |
 
 ## Scope and time

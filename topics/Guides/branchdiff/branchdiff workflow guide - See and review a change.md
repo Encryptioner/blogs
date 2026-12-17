@@ -24,7 +24,7 @@ A change is hard to judge from a list of file names. branchdiff shows what was a
    │                     │   │ should be rounded│  │
    │                     │   └──────────────────┘  │
    └───────────────────────────────────────────────┘
-```text
+```
 
 ## What you can look at
 
@@ -65,7 +65,7 @@ If the comparison matches a pull request on GitHub or Bitbucket, branchdiff can 
 ```text
   your notes  ◄──────── pull ────────  pull request (GitHub / Bitbucket)
               ───────── push ───────►
-```text
+```
 
 ## Where you can use it
 

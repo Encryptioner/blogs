@@ -18,7 +18,7 @@ Pull requests pile up. Auto is a reviewer that looks at the queue for you, so wh
   open pull requests ──► any new commits? ──► AI review ──► comments stay on your machine
                                                   │                    │
                                                   └─ fix them locally  └─ pushed only if you ask
-```text
+```
 
 ## What happens, step by step
 
@@ -45,7 +45,7 @@ Each repository can use its own AI level (high, medium or low) and the run says 
 
 ```text
   Auto ──► finds PRs ──► [AI review and fix workflow] ──► you read comments ──► merge
-```text
+```
 
 It is the same review you could start by hand, just started for you.
 

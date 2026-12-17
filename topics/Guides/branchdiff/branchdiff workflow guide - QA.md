@@ -17,7 +17,7 @@ Reading code does not prove an app works. QA mode does what a tester does: opens
   test cases ──► run ──► passed ──► done (next time: replayed free)
                   │
                   └──► something broke ──► you confirm ──► AI fixes ──► run again
-```text
+```
 
 ## What a test case is
 
@@ -32,7 +32,7 @@ A few plain sentences: where to go, what to do, what should happen. If you have 
   3 You decide      a page lists each problem: confirm it or dismiss it
   4 Fix             an AI fixes the problems you confirmed
   5 Run again       unchanged cases replay free; the fixes are checked
-```text
+```
 
 Step 3 is always a person's call
 

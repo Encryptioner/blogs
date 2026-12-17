@@ -17,7 +17,7 @@ People approve what they can see. Showcase turns the pictures you already have i
 
 ```text
   screenshots, clips, a QA round ──► storyboard ──► video (MP4) + a note for the PR
-```text
+```
 
 A **storyboard** is just the order, captions and timing of the scenes.
 
