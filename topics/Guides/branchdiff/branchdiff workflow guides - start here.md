@@ -8,7 +8,7 @@ order: 0
 
 Take a task from idea to merged pull request. Your AI tool does the work; you see every change, test it for real, and decide what ships.
 
-These ten short guides explain how branchdiff works, one workflow at a time, in plain words, with screenshots from a demo project. They are reference pages, not stories: each says what the workflow is for, the steps, where you stay in control, and what you get. Pick the one you need, or read them in order.
+These short guides explain how branchdiff works, one workflow at a time, in plain words, with screenshots from a demo project. They are reference pages, not stories: each says what the workflow is for, the steps, where you stay in control, and what you get. Pick the one you need, or read them in order.
 
 ## How the workflows fit together
 
@@ -27,7 +27,7 @@ These ten short guides explain how branchdiff works, one workflow at a time, in 
   07 Account  08 Stats  09 Phone  10 Browse: run it your way
 ```
 
-## The ten guides
+## The guides
 
 ### Do the work
 
@@ -37,6 +37,7 @@ These ten short guides explain how branchdiff works, one workflow at a time, in 
 - [QA](./branchdiff%20workflow%20guide%20-%20QA.md): Test cases run against the real app, recorded.
 - [Showcase video](./branchdiff%20workflow%20guide%20-%20Showcase%20video.md): Screenshots and clips become a narrated video.
 - [Auto PR review](./branchdiff%20workflow%20guide%20-%20Auto%20PR%20review.md): Review every open pull request on a schedule.
+- [AI team](./branchdiff%20workflow%20guide%20-%20AI%20team.md): One instruction for a lead and its members.
 
 ### Run it your way
 

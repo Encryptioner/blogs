@@ -8,6 +8,12 @@ order: 4
 
 Write down what a user should be able to do, let an AI try it in the real app while the screen is recorded, and get a short list of what is broken for you to confirm.
 
+## What you need
+
+- Your app, running, and its address. For a command-line tool or an API: how to start it.
+- An AI tool you already use, like Claude Code, Codex or Antigravity, and a free branchdiff account that only counts runs.
+- A free browser for the tests and, for videos, ffmpeg. `branchdiff doctor --for qa-web` says what is missing and how to get it.
+
 ## The idea
 
 > Video guide: test the running app. [Watch it on YouTube](https://www.youtube.com/watch?v=Yv7PW5ukoP8).
@@ -34,6 +40,10 @@ A few plain sentences: where to go, what to do, what should happen. If you have 
   5 Run again       unchanged cases replay free; the fixes are checked
 ```
 
+Before the first round, run `branchdiff qa doctor`. It checks the app, the test account, the browser and the AI tool, costs nothing, and gives the fix for whatever is missing.
+
+When the cases are written, branchdiff also names those with no test data yet, so you can add it before paying for a round.
+
 Step 3 is always a person's call
 
  ![Filter to what needs you](../../../assets/G-5/qa-filter.webp) for serious problems. An AI may confirm minor ones only if you allowed it up front.
@@ -55,6 +65,7 @@ Step 3 is always a person's call
 - A **findings list** with what was expected, what happened, how serious, and the AI's best guess at the cause.
 - A **round history**, so you can compare this check with the last one.
 - Optionally a single **video of the whole round** (with a contents page and narration). When the video is made for you to watch, each step is captioned and held for a moment, the narration says what each case should show before its clip, and the stretches where nothing moved are cut. Captions can be burned into the picture or kept as a separate subtitle track.
+- **Why cases could not run**, grouped: in your app's setup, in the test script, in the AI tool or in the case, each with the one next step and what it cost. Often the AI tool has found the exact line to add, ready to copy. These cases say nothing about your change.
 - A plain count of how the round went. A case that was never tried yet (new or changed, waiting to be worked out) shows as "not yet run", not as "blocked"; "blocked" means it was tried and something stood in the way.
 
 ## Safety
@@ -62,7 +73,9 @@ Step 3 is always a person's call
 ![One video of the whole round](../../../assets/G-5/qa-video.webp) ![If the app is down, cases are blocked and nothing is spent](../../../assets/G-5/qa-down.webp)
 - Use a **test account**, never a real one. Passwords are hidden wherever they could show.
 - Tests can run against a **copy of your database** so real data is never touched.
-- If the app is not running, the cases are marked "blocked" and nothing is spent.
+- If the app is not running, the cases are marked "blocked" and nothing is spent. You can also let rounds start the app themselves.
+- The first cases run alone. If they show that something in the setup is broken, the round stops there, so a broken setup costs cents and not a whole round. You can set the most a round may cost.
+- A welcome tour or cookie notice over the page can be listed once, and every round closes it.
 - An AI tester needs about 1 GB of free memory for the browser and the AI; with less it says so instead of starting.
 - Nothing ever stops to ask a yes/no question, so it also works in automatic pipelines.
 
@@ -76,7 +89,7 @@ Web apps in a real browser, plus command-line tools and web APIs.
 
 ## More in this series
 
-Previous: [AI review and fix](./branchdiff%20workflow%20guide%20-%20AI%20review%20and%20fix.md) · [All ten guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Showcase video](./branchdiff%20workflow%20guide%20-%20Showcase%20video.md)
+Previous: [AI review and fix](./branchdiff%20workflow%20guide%20-%20AI%20review%20and%20fix.md) · [All guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Showcase video](./branchdiff%20workflow%20guide%20-%20Showcase%20video.md)
 
 The full reference for every command is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
 

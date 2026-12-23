@@ -8,6 +8,10 @@ order: 7
 
 Looking at code needs no account; the AI features count "runs", the first 10 are free with no sign-in, and after that a free sign-in keeps going, with paid plans for more.
 
+## What you need
+
+- Nothing to begin with. After the first free runs: an email address or a GitHub or Google sign-in.
+
 ## The idea
 
 branchdiff runs on your machine. Only the AI features talk to the branchdiff account service, and only to count runs. The AI tool you use and whatever you pay it stay entirely yours.
@@ -19,9 +23,11 @@ branchdiff runs on your machine. Only the AI features talk to the branchdiff acc
   videos without AI                     (one "run" each)
 ```
 
-## What counts as a run
+## What counts as an AI run
 
-One review pass, one fix pass, or one QA command. A QA round that only replays saved scripts counts nothing. Starting several AI helpers inside one command is still one run.
+An AI run is one stage done by your AI tool, like writing a plan, building a task or testing it. A long stage is still one run, even when the tool is started several times for it.
+
+Looking, approving, editing, writing to a worker that is already running and replaying saved tests count nothing. This is branchdiff's own count, not what your AI tool charges you.
 
 ## The path from first use
 
@@ -65,7 +71,7 @@ Reinstalling branchdiff does not restart the free trial. Automatic jobs (cron, C
 
 ## More in this series
 
-Previous: [Auto PR review](./branchdiff%20workflow%20guide%20-%20Auto%20PR%20review.md) · [All ten guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Stats](./branchdiff%20workflow%20guide%20-%20Stats.md)
+Previous: [Auto PR review](./branchdiff%20workflow%20guide%20-%20Auto%20PR%20review.md) · [All guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Stats](./branchdiff%20workflow%20guide%20-%20Stats.md)
 
 The full reference for every command is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
 

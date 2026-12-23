@@ -8,6 +8,11 @@ order: 10
 
 Explore history, branches, tags, files at any commit and search results in the same viewer, from a terminal picker, a browser or VS Code.
 
+## What you need
+
+- A project under git. No account and no AI tool.
+- VS Code only if you want it inside your editor.
+
 ## The idea
 
 You do not have to remember commands. One screen lists everything that is running and everything you can open; pick with the arrow keys.
@@ -48,7 +53,7 @@ Comments and state are kept on your computer. You can export a review and import
 
 ## More in this series
 
-Previous: [Phone and remote](./branchdiff%20workflow%20guide%20-%20Phone%20and%20remote.md) · [All ten guides](./branchdiff%20workflow%20guides%20-%20start%20here.md)
+Previous: [Phone and remote](./branchdiff%20workflow%20guide%20-%20Phone%20and%20remote.md) · [All guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [AI team](./branchdiff%20workflow%20guide%20-%20AI%20team.md)
 
 The full reference for every command is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
 

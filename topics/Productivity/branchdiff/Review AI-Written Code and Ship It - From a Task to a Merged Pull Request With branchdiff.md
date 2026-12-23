@@ -20,7 +20,7 @@ Three things were missing. Nobody handed the task over in a way that could be re
 
 ## Step 1: hand over the task
 
-The ticket board is a page where you add tickets. Your AI tool works each one stage by stage — spec, plan, build, review, QA — in its own git checkout, so your own checkout is never touched. It stops for you where you asked it to.
+The ticket board is a page where you add tickets. Your AI tool works each one stage by stage (spec, plan, build, audit, review, QA, pull request) in its own git checkout, so your own checkout is never touched. It stops for you where you asked it to.
 
 Ask your AI tool: *"Start the branchdiff board and add a ticket: export the cart to CSV."* Or in a terminal:
 

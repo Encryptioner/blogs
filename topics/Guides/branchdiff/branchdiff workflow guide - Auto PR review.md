@@ -10,6 +10,12 @@ Branchdiff checks your open pull requests, finds the ones with new work, and has
 
 > Video guide: automatic review. [Watch it on YouTube](https://www.youtube.com/watch?v=7wsPZZ1kuik).
 
+## What you need
+
+- Projects on GitHub or Bitbucket, and a sign-in there.
+- An AI tool you already use, like Claude Code, Codex or Antigravity, and a free branchdiff account that only counts runs.
+- For a schedule: a Mac or Linux that is on at that time.
+
 ## The idea
 
 Pull requests pile up. Auto is a reviewer that looks at the queue for you, so when you sit down the first pass is already done.
@@ -51,7 +57,7 @@ It is the same review you could start by hand, just started for you.
 
 ## More in this series
 
-Previous: [Showcase video](./branchdiff%20workflow%20guide%20-%20Showcase%20video.md) · [All ten guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Account and plans](./branchdiff%20workflow%20guide%20-%20Account%20and%20plans.md)
+Previous: [Showcase video](./branchdiff%20workflow%20guide%20-%20Showcase%20video.md) · [All guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Account and plans](./branchdiff%20workflow%20guide%20-%20Account%20and%20plans.md)
 
 The full reference for every command is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
 

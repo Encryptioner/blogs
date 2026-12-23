@@ -48,6 +48,7 @@
 9. Guides: [branchdiff workflow guide: Stats](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Stats.md)
 10. Guides: [branchdiff workflow guide: Phone and remote](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Phone%20and%20remote.md)
 11. Guides: [branchdiff workflow guide: Browse and search](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20Browse%20and%20search.md)
+12. Guides: [branchdiff workflow guide: AI team](./topics/Guides/branchdiff/branchdiff%20workflow%20guide%20-%20AI%20team.md)
 
 ## Presentations
 0. All topics: [All Presentations — topic-grouped index](./presentations/index.html)
