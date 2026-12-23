@@ -4,7 +4,7 @@ order: 11
 
 # branchdiff workflow guide: AI team
 
-![AI team: One instruction for a lead and its members](../../../assets/G-12/yard-board.webp)
+![AI team: One instruction for a lead and its members](../../../assets/G-12/team-page.webp)
 
 You say what you want once, a lead plans it, members do their part on boards of their own, and you get one report with the finished files.
 
@@ -58,6 +58,8 @@ Every member has a board of its own, with the stages of its kind of work: a deve
 2. Let the lead decide who takes part, or tick the members. With one member there is no plan, which saves two AI runs.
 3. Read the plan: who does what, what the lead assumed, how many AI runs it takes, and whether anything leaves your computer. Change a task, leave one out, or send it back.
 4. **Approve.** Only you can. A plan that changed after you read it is never started.
+
+![The plan of the demo team: who takes part, what the lead assumed, each task with its AI runs, and Approve and start](../../../assets/G-12/team-plan.webp)
 
 ## While it works
 
