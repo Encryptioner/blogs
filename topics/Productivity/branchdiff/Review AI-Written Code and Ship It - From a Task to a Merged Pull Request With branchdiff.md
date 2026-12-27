@@ -8,6 +8,10 @@ AI writes code fast. Knowing what changed, and whether it works, is the slow par
 
 This post follows one change through the whole path. Each step shows the page first, then the plain request you can give your AI tool, then the terminal command as the second way to do it.
 
+[![Watch the 43 second story: you rest, your AI team works](../../../assets/B-29/story-you-rest.jpg)](https://www.youtube.com/watch?v=qkIMFiupXD0)
+
+*The idea as a 43 second story. There are two longer ones: [The Night Shift](https://www.youtube.com/watch?v=FSZ434IvMjU) and [The Keeper](https://www.youtube.com/watch?v=5_2E38ReFBU).*
+
 ## The problem: the diff is bigger than your attention
 
 You ask an AI tool for a feature. It comes back with twelve files changed. The tests it wrote pass, because it wrote them. You scroll the diff in a hosted pull request, skim, and merge. Two days later someone finds the empty-cart case.
@@ -86,7 +90,7 @@ It is free to start; the [pricing page](https://encryptioner.github.io/branchdif
 
 **Do one thing next:** install it with `npm install -g @encryptioner/branchdiff`, run `branchdiff` in a git repository, then watch the short videos at [the videos page](https://encryptioner.github.io/branchdiff-releases/videos.html).
 
-Watch the overview: [desktop](https://www.youtube.com/watch?v=8GENSWWrx1Y) · on a phone: [mobile](https://www.youtube.com/watch?v=bcwr95pnbiI)
+Watch a whole working day in five minutes: [one person, two AI teams](https://www.youtube.com/watch?v=gjDIA3d0kIE). All videos are on the [branchdiff YouTube channel](https://www.youtube.com/@branchdiff).
 
 ---
 
