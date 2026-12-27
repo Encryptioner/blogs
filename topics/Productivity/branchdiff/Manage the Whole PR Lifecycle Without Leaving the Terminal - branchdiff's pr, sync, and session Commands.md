@@ -105,13 +105,13 @@ $ branchdiff session history
 
 ## Cleaning up after `--worktree` reviews
 
-Running `branchdiff <b1> <b2> --worktree` for a batch of PRs leaves a `.worktrees/pr-*` checkout and a session server behind for each one. `branchdiff prune-worktrees` already removed the stale checkouts; it now also stops the session server running on each one before removing it — scoped correctly, so a worktree named `pr-482` in one repo never stops a session belonging to an unrelated repo's own `pr-482` worktree. A worktree kept back because it still has uncommitted changes keeps its session running too — pruning only touches what it's actually about to delete.
+Running `branchdiff <b1> <b2> --worktree` for a batch of PRs leaves a `.branchdiff/worktrees/pr-*` checkout and a session server behind for each one. `branchdiff prune-worktrees` already removed the stale checkouts; it now also stops the session server running on each one before removing it — scoped correctly, so a worktree named `pr-482` in one repo never stops a session belonging to an unrelated repo's own `pr-482` worktree. A worktree kept back because it still has uncommitted changes keeps its session running too — pruning only touches what it's actually about to delete.
 
 ```bash
 $ branchdiff prune-worktrees
-Stopped session for .worktrees/pr-482 (port 5391)
-Removed .worktrees/pr-482
-Kept .worktrees/pr-510 (uncommitted changes)
+Stopped session for .branchdiff/worktrees/pr-482 (port 5391)
+Removed .branchdiff/worktrees/pr-482
+Kept .branchdiff/worktrees/pr-510 (uncommitted changes)
 Pruned 1 worktree, kept 1
 ```
 

@@ -133,7 +133,7 @@
         <div class="fig-caption">scoped by worktree · a kept worktree keeps its session running</div>
       </div>
       <ul class="bullets">
-        <li><b><span class="mono">--worktree</span> reviews leave two things behind</b> per PR — a <span class="mono">.worktrees/pr-*</span> checkout and a session server. Cleanup used to only remove the first.</li>
+        <li><b><span class="mono">--worktree</span> reviews leave two things behind</b> per PR — a <span class="mono">.branchdiff/worktrees/pr-*</span> checkout and a session server. Cleanup used to only remove the first.</li>
         <li><b><span class="mono">prune-worktrees</span> now stops the session too</b>, scoped correctly — a <span class="mono">pr-482</span> in one repo never touches an unrelated repo's own <span class="mono">pr-482</span>.</li>
         <li><b>A worktree kept for uncommitted changes</b> keeps its session running — pruning only touches what it's actually deleting.</li>
         <li><b><span class="mono">prune-worktrees cron add/list/remove/removeall</span></b> — its own schedule namespace, same shape as <span class="mono">auto cron</span>, visible alongside it in the Stats dashboard.</li>
