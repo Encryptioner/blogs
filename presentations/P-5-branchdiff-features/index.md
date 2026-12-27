@@ -475,6 +475,6 @@ The `<style>` block is identical across decks — copy it whole, only the
 From the blog posts — worth one slide so the decks read as honest, not salesy:
 - No CI — platform checks still gate the merge.
 - No cloud storage — wipe `~/.branchdiff/` and unpushed local drafts are gone.
-- Multi-reply threads stay local (forge APIs don't map them).
+- A comment already on the PR keeps its text there when you change it locally; edit it on the PR.
 - No branch-protection bypass — merge respects required reviews and status checks.
 - Not a full PR-page replacement — description, linked issues, CI block stay on the forge ("Open in browser" is one click).

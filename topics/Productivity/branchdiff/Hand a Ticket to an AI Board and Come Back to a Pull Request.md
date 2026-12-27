@@ -30,6 +30,8 @@ Each ticket runs in its own git checkout, so your working folder is never touche
 
 One board can hold many repositories and many projects. A project is an optional group of tickets with its own prefix, base branch and approvals, and it picks which of the board's repositories it uses. A single ticket can change several repositories at once. The worker is one AI run on one ticket's stage; the AI account, tool and model it runs on is its worker profile, which you can set per board, project or ticket.
 
+A single stage can have an account of its own too, so one AI builds and another reviews. If that account hits its limit, is signed out or is gone, the board goes on with your backup accounts, then with the ticket's usual one. You get a notice, and the ticket shows which account did each stage.
+
 ## What stops for you
 
 A card's edge tells you its state: amber for an approval or a held ticket, rose for a question, red for blocked or failed, blue for running. `branchdiff yard status` lists what needs you with the command to run. The AI worker never pushes. By default only the pull request stage pushes, and branchdiff does it; a project can also turn on **Allow push** so branchdiff pushes the ticket's branch after each finished stage.
