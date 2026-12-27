@@ -90,7 +90,7 @@ It is free to start; the [pricing page](https://encryptioner.github.io/branchdif
 
 **Do one thing next:** install it with `npm install -g @encryptioner/branchdiff`, run `branchdiff` in a git repository, then watch the short videos at [the videos page](https://encryptioner.github.io/branchdiff-releases/videos.html).
 
-Watch a whole working day in five minutes: [one person, two AI teams](https://www.youtube.com/watch?v=gjDIA3d0kIE). All videos are on the [branchdiff YouTube channel](https://www.youtube.com/@branchdiff).
+Watch a whole working day in seven and a half minutes: [one person, three AI teams](https://www.youtube.com/watch?v=ROqkR8IsvM4). All videos are on the [branchdiff YouTube channel](https://www.youtube.com/@branchdiff).
 
 ---
 
