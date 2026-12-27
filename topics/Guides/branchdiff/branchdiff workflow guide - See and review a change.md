@@ -12,6 +12,8 @@ Open any change in your browser, read it side by side, and write comments on the
 
 - A project under git. No account and no AI tool.
 - For a pull request on GitHub: the free GitHub program, signed in once.
+- For a pull request on Bitbucket: your Bitbucket credentials.
+- For a pull request on GitLab: your GitLab access token, and the host's name if your company runs its own GitLab.
 
 ## The idea
 
@@ -38,7 +40,7 @@ A change is hard to judge from a list of file names. branchdiff shows what was a
 - A single commit
 - One branch compared with another
 - A tag
-- A pull request from GitHub or Bitbucket
+- A pull request from GitHub, Bitbucket or GitLab
 
 ## Making it readable
 
@@ -58,17 +60,15 @@ Comments carry a label so people can scan them:
 | nit | A small style point |
 | question | Something unclear |
 
-Each comment thread is **open**
-
-, **resolved** (fixed) or **dismissed** (a deliberate "no"). Comparing two named branches keeps your comments even as new commits arrive, like a pull-request discussion. Looking at unfinished work or one commit does not: new commits start fresh.
+Each comment thread is **open**, **resolved** (fixed) or **dismissed** (a deliberate "no"). Comparing two named branches keeps your comments even as new commits arrive, like a pull-request discussion. Looking at unfinished work or one commit does not: new commits start fresh.
 
 ## Sharing with the team
 
 ![Pull and push comments with a pull request](../../../assets/G-3/review-pr-sync.webp)
-If the comparison matches a pull request on GitHub or Bitbucket, branchdiff can pull the team's comments in, and push yours out. It remembers which are which, so the same comment is never posted twice and a comment written by a teammate stays theirs.
+If the comparison matches a pull request on GitHub, Bitbucket or GitLab, branchdiff can pull the team's comments in, and push yours out. It remembers which are which, so the same comment is never posted twice, one that somebody deleted there does not come back, and a comment written by a teammate stays theirs.
 
 ```text
-  your notes  ◄──────── pull ────────  pull request (GitHub / Bitbucket)
+  your notes  ◄──────── pull ────────  pull request (GitHub / Bitbucket / GitLab)
               ───────── push ───────►
 ```
 

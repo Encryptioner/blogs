@@ -6,11 +6,11 @@ order: 7
 
 ![Account and plans: Runs, free trial, sign-in, devices and prices](../../../assets/G-8/account-panel.webp)
 
-Looking at code needs no account; the AI features count "runs", the first 10 are free with no sign-in, and after that a free sign-in keeps going, with paid plans for more.
+Looking at code needs no account; the AI features count "runs", the first 15 are free with no sign-in, and after that a free sign-in keeps going, with paid plans for more.
 
 ## What you need
 
-- Nothing to begin with. After the first free runs: an email address or a GitHub or Google sign-in.
+- Nothing to begin with. After the first 15 AI runs: a GitHub or Google account to sign in with.
 
 ## The idea
 
@@ -31,13 +31,15 @@ Looking, approving, editing, writing to a worker that is already running and rep
 
 ## The path from first use
 
-1. **First 10 runs: no account.** After each one a quiet line says how many are left.
+1. **First 15 runs: no account.** That is about one whole ticket on a board, or more smaller ones. After each one a quiet line says how many are left.
 2. **Then a free sign-in, once.** Sign in with GitHub or Google. This login belongs to branchdiff only and has nothing to do with the accounts your repositories use.
 3. **Limits.** Each kind of run, and the total, has a daily and a monthly limit. Days reset at 00:00 UTC, months on the 1st. The message tells you which limit and when it comes back.
 4. **Paid plans** raise limits and unlock extras such as bigger videos, more board workers, and the more careful built-in steps for each board stage (the Free plan follows shorter, one-pass steps).
 
 ![When the free runs are used up in a terminal, sign-in starts right there](../../../assets/G-8/account-signin.webp)
 ![A limit message says which limit was reached and when it resets](../../../assets/G-8/account-limit.webp)
+
+Want to know what your runs became? `branchdiff account`, the Account card on Stats and the header of a board (under **More**) say how many tasks were started and finished this month.
 
 ## Signing in
 

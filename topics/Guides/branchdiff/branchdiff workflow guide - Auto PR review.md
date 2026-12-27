@@ -12,8 +12,8 @@ Branchdiff checks your open pull requests, finds the ones with new work, and has
 
 ## What you need
 
-- Projects on GitHub or Bitbucket, and a sign-in there.
-- An AI tool you already use, like Claude Code, Codex or Antigravity, and a free branchdiff account that only counts runs.
+- Projects on GitHub, Bitbucket or GitLab, and a sign-in or access token there.
+- An AI tool you already use, like Claude Code, Codex or Antigravity. Your first 15 AI runs need no account; after that a free one, which only counts AI runs.
 - For a schedule: a Mac or Linux that is on at that time.
 
 ## The idea
@@ -28,7 +28,7 @@ Pull requests pile up. Auto is a reviewer that looks at the queue for you, so wh
 
 ## What happens, step by step
 
-1. It lists your open pull requests (GitHub and Bitbucket), across one repository or many.
+1. It lists your open pull requests (GitHub, Bitbucket and GitLab), across one repository or many.
 2. It works out which ones have new commits since the last review.
 3. It shows you the list and you pick which to review. (Unattended runs skip the question.)
 4. An AI reviews each one and writes comments and a verdict.

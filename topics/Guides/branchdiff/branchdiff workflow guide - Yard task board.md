@@ -11,7 +11,7 @@ You write down what you want, an AI works through it stage by stage in its own s
 ## What you need
 
 - A project under git for software work. A board for texts, research or marketing needs no folder at all.
-- An AI tool you already use, like Claude Code, Codex or Antigravity, and a free branchdiff account that only counts runs.
+- An AI tool you already use, like Claude Code, Codex or Antigravity. Your first 15 AI runs need no account; after that a free one, which only counts AI runs.
 - A Mac, Linux, or Windows with WSL.
 
 ## The idea
@@ -20,10 +20,10 @@ You write down what you want, an AI works through it stage by stage in its own s
 Think of a workshop with a task board on the wall. You pin a card ("add a refund button"). A worker picks it up, writes down what to build, makes a plan, builds it, checks it, and moves the card along the board. Several cards can be worked on at once, each on its own bench, so nothing gets mixed up.
 
 ```text
-   Backlog     Spec      Plan      Build      Test      Review     Done
-  ┌───────┐  ┌──────┐  ┌──────┐  ┌───────┐  ┌──────┐  ┌───────┐  ┌──────┐
-  │ card  │─►│ card │─►│      │─►│       │─►│      │─►│       │─►│ card │
-  │ card  │  └──────┘  └──────┘  └───────┘  └──────┘  └───────┘  └──────┘
+   Backlog     Spec      Plan      Build      Test      Review      QA       Done
+  ┌───────┐  ┌──────┐  ┌──────┐  ┌───────┐  ┌──────┐  ┌───────┐  ┌──────┐  ┌──────┐
+  │ card  │─►│ card │─►│      │─►│       │─►│      │─►│       │─►│      │─►│ card │
+  │ card  │  └──────┘  └──────┘  └───────┘  └──────┘  └───────┘  └──────┘  └──────┘
   └───────┘      AI works on one card per bench, left to right
 ```
 
@@ -52,7 +52,7 @@ The stages come with instructions built in, so they work with no setup. On the f
 
 **How strong the AI is for each stage.** Each stage runs on a tier: high for the hardest thinking (spec, plan and the check of the plan), medium for everything else, low for quick steps. You can change the tier for the whole board in **Setup** (one project from the command line), or for one stage of one card in its settings, and fine-tune effort and speed where your AI tool offers them. Helpers a stage calls on run on medium at most, and never above the stage itself. What each tier means for your tool is set once for the whole computer, and anything you leave alone follows branchdiff's newer defaults.
 
-**Using your own skills.** If you already have AI skills for some of these steps, attach them to a stage: in **Stages and skills**, open a stage and choose **Choose from installed skills**. The list shows the skills on your computer for every AI tool the board knows, each with a one-line description, and warns you when the AI tool your board uses would not pick one up. Your skills replace the built-in instructions, but the board still asks each stage for the same files (for example the written spec), so the card keeps moving. Your skills keep their own way of saving work: if your planning skill writes one overview plus a file per piece of work, the board's plan file just becomes a short list pointing at them, and each piece is built from its own file. The same goes for a spec kept as several versioned files.
+**Using your own skills.** If you already have AI skills for some of these stages, attach them to a stage: in **Stages and skills**, open a stage and press **Choose a skill**. The list shows the skills on your computer for every AI tool the board knows, each with a one-line description, and warns you when the AI tool your board uses would not pick one up. Your skills replace the built-in instructions, but the board still asks each stage for the same files (for example the written spec), so the card keeps moving. Your skills keep their own way of saving work: if your planning skill writes one overview plus a file per piece of work, the board's plan file just becomes a short list pointing at them, and each piece is built from its own file. The same goes for a spec kept as several versioned files.
 
 You do not need all of them. Pick the **kind of work** for the card and it gets the right set:
 
@@ -65,7 +65,7 @@ You do not need all of them. Pick the **kind of work** for the card and it gets 
 | Hotfix | Build, verify, review |
 | Task | Build, verify |
 
-A new board starts every card on **Full**: about 13 AI runs, up to 25 when work is sent back. That is only the starting point. Open **Stages and skills**, tick the stages your way of working needs, and press **Make it my usual**; or pick another kind for a single card. Cards of different kinds live side by side, and a small label on each card says which one it is. A board you already had keeps the kind it used, and asks you once whether you want the new one.
+A new board starts every card on **Full**: about 13 AI runs, up to 28 when work is sent back. That is only the starting point. Open **Stages and skills**, tick the stages your way of working needs, and press **Make it my usual**; or pick another kind for a single card. Cards of different kinds live side by side, and a small label on each card says which one it is. A board you already had keeps the kind it used, and asks you once whether you want the new one.
 
 ## When QA cannot test something
 
@@ -79,14 +79,19 @@ If the board page itself loses its connection, it keeps what it last showed, say
 
 ## Where you stay in control
 
-- **Approvals.** By default cards run without stopping. You can make the board stop after the spec, after the plan and before the pull request ("gated"), or after every stage ("step"), for the whole board or one card.
-- **Questions.** When the worker is unsure it asks on the card instead of guessing. Cards that need you are highlighted ("Needs you").
+- **Approvals.** By default cards run without stopping. You can make the board stop after the spec, after the plan and before the pull request ("gated"), or after every stage ("step"), for the whole board or one card. Whatever you choose, a card with test findings still open never opens its pull request by itself: you are asked first.
+- **Questions.** When the worker is unsure it asks on the card instead of guessing. Cards that need you are highlighted, and **Needs you** above the lanes shows only those.
 
 ![The Needs you filter collects every card that waits on a person](../../../assets/G-2/yard-needs-you.webp)
 - **Notes and chat.** You can leave a note on a card or chat with the worker at any time. The chat also shows what the worker says as it works. To steer a worker in the middle of a stage, turn on `branchdiff yard config --live-chat` (Claude Code); otherwise your message waits for its next run. **Compact now** in the chat restarts a running worker with a fresh memory instead of waiting for it to fill: Claude Code writes down where it is first, other tools carry on from the files they saved. Review, testing and video steps run a fixed program, not a worker, so they have no Compact now. While a Claude Code worker runs, the chat also shows how full its memory is.
 - **Looping.** If an audit or a test finds problems, the card goes back to the fix stage and then is checked again, a limited number of times, then moves on and tells you what is still open. A fix that the test asked for is reviewed before it is tested again.
-- **Nothing is pushed on its own.** Workers cannot push to the shared repository. Only the final PR stage can, and branchdiff does that, not the AI. When testing left a problem open, the card stops before that stage and asks you, even with approvals off. The one exception is yours to switch on: a project set to push saves its branch to the shared repository after every stage.
-- **Money and limits.** The board respects your AI tool's usage limits, can switch to a backup account when one runs out, and has optional cost caps per card and per stage. Setup is in tabs, with its own button in the header. To use another login of an AI tool (Claude Code, Codex, Gemini, opencode, Cursor, Copilot, pi), sign it in once in its own folder, then add it in Setup → AI accounts (tool, name, folder); the page lists the login folders it finds on your computer and shows the exact sign-in command. Antigravity and Grok are set from the terminal. An AI chat can do it for you. Setup → AI accounts says which AI tools are installed on this computer, gives the install command for the others, and says what each one cannot do on the board.
+- **Checked again, but never twice for nothing.** When the review changed code, the card goes back to **Verify** once, which takes one more AI run, and then carries on. A check that passed is not asked for again on the same saved code, neither in a later stage nor for another card of the board.
+- **Do a stage yourself.** Open a card and choose **Take over** in its **⋮** menu: no worker starts on it while you work. When you are finished, mark it done and the next stage goes on from there.
+- **Done already, somewhere else?** Press **Already done** and say where the work is. The other stages do not run, and what waited for it goes on.
+- **Why is a done card back?** The card says why. **What happened** in its window shows every move: when, who and why.
+- **Another due day?** Open the card: **Set up**, **Run settings**, **Due**.
+- **Workers never push.** Only the final PR stage sends code to the shared repository, and branchdiff does that, not the AI. A card with that stage opens its pull request without asking; choose **gated** approvals to be asked first. When testing left a problem open, the card stops before that stage and asks you, even with approvals off. The one exception is yours to switch on: a project set to push saves its branch to the shared repository after every stage.
+- **Money and limits.** The board respects your AI tool's usage limits, can switch to a backup account when one runs out, and has optional cost caps per card and per stage. Setup has its own button in the header. **Search the whole Setup** finds a setting in any tab, and under **Timing and limits** you can show **Only what you changed**. A card's window says for each stage how many AI runs and tokens it took. To use another login of an AI tool (Claude Code, Codex, Gemini, opencode, Cursor, Copilot, pi), sign it in once in its own folder, then add it in Setup → AI accounts (tool, name, folder); the page lists the login folders it finds on your computer and shows the exact sign-in command. Antigravity and Grok are set from the terminal. An AI chat can do it for you. Setup → AI accounts says which AI tools are installed on this computer, gives the install command for the others, and says what each one cannot do on the board.
 
 ## Commands that run for hours
 
@@ -124,7 +129,7 @@ Every card then has **Saved versions**: what its workers saved, newest first, ea
 ## Cards that depend on each other
 
 ![The Plan tab shows the order tickets will run in](../../../assets/G-2/yard-plan.webp)
-A card can say "needs card A first". The board will wait, and when it starts it brings A's work in, so the two fit together. If A fails, the dependent card is held and you are told why in one line.
+A card can say "needs card A first". The board will wait, and when it starts it brings A's work in, so the two fit together. If A fails, only A asks for you; the card behind it goes on waiting and says why in one line. If you skip or remove A, the card is held until you say it no longer needs A.
 
 ## One card, several projects
 
@@ -133,9 +138,10 @@ Some work touches more than one project at once: a website and the service behin
 - A project of yours can say which of its folders a new card usually needs, and each folder can keep its own way of naming changes.
 - You can add a folder to a card later, or take one off while nothing has been done in it yet. Work is never thrown away.
 - **Card templates:** save the shape of a card you make often (which folders, what kind of work, an outline for the description) and start a new card from it in one click. Anything you type still wins.
-- **Moving to another computer:** save the board's setup (projects, folders, steps, templates, without the cards) to a file and start a board from it elsewhere. Folders are recognised by what they are, not where they sit; one it cannot find waits until you point to it.
-- **Tags and due days:** give cards tags such as `sprint 20` and show only those with one tap; a card with a due day says when it is close or late, and the board lists it under **Needs you**.
-- **One setup everyone shares:** one file, kept with the project, holds the board's setup: projects, folders, steps, templates, approvals, spending limits and your conventions for the AI. Write it from **Setup** → **Shared setup** and save it with the project's files. Anyone who opens a board on a copy of that project is asked once, then keeps in step. Their own folders, AI tool and accounts stay theirs. A setting a person changes stays theirs too, and the board shows it next to the shared one with two buttons: use the shared value, or share mine. The shared spending limit is the most anyone can set.
+- **Moving to another computer:** save the board's setup (projects, folders, stages, templates, without the cards) to a file and start a board from it elsewhere. Folders are recognised by what they are, not where they sit; one it cannot find waits until you point to it.
+- **Tags and due days:** give cards tags such as `sprint 20` and show only those with one tap; a card with a due day says when it is close or late, and **Late or due soon** above the lanes shows them all.
+- **Whose turn is it?** One row above the lanes: **Needs you**, **Running**, **Waiting**, **Not started or stopped**, **Late or due soon**, each with its number. Tap one and a sentence says what it means.
+- **One setup everyone shares:** one file, `.branchdiff/settings.json`, kept with the project, holds the board's setup: projects, folders, stages, templates, approvals, spending limits and your conventions for the AI. Write it from **Setup** → **Shared setup** and save it with the project's files. Anyone who opens a board on a copy of that project is asked once, then keeps in step. Their own folders, AI tool and accounts stay theirs. A setting a person changes stays theirs too, and the board shows it next to the shared one with two buttons: use the shared value, or share mine. The shared spending limit is the most anyone can set.
 - **Looking around a project:** the board's ⋯ menu has the history, branches, code search, files and QA pages. With several projects it first asks which one, then opens that project's own page in a new tab.
 
 ## Where the work happens
@@ -147,7 +153,7 @@ Some work touches more than one project at once: a website and the service behin
 
 ## Pull requests
 
-The last stage opens the pull request on GitHub and on Bitbucket; on GitLab or any other host it pushes the branch and gives you the link to open the request yourself. A missing tool or sign-in never stops the card: the branch is pushed and the stage says what to install. In **Setup**, for the whole board or one project, you can set the title pattern, a different branch to open the request into, "only push, my team opens requests", and, on GitHub, draft mode, reviewers and labels.
+The last stage opens the pull request on GitHub, Bitbucket and GitLab. On any other host it pushes the branch and gives you the link to open the request yourself. A missing tool or sign-in never stops the card: the branch is pushed and the stage says what to install. In **Setup**, for the whole board or one project, you can set the title pattern, a different branch to open the request into, "only push, my team opens requests", and, on GitHub and GitLab, draft mode, reviewers and labels.
 
 ## Ways to use it
 

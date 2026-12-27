@@ -38,7 +38,7 @@ The work runs on your computer; your phone is a window onto it over a private ne
 | A signed-in phone | 30 days, or until you sign every device out or turn sharing off |
 | Too many wrong sign-ins (30 in 10 minutes) | Sign-in pauses for 10 minutes |
 
-**Finding a page's phone address.** You never have to type one. While sharing is on:
+**Finding a page's phone address.** You never have to type one. While sharing is on and Tailscale is connected:
 
 - Wherever branchdiff shows a page's address on the computer, a second line under it gives the same page for your other devices, marked "from your other devices".
 - On the computer, each page's ⋯ menu has **Copy remote link**, for the page you are looking at.

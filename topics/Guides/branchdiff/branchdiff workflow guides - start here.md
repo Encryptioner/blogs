@@ -24,6 +24,7 @@ These short guides explain how branchdiff works, one workflow at a time, in plai
                            v
                      pull request  >  05 Showcase video
   06 Auto: the same review, run for you on every open pull request
+  11 AI team: one instruction, shared out to several boards
   07 Account  08 Stats  09 Phone  10 Browse: run it your way
 ```
 

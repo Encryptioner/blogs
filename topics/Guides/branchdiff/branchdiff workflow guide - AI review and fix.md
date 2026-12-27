@@ -11,7 +11,7 @@ An AI reads the change and leaves comments on the lines it worries about; you re
 ## What you need
 
 - A project under git with a change in it.
-- An AI tool you already use, like Claude Code, Codex or Antigravity, and a free branchdiff account that only counts runs.
+- An AI tool you already use, like Claude Code, Codex or Antigravity. Your first 15 AI runs need no account; after that a free one, which only counts AI runs.
 
 ## The idea
 

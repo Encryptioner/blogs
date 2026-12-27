@@ -52,7 +52,7 @@ A video made from a QA round pauses on each step with a caption, says what each 
 
 ## Voice
 
-Add a voice and the captions are read aloud by a program on your own computer. Options range from a built-in system voice (nothing to install) to a natural free voice you set up once. No audio leaves your machine. Check a voice's licence before using a video publicly.
+Add a voice and the captions are read aloud by a program on your own computer. Options range from a built-in system voice (nothing to install) to a natural free voice you set up once. No audio leaves your machine, and every voice comes out as loud as other videos on the web. Check a voice's licence before using a video publicly.
 
 ## Good to know
 

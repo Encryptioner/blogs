@@ -11,8 +11,8 @@ Write down what a user should be able to do, let an AI try it in the real app wh
 ## What you need
 
 - Your app, running, and its address. For a command-line tool or an API: how to start it.
-- An AI tool you already use, like Claude Code, Codex or Antigravity, and a free branchdiff account that only counts runs.
-- A free browser for the tests and, for videos, ffmpeg. `branchdiff doctor --for qa-web` says what is missing and how to get it.
+- An AI tool you already use, like Claude Code, Codex or Antigravity. Your first 15 AI runs need no account; after that a free one, which only counts AI runs.
+- A free browser for the tests and, for videos, ffmpeg. `branchdiff doctor --for qa-web` says whether the browser is there, `--for qa-video` the same for videos, each with how to get it.
 
 ## The idea
 
@@ -44,9 +44,9 @@ Before the first round, run `branchdiff qa doctor`. It checks the app, the test 
 
 When the cases are written, branchdiff also names those with no test data yet, so you can add it before paying for a round.
 
-Step 3 is always a person's call
+Step 3 is always a person's call for serious problems. An AI may confirm minor ones only if you allowed it up front.
 
- ![Filter to what needs you](../../../assets/G-5/qa-filter.webp) for serious problems. An AI may confirm minor ones only if you allowed it up front.
+ ![Filter to what needs you](../../../assets/G-5/qa-filter.webp)
 
 ## Who does the testing
 
@@ -73,7 +73,7 @@ Step 3 is always a person's call
 ![One video of the whole round](../../../assets/G-5/qa-video.webp) ![If the app is down, cases are blocked and nothing is spent](../../../assets/G-5/qa-down.webp)
 - Use a **test account**, never a real one. Passwords are hidden wherever they could show.
 - Tests can run against a **copy of your database** so real data is never touched.
-- If the app is not running, the cases are marked "blocked" and nothing is spent. You can also let rounds start the app themselves.
+- If the app is not running, the cases are marked "blocked" and nothing is spent. You can also let rounds start the app themselves; a round then waits its turn when a round of another copy of the project uses the same address, so it always tests the right code.
 - The first cases run alone. If they show that something in the setup is broken, the round stops there, so a broken setup costs cents and not a whole round. You can set the most a round may cost.
 - A welcome tour or cookie notice over the page can be listed once, and every round closes it.
 - An AI tester needs about 1 GB of free memory for the browser and the AI; with less it says so instead of starting.
