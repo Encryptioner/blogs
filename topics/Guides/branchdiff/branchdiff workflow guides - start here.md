@@ -51,6 +51,7 @@ These short guides explain how branchdiff works, one workflow at a time, in plai
 
 - The story version of this path, written as one read, is [Review AI-Written Code and Ship It](../../Productivity/branchdiff/Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md).
 - The full reference for every command and option is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
+- New here? Watch [the idea in 43 seconds](https://www.youtube.com/watch?v=qkIMFiupXD0) or [a whole day, from an idea to finished work, in seven and a half minutes](https://www.youtube.com/watch?v=ROqkR8IsvM4).
 - Video guides to the same flows are on the [branchdiff YouTube channel](https://www.youtube.com/@branchdiff), also gathered on the [branchdiff videos page](https://encryptioner.github.io/branchdiff-releases/videos.html).
 - To install: `npm install -g @encryptioner/branchdiff@latest`, then run `branchdiff` in any git repository.
 

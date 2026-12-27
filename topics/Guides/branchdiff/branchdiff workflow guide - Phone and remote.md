@@ -57,7 +57,7 @@ The work runs on your computer; your phone is a window onto it over a private ne
 
 Everything you can see on the computer you can see on the phone. **Switch** opens any other running page, Stats included.
 
-You can do nearly everything there too: add, approve, answer, retry, push, change limits and settings. A few things stay on the computer, because they would cut you off or give whoever holds the phone its folders, programs or sign-ins: adding a folder, setting an account folder, the notify command, opening your editor, updating branchdiff, closing the session. The phone says why beside the button and, where there is one, gives you the command to copy.
+You can do nearly everything there too: add, approve, answer, retry, push, change limits and settings. A few things stay on the computer, because they would cut you off or give whoever holds the phone its folders, programs or sign-ins: adding a folder, setting an account folder, the notify command, opening your editor, updating branchdiff, closing the session, making a schedule, exporting or deleting your work record, and some team settings. The phone says why beside the button and, where there is one, gives you the command to copy.
 
  ![A ticket on a phone](../../../assets/G-10/phone-ticket.webp) ![The diff menu can start a review](../../../assets/G-10/phone-review.webp)
 

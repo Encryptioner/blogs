@@ -52,12 +52,12 @@ A video made from a QA round pauses on each step with a caption, says what each 
 
 ## Voice
 
-Add a voice and the captions are read aloud by a program on your own computer. Options range from a built-in system voice (nothing to install) to a natural free voice you set up once. No audio leaves your machine, and every voice comes out as loud as other videos on the web. Check a voice's licence before using a video publicly.
+Add a voice and the captions are read aloud by a program on your own computer. Options range from a built-in system voice (nothing to install on macOS or Windows; Linux needs eSpeak NG) to a natural free voice you set up once. No audio leaves your machine, and every voice comes out as loud as other videos on the web. Voices you already downloaded can stay where they are: tell branchdiff the folder, or let it look for them when you ask. Check a voice's licence before using a video publicly.
 
 ## Good to know
 
 - A plain render needs no AI and no account.
-- The free plan makes a smaller video with an end card; paid plans add full size, phone frames and your own branding.
+- The free plan makes a smaller video with an end card; paid plans add full size, portrait (phone-shaped) video, no end card and your own branding.
 - A short note for the pull request is written beside the video. branchdiff never posts it for you.
 - If the AI wants more pictures, it lists them for you with ready file names.
 

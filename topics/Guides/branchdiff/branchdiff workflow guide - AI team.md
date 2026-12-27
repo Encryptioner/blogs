@@ -8,6 +8,10 @@ order: 11
 
 You say what you want once, a lead plans it, members do their part on boards of their own, and you get one report with the finished files.
 
+> A day with three AI teams: idea, plan, design, build, review, test and approve, on demo data. [Watch it on YouTube](https://www.youtube.com/watch?v=ROqkR8IsvM4).
+
+> The same idea as a short animated story: a bakery page, made overnight. [Watch it on YouTube](https://www.youtube.com/watch?v=FSZ434IvMjU).
+
 ## What you need
 
 - branchdiff, and one AI tool you already use (for example Claude Code). Several work too: each member can have its own.
