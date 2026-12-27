@@ -65,7 +65,7 @@ Each comment thread is **open**, **resolved** (fixed) or **dismissed** (a delibe
 ## Sharing with the team
 
 ![Pull and push comments with a pull request](../../../assets/G-3/review-pr-sync.webp)
-If the comparison matches a pull request on GitHub, Bitbucket or GitLab, branchdiff can pull the team's comments in, and push yours out. It remembers which are which, so the same comment is never posted twice, one that somebody deleted there does not come back, and a comment written by a teammate stays theirs.
+If the comparison matches a pull request on GitHub, Bitbucket or GitLab, branchdiff can pull the team's comments in, and push yours out. It remembers which are which, so the same comment is never posted twice, one that somebody deleted there does not come back, and a comment written by a teammate stays theirs. On GitHub, a merged or closed pull request still shows, and you can fetch its comments from it.
 
 ```text
   your notes  ◄──────── pull ────────  pull request (GitHub / Bitbucket / GitLab)
