@@ -100,7 +100,7 @@
         <li><b>A non-repo path passed explicitly expands</b> to its direct child repos; a nonexistent path is a hard error (exit 1), so a typo reviews nothing silently.</li>
       </ul>
       <div class="callout">
-        <b>Sensible exclusions.</b> Entries whose name starts with <span class="mono">.</span> (covers <span class="mono">.git</span>, <span class="mono">.worktrees</span>) and <span class="mono">node_modules</span> are never discovered. A <span class="mono">.worktrees/pr-12</span> checkout retargets its main repo — never counted as a separate target.
+        <b>Sensible exclusions.</b> Entries whose name starts with <span class="mono">.</span> (covers <span class="mono">.git</span>, <span class="mono">.branchdiff/worktrees</span>) and <span class="mono">node_modules</span> are never discovered. A <span class="mono">.branchdiff/worktrees/pr-12</span> checkout retargets its main repo — never counted as a separate target.
       </div>
     </div>
   </section>

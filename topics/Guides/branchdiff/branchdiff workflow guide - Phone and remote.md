@@ -8,6 +8,11 @@ order: 9
 
 Turn sharing on once, scan a one-time link with your phone, and the board, every diff, QA and Stats are in your pocket, even starting a review.
 
+## What you need
+
+- branchdiff running on your computer, and the computer on.
+- The free Tailscale app on both, signed in with the same account. It joins your own devices, and nobody else gets in.
+
 ## The idea
 
 The work runs on your computer; your phone is a window onto it over a private network (Tailscale) that only your own devices can join. Nothing goes through a public website.
@@ -33,7 +38,7 @@ The work runs on your computer; your phone is a window onto it over a private ne
 | A signed-in phone | 30 days, or until you sign every device out or turn sharing off |
 | Too many wrong sign-ins (30 in 10 minutes) | Sign-in pauses for 10 minutes |
 
-**Finding a page's phone address.** You never have to type one. While sharing is on:
+**Finding a page's phone address.** You never have to type one. While sharing is on and Tailscale is connected:
 
 - Wherever branchdiff shows a page's address on the computer, a second line under it gives the same page for your other devices, marked "from your other devices".
 - On the computer, each page's ⋯ menu has **Copy remote link**, for the page you are looking at.
@@ -49,6 +54,10 @@ The work runs on your computer; your phone is a window onto it over a private ne
 | Ticket | The next action is pinned; other actions sit under a menu |
 | Diff | One pinned line; a Files drawer; tap a line to comment |
 | QA, Stats, guide | The same pages, rearranged for small screens |
+
+Everything you can see on the computer you can see on the phone. **Switch** opens any other running page, Stats included.
+
+You can do nearly everything there too: add, approve, answer, retry, push, change limits and settings. A few things stay on the computer, because they would cut you off or give whoever holds the phone its folders, programs or sign-ins: adding a folder, setting an account folder, the notify command, opening your editor, updating branchdiff, closing the session, making a schedule, exporting or deleting your work record, and some team settings. The phone says why beside the button and, where there is one, gives you the command to copy.
 
  ![A ticket on a phone](../../../assets/G-10/phone-ticket.webp) ![The diff menu can start a review](../../../assets/G-10/phone-review.webp)
 
@@ -79,7 +88,7 @@ Each problem is one line with the fix: Tailscale missing or signed out, Serve no
 
 ## More in this series
 
-Previous: [Stats](./branchdiff%20workflow%20guide%20-%20Stats.md) · [All ten guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Browse and search](./branchdiff%20workflow%20guide%20-%20Browse%20and%20search.md)
+Previous: [Stats](./branchdiff%20workflow%20guide%20-%20Stats.md) · [All guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Browse and search](./branchdiff%20workflow%20guide%20-%20Browse%20and%20search.md)
 
 The full reference for every command is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
 

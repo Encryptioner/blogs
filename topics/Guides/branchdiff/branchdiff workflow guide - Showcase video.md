@@ -8,6 +8,12 @@ order: 5
 
 Drop in screenshots and short clips, and get one captioned, optionally narrated video for a demo, a client update or a pull request.
 
+## What you need
+
+- Screenshots, short clips, or a finished test round.
+- Two free programs, ffmpeg and a browser: `branchdiff doctor --for showcase` says what is missing. No account for a plain video.
+- An AI tool and a free account only when you let AI write the narration.
+
 ## The idea
 
 > branchdiff in four minutes, a video made with Showcase from screenshots and clips of this very product. [Watch it on YouTube](https://www.youtube.com/watch?v=8GENSWWrx1Y).
@@ -46,18 +52,18 @@ A video made from a QA round pauses on each step with a caption, says what each 
 
 ## Voice
 
-Add a voice and the captions are read aloud by a program on your own computer. Options range from a built-in system voice (nothing to install) to a natural free voice you set up once. No audio leaves your machine. Check a voice's licence before using a video publicly.
+Add a voice and the captions are read aloud by a program on your own computer. Options range from a built-in system voice (nothing to install on macOS or Windows; Linux needs eSpeak NG) to a natural free voice you set up once. No audio leaves your machine, and every voice comes out as loud as other videos on the web. Voices you already downloaded can stay where they are: tell branchdiff the folder, or let it look for them when you ask. Check a voice's licence before using a video publicly.
 
 ## Good to know
 
 - A plain render needs no AI and no account.
-- The free plan makes a smaller video with an end card; paid plans add full size, phone frames and your own branding.
+- The free plan makes a smaller video with an end card; paid plans add full size, portrait (phone-shaped) video, no end card and your own branding.
 - A short note for the pull request is written beside the video. branchdiff never posts it for you.
 - If the AI wants more pictures, it lists them for you with ready file names.
 
 ## More in this series
 
-Previous: [QA](./branchdiff%20workflow%20guide%20-%20QA.md) · [All ten guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Auto PR review](./branchdiff%20workflow%20guide%20-%20Auto%20PR%20review.md)
+Previous: [QA](./branchdiff%20workflow%20guide%20-%20QA.md) · [All guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Auto PR review](./branchdiff%20workflow%20guide%20-%20Auto%20PR%20review.md)
 
 The full reference for every command is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
 

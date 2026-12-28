@@ -8,6 +8,11 @@ order: 3
 
 An AI reads the change and leaves comments on the lines it worries about; you read them; then the AI can fix them in your project, and you check the fixes before anything is saved.
 
+## What you need
+
+- A project under git with a change in it.
+- An AI tool you already use, like Claude Code, Codex or Antigravity. Your first 15 AI runs need no account; after that a free one, which only counts AI runs.
+
 ## The idea
 
 > Video guide: review and fix. [Watch it on YouTube](https://www.youtube.com/watch?v=WBAtOwA5Kec).
@@ -63,7 +68,7 @@ Other ideas the same system supports: a security-only pass, a "what could break 
 
 ## More in this series
 
-Previous: [See and review a change](./branchdiff%20workflow%20guide%20-%20See%20and%20review%20a%20change.md) · [All ten guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [QA](./branchdiff%20workflow%20guide%20-%20QA.md)
+Previous: [See and review a change](./branchdiff%20workflow%20guide%20-%20See%20and%20review%20a%20change.md) · [All guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [QA](./branchdiff%20workflow%20guide%20-%20QA.md)
 
 The full reference for every command is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
 

@@ -76,11 +76,11 @@ The dropdown header carries a **state dot** (green for open, purple for merged, 
 
 ## Comment sync — both directions, both opt-in
 
-**Push local comments to the PR.** Draft comments in branchdiff (manually or via an AI pass), then click the PR badge in the toolbar and choose **Push to PR**. Each single-comment thread is posted as an inline review comment. Duplicates (same file, line, body) are skipped. Multi-reply threads stay local because the platform APIs do not map cleanly to them.
+**Push local comments to the PR.** Draft comments in branchdiff (manually or via an AI pass), then click the PR badge in the toolbar and choose **Push to PR**. Each thread is posted as an inline review comment, with its replies. Duplicates (same file, line, body) are skipped, and a reply that is already on the PR, or came from it, is not posted again.
 
-A status toast tells you what happened: `Pushed 3, skipped 1 duplicate, skipped 1 multi-reply thread`. Failures keep the local thread intact so you can fix the anchor and retry.
+The dialog tells you what happened: how many threads and replies were pushed, what was already there, and why something failed. A thread whose reply did not arrive stays marked as not pushed, so you can push again.
 
-**Pull PR comments into branchdiff.** Same dialog, **Pull from PR**. Existing review comments come down as local threads anchored to the same lines, with author and timestamp preserved. This is what makes branchdiff practical for re-review — open the PR locally on day three, pull the comments, see every thread inline, mark them resolved as the author addresses them, push the resolutions back. Each file row carries a green ✓ pill for its resolved threads, and a **Resolved** sidebar filter jumps to the first one — so on a re-review you can tell at a glance which concerns the author has closed and which still need a look.
+**Pull PR comments into branchdiff.** Same dialog, **Pull from PR**. Existing review comments come down as local threads anchored to the same lines, with author and timestamp preserved. This is what makes branchdiff practical for re-review — open the PR locally on day three, pull the comments, see every thread inline, mark them resolved as the author addresses them, push the resolutions back. On GitHub this also works after a PR was merged or closed: the menu then says **Pull Comments**, and only pulls. Each file row carries a green ✓ pill for its resolved threads, and a **Resolved** sidebar filter jumps to the first one — so on a re-review you can tell at a glance which concerns the author has closed and which still need a look.
 
 Both sync dialogs also carry an **"Include resolved threads not yet resolved on the PR"** checkbox, on by default. It covers the case where a thread was resolved locally while you were offline, or where a later pull re-stamped a thread as synced before its resolution actually reached the PR — that thread can now be pushed as-is, with its new replies landing and the thread marked resolved on the platform, no need to reopen it first. Uncheck the box if you only want to push threads that are genuinely still unresolved.
 
@@ -140,7 +140,7 @@ The next two posts in this series go deeper: self-review on your own branch befo
 
 - **No CI.** The platform's checks are still the gate.
 - **No cloud storage.** Wipe `~/.branchdiff/` and you lose local drafts that have not been pushed.
-- **No multi-reply thread push.** Back-and-forth conversations belong on the PR.
+- **No editing on the platform.** A comment that is already on the PR keeps its text there when you change it in branchdiff; edit it on the PR.
 - **No branch protection bypass.** Merge actions still respect required reviews and status checks on the platform.
 - **No full PR page replacement.** The PR description, linked issues, and CI status block still live on the platform. *Open in browser* in the toolbar is one click away.
 

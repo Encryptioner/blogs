@@ -6,7 +6,11 @@ order: 8
 
 ![Stats: What branchdiff did for you, across every project](../../../assets/G-9/stats-page.webp)
 
-One dashboard that adds up the reviews, comments, QA rounds and videos across every project on your computer, in your browser or as a short text summary.
+One dashboard that adds up the reviews, comments, QA rounds, videos, boards and AI teams across every project on your computer, in your browser or as a short text summary.
+
+## What you need
+
+- Any project you used branchdiff in. No account and no AI tool.
 
 ## The idea
 
@@ -24,8 +28,13 @@ After a few weeks you want to know: how many reviews ran, how many comments were
 | Sessions | One row per review, with branches, size, tool, tokens |
 | QA | Rounds, cases by platform, findings by status, who decided |
 | Videos | Every showcase render, with playback |
-| Ticket board | Tickets, time per stage and cost from another tool's board file, when there is one. Your branchdiff board keeps its own numbers in its **Usage** view |
+| Your boards and AI teams | Started, finished and waiting tasks, AI runs, cost and stage time for each board and team, when you have one |
+| Boards of other tools | Tickets, stage time and cost from another tool's board file, when there is one |
 | Account | Your plan, usage against limits, devices |
+
+The long parts (Repos, Recent PRs, Sessions, QA, Videos and the boards) start closed. Tap a heading to open one; your choice is remembered.
+
+Pull requests from GitHub, Bitbucket and GitLab are counted the same way, and the platform activity report can show all three.
 
 ## Scope and time
 
@@ -35,7 +44,7 @@ All projects or just the current one; the last 30 days by default, or today, a c
 
 ## Sharing
 
-A short markdown summary can be copied or saved to a file for a report or a standup. Dollar amounts appear only as estimates in a tooltip, never as fixed text.
+A short markdown summary can be copied (on the page: **More**, then **Copy summary**) or saved to a file for a report or a standup. **More** also saves the page as a picture and explains every number. Dollar amounts appear only as estimates in a tooltip, never as fixed text.
 
 > Video guide: stats, phone and your data. [Watch it on YouTube](https://www.youtube.com/watch?v=IIbNg4v8df4).
 
@@ -47,7 +56,7 @@ A short markdown summary can be copied or saved to a file for a report or a stan
 
 ## More in this series
 
-Previous: [Account and plans](./branchdiff%20workflow%20guide%20-%20Account%20and%20plans.md) · [All ten guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Phone and remote](./branchdiff%20workflow%20guide%20-%20Phone%20and%20remote.md)
+Previous: [Account and plans](./branchdiff%20workflow%20guide%20-%20Account%20and%20plans.md) · [All guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Phone and remote](./branchdiff%20workflow%20guide%20-%20Phone%20and%20remote.md)
 
 The full reference for every command is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
 

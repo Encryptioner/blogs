@@ -8,7 +8,7 @@ order: 0
 
 Take a task from idea to merged pull request. Your AI tool does the work; you see every change, test it for real, and decide what ships.
 
-These ten short guides explain how branchdiff works, one workflow at a time, in plain words, with screenshots from a demo project. They are reference pages, not stories: each says what the workflow is for, the steps, where you stay in control, and what you get. Pick the one you need, or read them in order.
+These short guides explain how branchdiff works, one workflow at a time, in plain words, with screenshots from a demo project. They are reference pages, not stories: each says what the workflow is for, the steps, where you stay in control, and what you get. Pick the one you need, or read them in order.
 
 ## How the workflows fit together
 
@@ -24,10 +24,11 @@ These ten short guides explain how branchdiff works, one workflow at a time, in 
                            v
                      pull request  >  05 Showcase video
   06 Auto: the same review, run for you on every open pull request
+  11 AI team: one instruction, shared out to several boards
   07 Account  08 Stats  09 Phone  10 Browse: run it your way
 ```
 
-## The ten guides
+## The guides
 
 ### Do the work
 
@@ -37,6 +38,7 @@ These ten short guides explain how branchdiff works, one workflow at a time, in 
 - [QA](./branchdiff%20workflow%20guide%20-%20QA.md): Test cases run against the real app, recorded.
 - [Showcase video](./branchdiff%20workflow%20guide%20-%20Showcase%20video.md): Screenshots and clips become a narrated video.
 - [Auto PR review](./branchdiff%20workflow%20guide%20-%20Auto%20PR%20review.md): Review every open pull request on a schedule.
+- [AI team](./branchdiff%20workflow%20guide%20-%20AI%20team.md): One instruction for a lead and its members.
 
 ### Run it your way
 
@@ -49,6 +51,7 @@ These ten short guides explain how branchdiff works, one workflow at a time, in 
 
 - The story version of this path, written as one read, is [Review AI-Written Code and Ship It](../../Productivity/branchdiff/Review%20AI-Written%20Code%20and%20Ship%20It%20-%20From%20a%20Task%20to%20a%20Merged%20Pull%20Request%20With%20branchdiff.md).
 - The full reference for every command and option is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
+- New here? Watch [the idea in 43 seconds](https://www.youtube.com/watch?v=qkIMFiupXD0) or [a whole day, from an idea to finished work, in seven and a half minutes](https://www.youtube.com/watch?v=ROqkR8IsvM4).
 - Video guides to the same flows are on the [branchdiff YouTube channel](https://www.youtube.com/@branchdiff), also gathered on the [branchdiff videos page](https://encryptioner.github.io/branchdiff-releases/videos.html).
 - To install: `npm install -g @encryptioner/branchdiff@latest`, then run `branchdiff` in any git repository.
 

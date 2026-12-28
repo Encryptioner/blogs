@@ -302,7 +302,7 @@ on every feature slide — never describe an action without showing how to do it
   isolation, one-`auto`-per-repo, `--worktree` / `--worktree-remove` (dirty guard),
   **`--detach` (backgrounded, requires `--review`), `auto list`/`auto attach <id>`/
   `auto stop <id>`, `--log [maxSize]` timestamped run logs under
-  `~/.branchdiff/auto-logs/<date>/<runId>/` with `auto log list / view --id /
+  `~/.branchdiff/state/auto-logs/<date>/<runId>/` with `auto log list / view --id /
   delete` (head+tail capped, `--log 5MB` value form, works on cron schedules too),
   `auto cron add --start/--end` (requires `--review`,
   launchd LaunchAgent on macOS / crontab on Linux — OS-detected so it actually
@@ -310,7 +310,7 @@ on every feature slide — never describe an action without showing how to do it
   --cron-id` / `cron removeall`**, destructive-command gates (`(y/N)` prompt,
   `--force` skips, non-TTY refuses with exit 1 — covers `clear`, `prune`,
   `state reset`, `auto log delete`, both `cron removeall`s), config file support
-  (`~/.branchdiff/config.json` global + `.branchdiff.json`
+  (`~/.branchdiff/settings.json` global + `.branchdiff/settings.json`
   per-repo, `defaults`/`auto` keys, CLI > repo > global precedence, `auto.exec`/
   `auto.tool` global-or-CLI-only, `branchdiff config` / `config sample [--force]`,
   and named reviewer-error reasons (rate-limit / overload / billing /
@@ -475,6 +475,6 @@ The `<style>` block is identical across decks — copy it whole, only the
 From the blog posts — worth one slide so the decks read as honest, not salesy:
 - No CI — platform checks still gate the merge.
 - No cloud storage — wipe `~/.branchdiff/` and unpushed local drafts are gone.
-- Multi-reply threads stay local (forge APIs don't map them).
+- A comment already on the PR keeps its text there when you change it locally; edit it on the PR.
 - No branch-protection bypass — merge respects required reviews and status checks.
 - Not a full PR-page replacement — description, linked issues, CI block stay on the forge ("Open in browser" is one click).

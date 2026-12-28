@@ -180,7 +180,7 @@ This is the actual "always-on bot" capability — the part that makes it fair to
 
 `--detach` forks `auto` into the background: the terminal returns immediately, output streams to a session-scoped log file, and the process survives closing your terminal or SSH session. It requires `--review`, for the same reason as before — a backgrounded process can never answer an interactive prompt.
 
-Add `--log` and the run also records a timestamped, leveled log of everything it printed — its own output and every child's — filed by date under `~/.branchdiff/auto-logs/<date>/<runId>/`. It works in the foreground, under `--detach`, and inside cron schedules, and takes an optional size cap as its value (`--log 5MB`, anything from 100KB up) so a multi-day `--watch` run on a small disk keeps its head and tail and drops only the middle. Detached session logs get the same timestamps and cap even without `--log`.
+Add `--log` and the run also records a timestamped, leveled log of everything it printed — its own output and every child's — filed by date under `~/.branchdiff/state/auto-logs/<date>/<runId>/`. It works in the foreground, under `--detach`, and inside cron schedules, and takes an optional size cap as its value (`--log 5MB`, anything from 100KB up) so a multi-day `--watch` run on a small disk keeps its head and tail and drops only the middle. Detached session logs get the same timestamps and cap even without `--log`.
 
 ```bash
 branchdiff auto --dest main --review --push --tool claude --detach
@@ -188,7 +188,7 @@ branchdiff auto --dest main --review --push --tool claude --detach
 
 ```
 Started detached auto session 3f2a9c21-...-b8e0 (pid 42117).
-  Log: ~/.branchdiff/auto-sessions/3f2a9c21-...-b8e0.log
+  Log: ~/.branchdiff/state/auto-sessions/3f2a9c21-...-b8e0.log
   branchdiff auto attach 3f2a9c21-...-b8e0   # follow it live (once available)
 ```
 
@@ -227,7 +227,7 @@ On macOS those entries are not crontab lines at all — they are a per-user **la
 
 ## Isolation and cleanup
 
-`--worktree` checks each PR out into its own `.worktrees/` directory instead of switching your actual branch — your working tree never moves while `auto` reviews something else. Combined with `--parallel <n>` (which requires `--worktree`), several selected PRs review concurrently instead of one at a time, each in its own isolated checkout.
+`--worktree` checks each PR out into its own `.branchdiff/worktrees/` directory instead of switching your actual branch — your working tree never moves while `auto` reviews something else. Combined with `--parallel <n>` (which requires `--worktree`), several selected PRs review concurrently instead of one at a time, each in its own isolated checkout.
 
 ```bash
 branchdiff auto --dest main --review --push --worktree --parallel 3

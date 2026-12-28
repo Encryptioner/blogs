@@ -10,6 +10,12 @@ Branchdiff checks your open pull requests, finds the ones with new work, and has
 
 > Video guide: automatic review. [Watch it on YouTube](https://www.youtube.com/watch?v=7wsPZZ1kuik).
 
+## What you need
+
+- Projects on GitHub, Bitbucket or GitLab, and a sign-in or access token there.
+- An AI tool you already use, like Claude Code, Codex or Antigravity. Your first 15 AI runs need no account; after that a free one, which only counts AI runs.
+- For a schedule: a Mac or Linux that is on at that time.
+
 ## The idea
 
 Pull requests pile up. Auto is a reviewer that looks at the queue for you, so when you sit down the first pass is already done.
@@ -22,7 +28,7 @@ Pull requests pile up. Auto is a reviewer that looks at the queue for you, so wh
 
 ## What happens, step by step
 
-1. It lists your open pull requests (GitHub and Bitbucket), across one repository or many.
+1. It lists your open pull requests (GitHub, Bitbucket and GitLab), across one repository or many.
 2. It works out which ones have new commits since the last review.
 3. It shows you the list and you pick which to review. (Unattended runs skip the question.)
 4. An AI reviews each one and writes comments and a verdict.
@@ -51,7 +57,7 @@ It is the same review you could start by hand, just started for you.
 
 ## More in this series
 
-Previous: [Showcase video](./branchdiff%20workflow%20guide%20-%20Showcase%20video.md) · [All ten guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Account and plans](./branchdiff%20workflow%20guide%20-%20Account%20and%20plans.md)
+Previous: [Showcase video](./branchdiff%20workflow%20guide%20-%20Showcase%20video.md) · [All guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [Account and plans](./branchdiff%20workflow%20guide%20-%20Account%20and%20plans.md)
 
 The full reference for every command is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
 

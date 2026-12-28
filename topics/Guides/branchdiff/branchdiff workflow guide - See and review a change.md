@@ -8,6 +8,13 @@ order: 2
 
 Open any change in your browser, read it side by side, and write comments on the exact lines, comments that stay put even when the code keeps changing.
 
+## What you need
+
+- A project under git. No account and no AI tool.
+- For a pull request on GitHub: the free GitHub program, signed in once.
+- For a pull request on Bitbucket: your Bitbucket credentials.
+- For a pull request on GitLab: your GitLab access token, and the host's name if your company runs its own GitLab.
+
 ## The idea
 
 A change is hard to judge from a list of file names. branchdiff shows what was added and removed, line by line, and lets you attach a note to any line, the way you would write in the margin of a printed document.
@@ -33,7 +40,7 @@ A change is hard to judge from a list of file names. branchdiff shows what was a
 - A single commit
 - One branch compared with another
 - A tag
-- A pull request from GitHub or Bitbucket
+- A pull request from GitHub, Bitbucket or GitLab
 
 ## Making it readable
 
@@ -53,17 +60,15 @@ Comments carry a label so people can scan them:
 | nit | A small style point |
 | question | Something unclear |
 
-Each comment thread is **open**
-
-, **resolved** (fixed) or **dismissed** (a deliberate "no"). Comparing two named branches keeps your comments even as new commits arrive, like a pull-request discussion. Looking at unfinished work or one commit does not: new commits start fresh.
+Each comment thread is **open**, **resolved** (fixed) or **dismissed** (a deliberate "no"). Comparing two named branches keeps your comments even as new commits arrive, like a pull-request discussion. Looking at unfinished work or one commit does not: new commits start fresh.
 
 ## Sharing with the team
 
 ![Pull and push comments with a pull request](../../../assets/G-3/review-pr-sync.webp)
-If the comparison matches a pull request on GitHub or Bitbucket, branchdiff can pull the team's comments in, and push yours out. It remembers which are which, so the same comment is never posted twice and a comment written by a teammate stays theirs.
+If the comparison matches a pull request on GitHub, Bitbucket or GitLab, branchdiff can pull the team's comments in, and push yours out. It remembers which are which, so the same comment is never posted twice, one that somebody deleted there does not come back, and a comment written by a teammate stays theirs. On GitHub, a merged or closed pull request still shows, and you can fetch its comments from it.
 
 ```text
-  your notes  ◄──────── pull ────────  pull request (GitHub / Bitbucket)
+  your notes  ◄──────── pull ────────  pull request (GitHub / Bitbucket / GitLab)
               ───────── push ───────►
 ```
 
@@ -74,7 +79,7 @@ On a computer's browser, inside VS Code, from a terminal picker, or on your phon
 
 ## More in this series
 
-Previous: [Yard task board](./branchdiff%20workflow%20guide%20-%20Yard%20task%20board.md) · [All ten guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [AI review and fix](./branchdiff%20workflow%20guide%20-%20AI%20review%20and%20fix.md)
+Previous: [Yard task board](./branchdiff%20workflow%20guide%20-%20Yard%20task%20board.md) · [All guides](./branchdiff%20workflow%20guides%20-%20start%20here.md) · Next: [AI review and fix](./branchdiff%20workflow%20guide%20-%20AI%20review%20and%20fix.md)
 
 The full reference for every command is the [branchdiff guide](https://encryptioner.github.io/branchdiff-releases/guideline.html).
 

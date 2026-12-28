@@ -132,9 +132,9 @@ You read the AI's comments, decide which are real, dismiss the rest with reasons
 
 ## Step 6 — push comments and act on the review
 
-When you are happy with the threads, click the PR badge in the toolbar and choose **Push to PR**. Each single-comment thread is posted as an inline review comment on GitHub or Bitbucket. Duplicates (same file, line, body) are skipped. Threads with replies stay local — those conversations belong on the PR.
+When you are happy with the threads, click the PR badge in the toolbar and choose **Push to PR**. Each thread is posted as an inline review comment on GitHub or Bitbucket, with its replies. Duplicates (same file, line, body) are skipped, and a reply that is already on the PR, or came from it, is not posted again.
 
-The toast tells you what happened: `Pushed 4, skipped 1 duplicate, skipped 2 multi-reply threads`. Failures keep the local thread intact so you can fix the anchor and retry.
+The dialog tells you what happened: how many threads and replies were pushed, what was already there, and why something failed. A thread whose reply did not arrive stays marked as not pushed, so you can push again.
 
 The same dropdown carries every lifecycle action — Approve / Request Changes / Comment, Merge with strategy picker, Close / Reopen / Mark Draft / Mark Ready, Edit title and description. **Reviewer pills** in the dropdown header show every reviewer's latest state — approved, changes requested, commented, pending, or dismissed — at a glance. Errors stay inline in the confirm dialog so a typed comment is not lost when the network blips.
 
@@ -151,7 +151,7 @@ The total wall-clock time on a careful review goes down enough that you can affo
 ## Where it stops
 
 - **No CI.** The platform's checks are still the gate.
-- **No multi-reply thread push.** Back-and-forth conversations belong on the PR.
+- **No editing on the platform.** A comment that is already on the PR keeps its text there when you change it in branchdiff; edit it on the PR.
 - **No cloud storage.** Wipe `~/.branchdiff/` and local drafts that have not been pushed are gone.
 - **No branch protection bypass.** Merge actions still respect required reviews, status checks, and protected branches on the platform.
 - **No full PR page replacement.** The PR description, linked issues, and CI block still live on the platform. *Open in browser* in the toolbar is one click away.
