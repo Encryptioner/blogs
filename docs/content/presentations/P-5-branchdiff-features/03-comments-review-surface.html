@@ -147,11 +147,11 @@
       <ul class="bullets">
         <li><b>Reply chains on any thread.</b> <span class="muted">Discussion stays attached to the line and the tag.</span></li>
         <li><b>Dismissed requires a reason.</b> <span class="muted">"Won't fix" is captured inline — no silent rejections.</span></li>
-        <li><b>Threads with replies stay local.</b> <span class="muted">Forge APIs don't map multi-reply chains, so push skips them rather than flattening the conversation.</span></li>
+        <li><b>Replies go along.</b> <span class="muted">A push takes a thread with its replies; one that is already on the PR is not posted again.</span></li>
         <li><b>Resolved, findable.</b> <span class="muted">A green <b>✓</b> pill on each file row counts resolved threads (a local resolve <em>or</em> one resolved on the PR); a <b>Resolved</b> sidebar filter narrows to just those files and jumps to the first resolved thread.</span></li>
       </ul>
       <div class="callout">
-        <b>Honest scope:</b> multi-reply threads don't push to the forge — they live in your branchdiff session (and in the export bundle). Single comments resolve and sync normally.
+        <b>Honest scope:</b> a comment that is already on the PR keeps its text there when you change it here. Edit it on the PR.
       </div>
     </div>
   </section>

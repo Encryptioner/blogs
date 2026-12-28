@@ -252,7 +252,7 @@
     <div class="two-col">
       <ul class="bullets">
         <li><b><span class="mono">--parallel &lt;n&gt;</span></b> reviews n PRs concurrently.</li>
-        <li><b>Requires <span class="mono">--worktree</span></b> — each PR checks out into its own <span class="mono">.worktrees/pr-&lt;n&gt;</span>, never touching your working branch.</li>
+        <li><b>Requires <span class="mono">--worktree</span></b> — each PR checks out into its own <span class="mono">.branchdiff/worktrees/pr-&lt;n&gt;</span>, never touching your working branch.</li>
         <li><b><span class="mono">--worktree-remove</span></b> cleans up — but <b>refuses to delete a dirty worktree</b>. It's kept and reported; you decide.</li>
         <li><b>Hooks bypassed</b> for throwaway checkouts — your pre-commit hooks don't fire on review-only trees.</li>
         <li><b>Worktree path is visible</b> in <span class="mono">list</span> and the toolbar badge, so you always know where a review is running.</li>
@@ -267,9 +267,9 @@
   <span class="k">--parallel</span> <span class="n">3</span> \
   <span class="k">--worktree</span>
 
-<span class="c"># PR #142 → .worktrees/pr-1</span>
-<span class="c"># PR #151 → .worktrees/pr-2</span>
-<span class="c"># PR #160 → .worktrees/pr-3</span>
+<span class="c"># PR #142 → .branchdiff/worktrees/pr-1</span>
+<span class="c"># PR #151 → .branchdiff/worktrees/pr-2</span>
+<span class="c"># PR #160 → .branchdiff/worktrees/pr-3</span>
 <span class="c"># three reviews run concurrently</span>
         </div>
       </div>
@@ -327,7 +327,7 @@
 <span class="prompt">$</span> <span class="f">branchdiff</span> &lt;pr-url&gt; <span class="k">--worktree</span>
 
 <span class="c"># review a single PR by URL</span>
-<span class="c"># → checks out into .worktrees/pr-1</span>
+<span class="c"># → checks out into .branchdiff/worktrees/pr-1</span>
 <span class="c"># → your working branch is untouched</span>
         </div>
       </div>
@@ -386,7 +386,7 @@
       <ul class="bullets">
         <li><b><span class="mono">--detach</span></b> forks <span class="mono">auto</span> into the background — terminal returns immediately, survives closing it. Requires <span class="mono">--review</span>: a backgrounded process can't answer an interactive prompt.</li>
         <li><b><span class="mono">auto list</span></b> shows every live session; <span class="mono">auto attach &lt;id&gt;</span> tails its log.</li>
-        <li><b><span class="mono">--log</span></b> also writes a timestamped run log per invocation — <span class="mono">~/.branchdiff/auto-logs/&lt;date&gt;/&lt;runId&gt;/</span> — head-and-tail capped (default 10MB, or any size you pass: <span class="mono">--log 5MB</span>). <span class="mono">auto log list / view --id &lt;runId&gt; / delete</span> browse them after the fact.</li>
+        <li><b><span class="mono">--log</span></b> also writes a timestamped run log per invocation — <span class="mono">~/.branchdiff/state/auto-logs/&lt;date&gt;/&lt;runId&gt;/</span> — head-and-tail capped (default 10MB, or any size you pass: <span class="mono">--log 5MB</span>). <span class="mono">auto log list / view --id &lt;runId&gt; / delete</span> browse them after the fact.</li>
         <li><b><span class="mono">auto stop &lt;id&gt;</span></b> stops it.</li>
         <li><b><span class="mono">auto cron add --start &lt;cron&gt; --end &lt;cron&gt; --review --watch &lt;n&gt; ...</span></b> writes real crontab entries — "review PRs 10am–8pm on weekdays" on a box that's just always on. Pass <span class="mono">--watch</span> yourself, cron doesn't add it for you. Unix-only, no daemon beyond cron itself. <span class="mono">--log</span> works on schedules too — <span class="mono">cron add</span> says whether the schedule it wrote records anything.</li>
         <li><b><span class="mono">auto cron list</span></b> / <span class="mono">cron remove --id &lt;id&gt;</span> show and delete schedules.</li>
@@ -402,7 +402,7 @@
   <span class="k">--tool</span> claude <span class="k">--detach</span>
 
 <span class="c"># Started detached auto session 3f2a9c21-... (pid 42117).</span>
-<span class="c">#   Log: ~/.branchdiff/auto-sessions/3f2a9c21-....log</span>
+<span class="c">#   Log: ~/.branchdiff/state/auto-sessions/3f2a9c21-....log</span>
 
 <span class="prompt">$</span> <span class="f">branchdiff</span> auto cron add \
   <span class="k">--start</span> <span class="s">"0 10 * * 1-5"</span> <span class="k">--end</span> <span class="s">"0 20 * * 1-5"</span> \
@@ -440,15 +440,15 @@
     <h3 class="section">Stop retyping flags — <em>configure once</em>.</h3>
     <div class="two-col">
       <ul class="bullets">
-        <li><b><span class="mono">~/.branchdiff/config.json</span></b> (global) and/or <b><span class="mono">.branchdiff.json</span></b> (repo root or launch dir) supply flag defaults — a <span class="mono">defaults</span> key mirrors the root command, an <span class="mono">auto</span> key mirrors every <span class="mono">auto</span> flag, and a <span class="mono">ui</span> key holds browser preferences branchdiff maintains itself (the remembered file-list sort order — global config only).</li>
-        <li><b>Precedence:</b> a flag you actually type always wins; the repo/launch-dir file wins over global. Across multiple repos, each repo's own <span class="mono">.branchdiff.json</span> wins over the launch directory's, which wins over global.</li>
-        <li><b><span class="mono">auto.exec</span> / <span class="mono">auto.tool</span> are the one exception</b> — honored only from the global config or a CLI flag, never a <span class="mono">.branchdiff.json</span>. That file can arrive via <span class="mono">git clone</span>; <span class="mono">exec</span> runs a real shell command.</li>
+        <li><b><span class="mono">~/.branchdiff/settings.json</span></b> (global) and/or <b><span class="mono">.branchdiff/settings.json</span></b> (repo root or launch dir) supply flag defaults — a <span class="mono">defaults</span> key mirrors the root command, an <span class="mono">auto</span> key mirrors every <span class="mono">auto</span> flag, and a <span class="mono">ui</span> key holds browser preferences branchdiff maintains itself (the remembered file-list sort order — global config only).</li>
+        <li><b>Precedence:</b> a flag you actually type always wins; the repo/launch-dir file wins over global. Across multiple repos, each repo's own <span class="mono">.branchdiff/settings.json</span> wins over the launch directory's, which wins over global.</li>
+        <li><b><span class="mono">auto.exec</span> / <span class="mono">auto.tool</span> are the one exception</b> — honored only from the global config or a CLI flag, never a <span class="mono">.branchdiff/settings.json</span>. That file can arrive via <span class="mono">git clone</span>; <span class="mono">exec</span> runs a real shell command.</li>
         <li><b><span class="mono">branchdiff config</span></b> prints the fully-merged effective config and which file each value came from — an unset key still shows its real built-in default.</li>
       </ul>
       <div class="code-block">
         <div class="code-head">
           <span class="d r"></span><span class="d y"></span><span class="d g"></span>
-          <span class="file">.branchdiff.json</span>
+          <span class="file">.branchdiff/settings.json</span>
         </div>
         <div class="code-body">
 <span class="prompt">$</span> <span class="f">branchdiff</span> config sample
@@ -464,8 +464,8 @@
 <span class="p">}</span>
 
 <span class="prompt">$</span> <span class="f">branchdiff</span> config
-<span class="c"># auto.tool      claude       (.branchdiff.json)</span>
-<span class="c"># auto.approve   2            (.branchdiff.json)</span>
+<span class="c"># auto.tool      claude       (.branchdiff/settings.json)</span>
+<span class="c"># auto.approve   2            (.branchdiff/settings.json)</span>
 <span class="c"># auto.notify     false        (built-in default)</span>
         </div>
       </div>
@@ -487,7 +487,7 @@
       <li>Six tools or <span class="mono">--exec</span>; built-in skill or your own; <span class="mono">--parallel</span> + <span class="mono">--worktree</span> isolation.</li>
       <li><span class="mono">--resolve</span> fixes threads locally — no commit, no push until you say so.</li>
       <li><span class="mono">--detach</span> backgrounds it; <span class="mono">auto cron add/list/remove</span> schedules real start/end windows — <span class="mono">launchd</span> on macOS, <span class="mono">cron</span> on Linux, so it actually fires on a Mac.</li>
-      <li><span class="mono">.branchdiff.json</span> / global config — set the defaults once, per repo or everywhere.</li>
+      <li><span class="mono">.branchdiff/settings.json</span> / global config — set the defaults once, per repo or everywhere.</li>
     </ul>
     <div class="end-links">
       <a class="primary" href="06-sessions-sync-platform.html" target="_blank" rel="noopener">Next deck → 06 · Sessions, Sync &amp; Platform</a>

@@ -133,7 +133,7 @@
         <div class="fig-caption">scoped by worktree · a kept worktree keeps its session running</div>
       </div>
       <ul class="bullets">
-        <li><b><span class="mono">--worktree</span> reviews leave two things behind</b> per PR — a <span class="mono">.worktrees/pr-*</span> checkout and a session server. Cleanup used to only remove the first.</li>
+        <li><b><span class="mono">--worktree</span> reviews leave two things behind</b> per PR — a <span class="mono">.branchdiff/worktrees/pr-*</span> checkout and a session server. Cleanup used to only remove the first.</li>
         <li><b><span class="mono">prune-worktrees</span> now stops the session too</b>, scoped correctly — a <span class="mono">pr-482</span> in one repo never touches an unrelated repo's own <span class="mono">pr-482</span>.</li>
         <li><b>A worktree kept for uncommitted changes</b> keeps its session running — pruning only touches what it's actually deleting.</li>
         <li><b><span class="mono">prune-worktrees cron add/list/remove/removeall</span></b> — its own schedule namespace, same shape as <span class="mono">auto cron</span>, visible alongside it in the Stats dashboard.</li>
@@ -171,15 +171,15 @@
     <h3 class="section">Push, pull, or <em>sync all</em> — comments land on both sides.</h3>
     <div class="two-col">
       <ul class="bullets">
-        <li><b>Push to PR.</b> Single-comment threads become inline review comments; duplicates skipped automatically.</li>
+        <li><b>Push to PR.</b> Threads become inline review comments, with their replies; duplicates skipped automatically.</li>
         <li><b>Pull from PR.</b> Bring collaborator comments back into your local view.</li>
         <li><b>Sync All.</b> <span class="muted">One button — both directions, conflicts resolved by last-write.</span></li>
         <li><b>Per-thread sync badge.</b> <span class="muted">Green dot = synced with PR; amber dot = local-only, not yet pushed.</span></li>
         <li><b>Persistent status bar.</b> <span class="muted">At-a-glance sync state across the whole review.</span></li>
         <li><b>"Include resolved threads not yet reflected on the PR."</b> <span class="muted">A sync checkbox that catches a thread you resolved locally but never pushed — so a stale "still open" thread doesn't linger on the remote.</span></li>
       </ul>
-      <div class="callout danger">
-        <b>Multi-reply threads stay local.</b> Forge APIs don't map a back-and-forth onto their flat inline-comment model — those threads sync to your machine only, never accidentally split across the PR.
+      <div class="callout">
+        <b>Never posted twice.</b> A reply that is already on the PR, or came from it, is not sent again. One that did not arrive keeps its thread amber, so the next push sends it.
       </div>
     </div>
   </section>
@@ -351,7 +351,7 @@
     <div class="two-col">
       <ul class="bullets">
         <li><b>No CI.</b> <span class="muted">Platform checks still gate the merge — branchdiff renders them, it doesn't replace them.</span></li>
-        <li><b>No multi-reply thread push.</b> <span class="muted">Forge APIs don't map back-and-forth threads onto flat inline comments.</span></li>
+        <li><b>No editing on the forge.</b> <span class="muted">A comment already on the PR keeps its text there when you change it here.</span></li>
         <li><b>No branch-protection bypass.</b> <span class="muted">Merge respects required reviews and status checks exactly as the forge enforces them.</span></li>
         <li><b>Not a full PR-page replacement.</b> <span class="muted">Description, linked issues, CI block stay on the forge — <span class="mono">Open in browser</span> is one click.</span></li>
       </ul>
