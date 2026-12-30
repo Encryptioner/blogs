@@ -170,6 +170,7 @@ The last stage opens the pull request on GitHub, Bitbucket and GitLab. On any ot
 - **Putting cards in order:** the card that stands first in a column starts first. Move a card up or down with its arrow buttons (always shown on a phone or tablet), drag it with a mouse, or use First and Last in its window. Your AI tool can do the same.
 - **A spending limit for the day:** set a daily cap in Setup and the board stops starting new work once the day's workers have cost that much; it tells you, and carries on after midnight.
 - **Stopping the board:** `branchdiff yard down` stops the board page, not a worker already busy; it names the ones still working, so wait for them before you update branchdiff.
+- **Seeing and stopping everything:** `branchdiff running` lists all that runs on your computer, `branchdiff pause all` starts nothing new, and `branchdiff stop all` ends it, workers too, after telling you what is cut off. A name in place of `all` means only that board or team. The Stats page has the same list under **Running now**.
 - **Dropping a file:** a markdown file put in the board's inbox folder becomes a card.
 - **Checking your setup:** the board's **Setup** lists the free programs it relies on (git, the pull request tool, your AI tool, a video program) and, for any that is missing, the install line for your system.
 - **Just looking:** a demo shows three dummy cards moving across the board with no AI at all.

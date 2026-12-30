@@ -34,6 +34,8 @@ After a few weeks you want to know: how many reviews ran, how many comments were
 
 A board or AI team that is paused says so there.
 
+**Running now** on the same page lists everything branchdiff runs on your computer at this moment, with **Pause**, **Resume** and **Stop** for one of them or for all. From your phone you can pause and resume; stopping works only on the computer.
+
 The long parts (Repos, Recent PRs, Sessions, QA, Videos and the boards) start closed. Tap a heading to open one; your choice is remembered.
 
 Pull requests from GitHub, Bitbucket and GitLab are counted the same way, and the platform activity report can show all three.
