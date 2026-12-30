@@ -43,7 +43,7 @@ You do not have to remember commands. One screen lists everything that is runnin
 
 ## Built in help
 
-The full guide, a changelog and a settings view are one click away, and a doctor check says what is ready on your machine (git, browser, video tools, your plan). It lists each free program branchdiff can use, what it unlocks and how to install it on your system if it is missing; `doctor --for <feature>` checks just one feature.
+The full guide, a changelog and a settings view are one click away, and a doctor check says what is ready on your machine (git, browser, video tools, your plan). It lists each free program branchdiff can use, what it unlocks and how to install it on your system if it is missing; `doctor --for <feature>` checks just one feature. It also says when something you set to start at sign-in will not start. `branchdiff help` followed by a command explains that command.
 
 ![The guide with its contents list](../../../assets/G-11/browse-guide.webp)
 

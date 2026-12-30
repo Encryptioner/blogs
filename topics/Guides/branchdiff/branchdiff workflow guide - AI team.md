@@ -65,6 +65,8 @@ None of them fits? **Describe your company** in a few sentences and an AI drafts
 3. Read the plan: who does what, what the lead assumed, how many AI runs it takes, and whether anything leaves your computer. Change a task, leave one out, or send it back.
 4. **Approve.** Only you decide: on the page, with the command, or by telling the AI tool you chat with. A plan that changed after you read it is never started.
 
+**The job is a card in Jira, or another tracker?** Write its number, like APP-123, under **Tags, due day and tracker number**. The branches and pull requests of its tasks are named after it, and the plan shows each branch before you approve.
+
 ![The plan of the demo team: who takes part, what the lead assumed, each task with its AI runs, and Approve and start](../../../assets/G-12/team-plan.webp)
 
 ## While it works
@@ -76,7 +78,8 @@ None of them fits? **Describe your company** in a few sentences and an AI drafts
 - **Usage** shows AI runs, cost and which AI account is used, with the one that takes over when an account is at its limit.
 - Ask a member a question: it answers from its files and changes nothing.
 - A task only you can do, like a photo or a signature, waits for you, and what you add goes to whoever continues.
-- Pause everything with one button. Stages in progress finish.
+- Ask your AI tool in a chat: "What is my team doing?" Its reply ends with the link to the team page, what waits for you, and other boards or teams that need you.
+- Pause everything with one button, **Pause team**. The page names the stages that still finish; **Stop it now** ends them.
 
 ## When it is done
 
@@ -110,7 +113,7 @@ You get a short report and an ordinary folder, **Finished work**, with the files
 - **With colleagues:** put the team in one file in your project. Others make the same team with their own AI tools and accounts, and what someone changes stays theirs.
 - **A newer team file for a team you have:** `branchdiff team preset diff <file>` shows what would change, and `branchdiff team preset apply <file>` asks you about each change. This works in a terminal only.
 - **To another computer:** pack the team into one file, with or without its work.
-- **After a restart:** one tick starts the team when you sign in to your computer.
+- **After a restart:** one tick starts the team when you sign in to your computer. One notice tells you what runs and what needs you. All your boards and teams that start this way are in one list on the **Settings** page.
 - **From your AI tool:** after `branchdiff connector add`, ask it "What does my team need from me?" or say "Give the team this". It works in apps without a terminal too.
 - **From your phone:** everything on the page works there, except what would lock you out or open folders on the computer.
 

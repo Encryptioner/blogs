@@ -69,6 +69,7 @@ The first time you open the board on the phone, a small message offers alerts: t
 - **Install as an app:** **Remote access** has an **Install as an app** row on a phone. On Android it is an **Install app** button; on iPhone it shows the Share steps. A browser that cannot install the board shows no row.
 - Alerts come while the board is open, even in the background. Once it is closed, nothing comes. To hear about the board with it closed, ask whoever set up the computer for a notify command that sends to a phone app.
 - Nothing needs setting up on the computer, and each device turns its own alerts on or off.
+- After a restart of the computer your phone finds the same address again, once the board runs. To have it start by itself: `branchdiff at-login on` in its folder.
 
 ## Starting work from the phone
 

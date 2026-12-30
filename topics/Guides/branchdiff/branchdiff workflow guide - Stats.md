@@ -32,6 +32,8 @@ After a few weeks you want to know: how many reviews ran, how many comments were
 | Boards of other tools | Tickets, stage time and cost from another tool's board file, when there is one |
 | Account | Your plan, usage against limits, devices |
 
+A board or AI team that is paused says so there.
+
 The long parts (Repos, Recent PRs, Sessions, QA, Videos and the boards) start closed. Tap a heading to open one; your choice is remembered.
 
 Pull requests from GitHub, Bitbucket and GitLab are counted the same way, and the platform activity report can show all three.
